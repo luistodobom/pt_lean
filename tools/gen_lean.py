@@ -119,6 +119,9 @@ inherited = {(a, c, l, k, t) for a, c, l, k, t in db.execute("select act_id, ctx
 # part counts; acts approving treaties (RAR, PR decrees, Decretos) and ERSE directives cite the instrument they carry
 TREATY_TIPOS = {"resolucao-assembleia-republica", "decreto-presidente-republica", "decreto", "diretiva", "diretiva-erse"}
 tipo_of = dict(db.execute("select id, tipo from acts"))
+# non-consolidated targets carry their published text only: articles added later by amendment are absent,
+# so "missing article" is never claimed for them (revocations derived by tools/dump_status.py still are)
+source_of = dict(db.execute("select id, coalesce(source, 'dre') from acts"))
 year_of = dict(db.execute("select id, ano from acts"))
 labels_any = {}
 for a_, l_ in db.execute("select act_id, label from frags where kind='Artigo'"):
@@ -149,7 +152,7 @@ for (aid, ctx, label), rl in refs.items():
             findings.append({"kind": "WillBreak", "src": aid, "src_key": db.execute("select key from acts where id=?", (aid,)).fetchone()[0], "ctx": ctx, "label": label,
                              "ref": [tk, tl, ts, tctx], "tgt": tid, "how": how, "snippet": snip, "revoked_by": desc[0], "breaks_on": desc[1]})
         elif st is None and re.fullmatch(r"\d+(?:-[A-Z]{1,2})?", tl) and (aid, ctx, label, tk, tl) not in inherited \
-                and how in ("act", "name"):  # internal/self lookups proved unreliable (tables, land-registry numbers, adapted acts)
+                and how in ("act", "name") and source_of.get(tid) != "dump":  # internal/self lookups proved unreliable (tables, land-registry numbers, adapted acts)
             findings.append({"kind": "MissingRef", "src": aid, "src_key": db.execute("select key from acts where id=?", (aid,)).fetchone()[0], "ctx": ctx, "label": label,
                              "ref": [tk, tl, ts, tctx], "tgt": tid, "how": how, "snippet": snip})
 MONTHS = {m: i + 1 for i, m in enumerate("janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split())}
