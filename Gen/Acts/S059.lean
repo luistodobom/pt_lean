@@ -57,9 +57,9 @@ def a4183 : Act := { key := "Portaria 1083/2000", title := "Portaria n.º 1083/2
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "2003-02-16", refs := [] },
     { ctx := "decreto", label := "12", status := .inForce, vigor := "2003-02-16", refs := [] },
-    { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 224/2000", art := "8", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 224/2000", art := "17", sub := "n1", ctx := "" }] }
 ] }
 
 /-- Portaria 533-G/2000: Portaria n.º 533-G/2000  - Diário da República n.º 176/2000, 2º Suplemento, Série I-B de 2000-08-01 -/
@@ -103,9 +103,9 @@ def a4185 : Act := { key := "Portaria 1071/2000", title := "Portaria n.º 1071/2
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1071/2000", art := "13", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 224/2000", art := "8", sub := "", ctx := "" }, { act := "Portaria 1071/2000", art := "13", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 224/2000", art := "17", sub := "n1", ctx := "" }] }
 ] }
 
 /-- Portaria 1078/2000: Portaria n.º 1078/2000  - Diário da República n.º 258/2000, Série I-B de 2000-11-08 -/
@@ -125,9 +125,9 @@ def a4186 : Act := { key := "Portaria 1078/2000", title := "Portaria n.º 1078/2
     { ctx := "decreto", label := "13", status := .inForce, vigor := "2003-06-27", refs := [] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "2003-06-27", refs := [] },
     { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1078/2000", art := "9", sub := "", ctx := "decreto" }] },
-    { ctx := "decreto", label := "16", status := .inForce, vigor := "2003-06-27", refs := [{ act := "Portaria 1078/2000", art := "14", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "2003-06-27", refs := [{ act := "DL 224/2000", art := "8", sub := "", ctx := "" }, { act := "Portaria 1078/2000", art := "14", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 224/2000", art := "17", sub := "n1", ctx := "" }] }
 ] }
 
 /-- Portaria 1079/2000: Portaria n.º 1079/2000  - Diário da República n.º 258/2000, Série I-B de 2000-11-08 -/
@@ -149,9 +149,9 @@ def a4187 : Act := { key := "Portaria 1079/2000", title := "Portaria n.º 1079/2
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "15", status := .inForce, vigor := "2003-02-16", refs := [] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "2003-02-16", refs := [] },
-    { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 224/2000", art := "8", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "19", status := .inForce, vigor := "2001-02-03", refs := [{ act := "Portaria 1079/2000", art := "6", sub := "", ctx := "decreto" }, { act := "Portaria 1079/2000", art := "6", sub := "a", ctx := "decreto" }, { act := "Portaria 1079/2000", art := "6", sub := "b", ctx := "decreto" }] }
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "2001-02-03", refs := [{ act := "DL 224/2000", art := "17", sub := "n1", ctx := "" }, { act := "Portaria 1079/2000", art := "6", sub := "", ctx := "decreto" }, { act := "Portaria 1079/2000", art := "6", sub := "a", ctx := "decreto" }, { act := "Portaria 1079/2000", art := "6", sub := "b", ctx := "decreto" }] }
 ] }
 
 /-- Portaria 705-D/2000: Portaria n.º 705-D/2000  - Diário da República n.º 202/2000, 3º Suplemento, Série I-B de 2000-09-01 -/
@@ -248,12 +248,12 @@ def a4192 : Act := { key := "Portaria 1129/2000", title := "Portaria n.º 1129/2
 def a4193 : Act := { key := "Portaria 362/2000", title := "Portaria n.º 362/2000  - Diário da República n.º 141/2000, Série I-B de 2000-06-20", articles := [
     { ctx := "anexo", label := "1", status := .revoked, vigor := "2018-01-01", refs := [] },
     { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 521/1999", art := "13", sub := "", ctx := "" }, { act := "DL 521/1999", art := "14", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "4", status := .inForce, vigor := "2001-07-15", refs := [{ act := "Portaria 362/2000", art := "10", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 521/1999", art := "11", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 362/2000", art := "1", sub := "", ctx := "anexo" }, { act := "Portaria 362/2000", art := "2", sub := "", ctx := "anexo" }, { act := "Portaria 362/2000", art := "3", sub := "", ctx := "anexo" }, { act := "Portaria 362/2000", art := "4", sub := "", ctx := "anexo" }, { act := "Portaria 362/2000", art := "6", sub := "", ctx := "" }, { act := "Portaria 362/2000", art := "9", sub := "n2", ctx := "anexo" }, { act := "Portaria 362/2000", art := "5", sub := "", ctx := "anexo" }, { act := "Portaria 362/2000", art := "6", sub := "", ctx := "anexo" }, { act := "Portaria 362/2000", art := "7", sub := "", ctx := "anexo" }, { act := "Portaria 362/2000", art := "14", sub := "", ctx := "" }, { act := "Portaria 362/2000", art := "4", sub := "n3/b", ctx := "anexo" }, { act := "Portaria 362/2000", art := "3", sub := "n4", ctx := "anexo" }, { act := "Portaria 362/2000", art := "8", sub := "", ctx := "anexo" }, { act := "Portaria 362/2000", art := "4", sub := "n1", ctx := "anexo" }, { act := "Portaria 362/2000", art := "9", sub := "", ctx := "anexo" }, { act := "Portaria 362/2000", art := "10", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -331,7 +331,7 @@ def a4207 : Act := { key := "Portaria 632/2001", title := "Portaria n.º 632/200
     { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 32/1995", art := "2", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -344,8 +344,8 @@ def a4207 : Act := { key := "Portaria 632/2001", title := "Portaria n.º 632/200
     { ctx := "anexo", label := "15", status := .inForce, vigor := "2002-09-01", refs := [] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "2002-09-01", refs := [] },
     { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "29", sub := "n8", ctx := "" }] },
+    { ctx := "anexo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "32", sub := "b", ctx := "" }] },
     { ctx := "anexo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 632/2001", art := "14", sub := "n1/a", ctx := "anexo" }, { act := "Portaria 632/2001", art := "14", sub := "n1/b", ctx := "anexo" }, { act := "Portaria 632/2001", art := "14", sub := "n1/d", ctx := "anexo" }] },
     { ctx := "anexo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -373,13 +373,13 @@ def a4208 : Act := { key := "Portaria 450/2001", title := "Portaria n.º 450/200
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "11", sub := "n2", ctx := "anexo" }, { act := "Portaria 450/2001", art := "11", sub := "n3", ctx := "anexo" }] },
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "13", sub := "n5", ctx := "" }, { act := "Portaria 450/2001", art := "10", sub := "n4", ctx := "" }] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "3", sub := "n2", ctx := "" }, { act := "Portaria 450/2001", art := "10", sub := "", ctx := "" }, { act := "Portaria 450/2001", art := "13", sub := "", ctx := "" }] },
-    { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "14", sub := "n1", ctx := "" }] },
+    { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "14", sub := "n1", ctx := "" }, { act := "DL 70-B/2000", art := "5", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "a", ctx := "" }] },
-    { ctx := "anexo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "b", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "d", ctx := "" }, { act := "Portaria 450/2001", art := "11", sub := "n3/c", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "c", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "a", ctx := "anexo" }] },
+    { ctx := "anexo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "b", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "d", ctx := "" }, { act := "DL 167/1997", art := "57", sub := "", ctx := "" }, { act := "Portaria 450/2001", art := "11", sub := "n3/c", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "c", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "a", ctx := "anexo" }] },
     { ctx := "anexo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "c", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "d", ctx := "" }] },
-    { ctx := "anexo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "a", ctx := "anexo" }, { act := "Portaria 450/2001", art := "17", sub := "b", ctx := "anexo" }, { act := "Portaria 450/2001", art := "17", sub := "c", ctx := "anexo" }, { act := "Portaria 450/2001", art := "17", sub := "d", ctx := "anexo" }, { act := "Portaria 450/2001", art := "49", sub := "n1/a", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "a", ctx := "" }] },
+    { ctx := "anexo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "a", ctx := "anexo" }, { act := "Portaria 450/2001", art := "17", sub := "b", ctx := "anexo" }, { act := "Portaria 450/2001", art := "17", sub := "c", ctx := "anexo" }, { act := "Portaria 450/2001", art := "17", sub := "d", ctx := "anexo" }, { act := "Portaria 450/2001", art := "49", sub := "n1/a", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "a", ctx := "" }, { act := "DL 167/1997", art := "57", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "24", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "38", sub := "", ctx := "" }, { act := "Portaria 450/2001", art := "39", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "25", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "29", sub := "n1", ctx := "anexo" }, { act := "Portaria 450/2001", art := "34", sub := "n1", ctx := "anexo" }] },
     { ctx := "anexo", label := "26", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "a", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "b", ctx := "" }] },
@@ -396,13 +396,13 @@ def a4208 : Act := { key := "Portaria 450/2001", title := "Portaria n.º 450/200
     { ctx := "anexo", label := "37", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "c", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "d", ctx := "" }] },
     { ctx := "anexo", label := "38", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "d", ctx := "" }] },
     { ctx := "anexo", label := "39", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "d", ctx := "" }] },
-    { ctx := "anexo", label := "40", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "a", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "b", ctx := "" }, { act := "Portaria 450/2001", art := "8", sub := "n6", ctx := "" }, { act := "Portaria 450/2001", art := "13", sub := "n5", ctx := "" }] },
+    { ctx := "anexo", label := "40", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "a", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "b", ctx := "" }, { act := "Portaria 450/2001", art := "8", sub := "n6", ctx := "" }, { act := "Portaria 450/2001", art := "13", sub := "n5", ctx := "" }, { act := "DL 70-B/2000", art := "13", sub := "n2", ctx := "" }] },
     { ctx := "anexo", label := "41", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "17", sub := "c", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "d", ctx := "" }] },
     { ctx := "anexo", label := "42", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "43", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "44", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "21", sub := "n1/b", ctx := "" }, { act := "Portaria 450/2001", art := "20", sub := "n1/e", ctx := "anexo" }, { act := "Portaria 450/2001", art := "20", sub := "n1/h", ctx := "" }, { act := "Portaria 450/2001", art := "20", sub := "n2", ctx := "" }] },
     { ctx := "anexo", label := "45", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "46", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "42", sub := "n2", ctx := "" }] },
+    { ctx := "anexo", label := "46", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "42", sub := "n2", ctx := "" }, { act := "DL 70-B/2000", art := "13", sub := "n2", ctx := "" }] },
     { ctx := "anexo", label := "47", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "40", sub := "n8", ctx := "" }, { act := "Portaria 450/2001", art := "17", sub := "b", ctx := "" }] },
     { ctx := "anexo", label := "48", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "20", sub := "n1/h", ctx := "" }, { act := "Portaria 450/2001", art := "33", sub := "n1", ctx := "" }, { act := "Portaria 450/2001", art := "44", sub := "n2", ctx := "" }] },
     { ctx := "anexo", label := "49", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 450/2001", art := "9", sub := "n3", ctx := "" }] },
@@ -467,11 +467,11 @@ def a4212 : Act := { key := "Portaria 72/2001", title := "Portaria n.º 72/2001 
     { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 72/2001", art := "3", sub := "n1/g", ctx := "anexo" }] },
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 72/2001", art := "3", sub := "n1/j", ctx := "anexo" }] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 72/2001", art := "3", sub := "n1/k", ctx := "anexo" }] },
-    { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "n3", ctx := "" }] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "n1", ctx := "" }] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "2001-11-26", refs := [{ act := "Portaria 72/2001", art := "3", sub := "n1/a", ctx := "anexo" }, { act := "Portaria 72/2001", art := "3", sub := "n1/f", ctx := "anexo" }, { act := "Portaria 72/2001", art := "3", sub := "n1/g", ctx := "anexo" }, { act := "Portaria 72/2001", art := "3", sub := "n1/k", ctx := "anexo" }, { act := "Portaria 72/2001", art := "3", sub := "n1/e", ctx := "anexo" }] },
-    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "n2", ctx := "" }] },
+    { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "29", sub := "n1/e", ctx := "" }] },
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 72/2001", art := "3", sub := "n1/c", ctx := "anexo" }, { act := "Portaria 72/2001", art := "3", sub := "n1/d", ctx := "anexo" }, { act := "Portaria 72/2001", art := "3", sub := "n1/e", ctx := "anexo" }] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 72/2001", art := "3", sub := "n1/a", ctx := "anexo" }, { act := "Portaria 72/2001", art := "3", sub := "n1/f", ctx := "anexo" }, { act := "Portaria 72/2001", art := "3", sub := "n1/g", ctx := "anexo" }, { act := "Portaria 72/2001", art := "3", sub := "n1/k", ctx := "anexo" }] },
@@ -492,7 +492,7 @@ def a4213 : Act := { key := "Portaria 53/2001", title := "Portaria n.º 53/2001 
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "2001-09-20", refs := [] },
     { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "29", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -538,9 +538,9 @@ def a4215 : Act := { key := "Portaria 51/2001", title := "Portaria n.º 51/2001 
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "2001-09-20", refs := [] },
-    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "29", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -561,7 +561,7 @@ def a4216 : Act := { key := "Portaria 476/2001", title := "Portaria n.º 476/200
     { ctx := "anexo", label := "10", status := .inForce, vigor := "2006-09-13", refs := [] },
     { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 476/2001", art := "11", sub := "n2", ctx := "anexo" }] }
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 224/2000", art := "8", sub := "", ctx := "" }, { act := "Portaria 476/2001", art := "11", sub := "n2", ctx := "anexo" }] }
 ] }
 
 /-- Portaria 451/2001: Portaria n.º 451/2001  - Diário da República n.º 104/2001, Série I-B de 2001-05-05 -/
@@ -588,11 +588,11 @@ def a4217 : Act := { key := "Portaria 451/2001", title := "Portaria n.º 451/200
 
 /-- Portaria 108/2001: Portaria n.º 108/2001  - Diário da República n.º 45/2001, Série I-B de 2001-02-22 -/
 def a4219 : Act := { key := "Portaria 108/2001", title := "Portaria n.º 108/2001  - Diário da República n.º 45/2001, Série I-B de 2001-02-22", articles := [
-    { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/2000", art := "21", sub := "", ctx := "" }, { act := "DL 90/2000", art := "21", sub := "n2", ctx := "" }, { act := "DL 90/2000", art := "21", sub := "n1/f", ctx := "" }] },
+    { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/2000", art := "23", sub := "a", ctx := "" }] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/2000", art := "24", sub := "a", ctx := "" }, { act := "DL 90/2000", art := "24", sub := "d", ctx := "" }, { act := "DL 90/2000", art := "24", sub := "e", ctx := "" }, { act := "DL 90/2000", art := "24", sub := "j", ctx := "" }, { act := "DL 90/2000", art := "24", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 108/2001", art := "1", sub := "n2", ctx := "" }, { act := "Portaria 108/2001", art := "2", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/2000", art := "19", sub := "n2/a", ctx := "" }, { act := "DL 90/2000", art := "19", sub := "n2/e", ctx := "" }, { act := "DL 90/2000", art := "19", sub := "n2/f", ctx := "" }, { act := "DL 90/2000", art := "19", sub := "n2/g", ctx := "" }, { act := "DL 90/2000", art := "20", sub := "n2", ctx := "" }, { act := "DL 90/2000", art := "21", sub := "n2", ctx := "" }, { act := "DL 90/2000", art := "22", sub := "n2", ctx := "" }, { act := "Portaria 108/2001", art := "1", sub := "n2", ctx := "" }, { act := "Portaria 108/2001", art := "2", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -634,9 +634,9 @@ def a4221 : Act := { key := "Portaria 49/2001", title := "Portaria n.º 49/2001 
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "29", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "2001-09-20", refs := [] },
@@ -650,9 +650,9 @@ def a4221 : Act := { key := "Portaria 49/2001", title := "Portaria n.º 49/2001 
     { ctx := "anexo", label := "24", status := .inForce, vigor := "2004-08-08", refs := [] },
     { ctx := "anexo", label := "25", status := .revoked, vigor := "2004-08-08", refs := [] },
     { ctx := "anexo", label := "26", status := .inForce, vigor := "2004-08-08", refs := [] },
-    { ctx := "anexo", label := "27", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "28", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "29", status := .inForce, vigor := "2004-08-08", refs := [] },
+    { ctx := "anexo", label := "27", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "28", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "29", status := .inForce, vigor := "2004-08-08", refs := [{ act := "DL 54-A/2000", art := "29", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "30", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "31", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "32", status := .inForce, vigor := "2004-08-08", refs := [] },
@@ -670,7 +670,7 @@ def a4222 : Act := { key := "Portaria 48/2001", title := "Portaria n.º 48/2001 
     { ctx := "anexo", label := "7", status := .inForce, vigor := "2001-09-20", refs := [] },
     { ctx := "anexo", label := "8", status := .inForce, vigor := "2001-09-20", refs := [] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "2003-09-27", refs := [] },
     { ctx := "anexo", label := "13", status := .inForce, vigor := "2003-09-27", refs := [] },
@@ -684,7 +684,7 @@ def a4222 : Act := { key := "Portaria 48/2001", title := "Portaria n.º 48/2001 
     { ctx := "anexo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "24", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "24", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "25", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "26", status := .inForce, vigor := "2003-09-27", refs := [] },
     { ctx := "anexo", label := "27", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -796,7 +796,7 @@ def a4239 : Act := { key := "Portaria 413/2001", title := "Portaria n.º 413/200
     { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 413/2001", art := "5", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 254/1998", art := "7", sub := "n5", ctx := "" }, { act := "DL 254/1998", art := "7", sub := "n3", ctx := "" }] },
     { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -833,7 +833,7 @@ def a4246 : Act := { key := "Portaria 189/2001", title := "Portaria n.º 189/200
 
 /-- Portaria 1273/2001: Portaria n.º 1273/2001  - Diário da República n.º 263/2001, Série I-B de 2001-11-13 -/
 def a4247 : Act := { key := "Portaria 1273/2001", title := "Portaria n.º 1273/2001  - Diário da República n.º 263/2001, Série I-B de 2001-11-13", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 951/2001", art := "3", sub := "", ctx := "" }, { act := "Portaria 951/2001", art := "4", sub := "", ctx := "" }] }
 ] }
 
 /-- Portaria 428-B/2001: Portaria n.º 428-B/2001  - Diário da República n.º 96/2001, 3º Suplemento, Série I-B de 2001-04-24 -/
@@ -927,7 +927,7 @@ def a4262 : Act := { key := "Portaria 72/2002", title := "Portaria n.º 72/2002 
 def a4271 : Act := { key := "Portaria 442/2002", title := "Portaria n.º 442/2002  - Diário da República n.º 95/2002, Série I-B de 2002-04-23", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 53/1997", art := "38", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "2022-01-21", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1044,7 +1044,7 @@ def a4282 : Act := { key := "Portaria 131/2002", title := "Portaria n.º 131/200
     { ctx := "anexo", label := "48", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "49", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "50", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "51", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 131/2002", art := "4", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "2", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "5", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "1", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "3", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "7", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "8", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "36", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "4", sub := "n4", ctx := "anexo" }, { act := "Portaria 131/2002", art := "16", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "17", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n1", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n2", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n3", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n5", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n6", ctx := "anexo" }, { act := "Portaria 131/2002", art := "19", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "20", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "21", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "6", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "24", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "27", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "30", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n1", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n2", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n4", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n5", ctx := "anexo" }, { act := "Portaria 131/2002", art := "35", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "37", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "38", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "41", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "43", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "46", sub := "n1", ctx := "anexo" }, { act := "Portaria 131/2002", art := "46", sub := "n2", ctx := "anexo" }, { act := "Portaria 131/2002", art := "48", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "9", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "10", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "11", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "22", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "23", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "24", sub := "n1", ctx := "anexo" }, { act := "Portaria 131/2002", art := "24", sub := "n5", ctx := "anexo" }, { act := "Portaria 131/2002", art := "26", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "28", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "29", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "31", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n6", ctx := "anexo" }, { act := "Portaria 131/2002", art := "39", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "40", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "42", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "44", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "46", sub := "n3", ctx := "anexo" }, { act := "Portaria 131/2002", art := "46", sub := "n4", ctx := "anexo" }, { act := "Portaria 131/2002", art := "47", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "49", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "50", sub := "", ctx := "anexo" }] }
+    { ctx := "anexo", label := "51", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 302/2001", art := "4", sub := "", ctx := "" }, { act := "Portaria 131/2002", art := "4", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "2", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "5", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "1", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "3", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "7", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "8", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "36", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "4", sub := "n4", ctx := "anexo" }, { act := "Portaria 131/2002", art := "16", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "17", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n1", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n2", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n3", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n5", ctx := "anexo" }, { act := "Portaria 131/2002", art := "18", sub := "n6", ctx := "anexo" }, { act := "Portaria 131/2002", art := "19", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "20", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "21", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "6", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "24", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "27", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "30", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n1", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n2", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n4", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n5", ctx := "anexo" }, { act := "Portaria 131/2002", art := "35", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "37", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "38", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "41", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "43", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "46", sub := "n1", ctx := "anexo" }, { act := "Portaria 131/2002", art := "46", sub := "n2", ctx := "anexo" }, { act := "Portaria 131/2002", art := "48", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "9", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "10", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "11", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "22", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "23", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "24", sub := "n1", ctx := "anexo" }, { act := "Portaria 131/2002", art := "24", sub := "n5", ctx := "anexo" }, { act := "Portaria 131/2002", art := "26", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "28", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "29", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "31", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "34", sub := "n6", ctx := "anexo" }, { act := "Portaria 131/2002", art := "39", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "40", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "42", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "44", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "46", sub := "n3", ctx := "anexo" }, { act := "Portaria 131/2002", art := "46", sub := "n4", ctx := "anexo" }, { act := "Portaria 131/2002", art := "47", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "49", sub := "", ctx := "anexo" }, { act := "Portaria 131/2002", art := "50", sub := "", ctx := "anexo" }] }
 ] }
 
 /-- Portaria 1463/2002: Portaria n.º 1463/2002  - Diário da República n.º 263/2002, Série I-B de 2002-11-14 -/
@@ -1095,7 +1095,7 @@ def a4286 : Act := { key := "Portaria 1215/2002", title := "Portaria n.º 1215/2
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1215/2002", art := "3", sub := "n1", ctx := "anexo" }] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "30", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "2003-09-28", refs := [] },
     { ctx := "anexo", label := "13", status := .inForce, vigor := "2003-09-28", refs := [] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1215/2002", art := "3", sub := "", ctx := "anexo" }] },
@@ -1107,24 +1107,24 @@ def a4286 : Act := { key := "Portaria 1215/2002", title := "Portaria n.º 1215/2
 def a4287 : Act := { key := "Portaria 385-A/2003", title := "Portaria n.º 385-A/2003  - Diário da República n.º 111/2003, 1º Suplemento, Série I-B de 2003-05-14", articles := [
     { ctx := "anexo", label := "1", status := .inForce, vigor := "2005-04-30", refs := [] },
     { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 12-A/2000", art := "6", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 12-A/2000", art := "32", sub := "", ctx := "" }, { act := "DR 12-A/2000", art := "33", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 12-A/2000", art := "32", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "6", status := .inForce, vigor := "2005-04-30", refs := [] },
     { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "2005-04-30", refs := [{ act := "Portaria 385-A/2003", art := "10", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "2005-04-30", refs := [{ act := "Portaria 385-A/2003", art := "12", sub := "n3/c", ctx := "anexo" }] },
-    { ctx := "anexo", label := "11", status := .inForce, vigor := "2005-04-30", refs := [{ act := "Portaria 385-A/2003", art := "11", sub := "n2/a", ctx := "anexo" }] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "2005-04-30", refs := [{ act := "DR 12-A/2000", art := "19", sub := "", ctx := "" }, { act := "DR 12-A/2000", art := "20", sub := "", ctx := "" }, { act := "DR 12-A/2000", art := "21", sub := "", ctx := "" }, { act := "DR 12-A/2000", art := "16", sub := "", ctx := "" }, { act := "DR 12-A/2000", art := "15", sub := "", ctx := "" }, { act := "Portaria 385-A/2003", art := "11", sub := "n2/a", ctx := "anexo" }, { act := "DR 12-A/2000", art := "23", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "2005-04-30", refs := [] },
     { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "14", status := .inForce, vigor := "2005-04-30", refs := [] },
+    { ctx := "anexo", label := "14", status := .inForce, vigor := "2005-04-30", refs := [{ act := "DR 12-A/2000", art := "27", sub := "", ctx := "" }, { act := "DR 12-A/2000", art := "28", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 46/1986", art := "19", sub := "n2/b", ctx := "" }, { act := "Lei 46/1986", art := "19", sub := "n2/c", ctx := "" }] },
+    { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 290/1986", art := "47", sub := "n1/d", ctx := "" }, { act := "Lei 46/1986", art := "19", sub := "n2/b", ctx := "" }, { act := "Lei 46/1986", art := "19", sub := "n2/c", ctx := "" }] },
     { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 12-A/2000", art := "23", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "21", status := .inForce, vigor := "2005-04-30", refs := [{ act := "Portaria 385-A/2003", art := "12", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 385-A/2003", art := "14", sub := "n1", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "14", sub := "n2", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "14", sub := "n3", ctx := "anexo" }] },
@@ -1140,7 +1140,7 @@ def a4287 : Act := { key := "Portaria 385-A/2003", title := "Portaria n.º 385-A
     { ctx := "anexo", label := "33", status := .revoked, vigor := "2005-04-30", refs := [] },
     { ctx := "anexo", label := "34", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "35", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "36", status := .inForce, vigor := "2005-04-30", refs := [] },
+    { ctx := "anexo", label := "36", status := .inForce, vigor := "2005-04-30", refs := [{ act := "DR 12-A/2000", art := "23", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "37", status := .inForce, vigor := "2005-04-30", refs := [{ act := "Portaria 385-A/2003", art := "12", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "38", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "39", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 385-A/2003", art := "14", sub := "n1", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "14", sub := "n2", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "14", sub := "n3", ctx := "anexo" }] },
@@ -1148,18 +1148,18 @@ def a4287 : Act := { key := "Portaria 385-A/2003", title := "Portaria n.º 385-A
     { ctx := "anexo", label := "41", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "42", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "43", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "44", status := .inForce, vigor := "2005-04-30", refs := [] },
+    { ctx := "anexo", label := "44", status := .inForce, vigor := "2005-04-30", refs := [{ act := "DR 12-A/2000", art := "23", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "45", status := .inForce, vigor := "2005-04-30", refs := [{ act := "Portaria 385-A/2003", art := "12", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "46", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "47", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 385-A/2003", art := "14", sub := "n1", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "14", sub := "n2", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "14", sub := "n3", ctx := "anexo" }] },
     { ctx := "anexo", label := "48", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "49", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "50", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "51", status := .inForce, vigor := "2005-04-30", refs := [] },
+    { ctx := "anexo", label := "51", status := .inForce, vigor := "2005-04-30", refs := [{ act := "DR 12-A/2000", art := "23", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "52", status := .inForce, vigor := "2005-04-30", refs := [{ act := "Portaria 385-A/2003", art := "12", sub := "n3/d", ctx := "anexo" }] },
     { ctx := "anexo", label := "53", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "54", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 385-A/2003", art := "14", sub := "n1", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "14", sub := "n2", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "14", sub := "n3", ctx := "anexo" }] },
-    { ctx := "anexo", label := "55", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "55", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DN 42-B/2000", art := "16", sub := "", ctx := "" }, { act := "DN 42-B/2000", art := "17", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "56", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "57", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "58", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1168,7 +1168,7 @@ def a4287 : Act := { key := "Portaria 385-A/2003", title := "Portaria n.º 385-A
     { ctx := "anexo", label := "61", status := .inForce, vigor := "2005-04-30", refs := [] },
     { ctx := "anexo", label := "62", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "63", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 385-A/2003", art := "14", sub := "n2", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "14", sub := "n4", ctx := "anexo" }, { act := "Portaria 385-A/2003", art := "15", sub := "", ctx := "anexo" }] },
-    { ctx := "anexo", label := "64", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "64", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 12-A/2000", art := "9", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "65", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -1191,7 +1191,7 @@ def a4288 : Act := { key := "Portaria 327/2003", title := "Portaria n.º 327/200
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 54-A/2000", art := "29", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "21", status := .inForce, vigor := "2004-02-17", refs := [] },
@@ -1227,13 +1227,13 @@ def a4293 : Act := { key := "Portaria 913-I/2003", title := "Portaria n.º 913-I
     { ctx := "corpo", label := "6-F", status := .inForce, vigor := "2017-01-01", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1303/2001", art := "1", sub := "", ctx := "" }, { act := "Portaria 1303/2001", art := "3", sub := "", ctx := "" }, { act := "Portaria 1303/2001", art := "2", sub := "", ctx := "" }, { act := "Portaria 1303/2001", art := "6", sub := "", ctx := "" }, { act := "Portaria 1303/2001", art := "7", sub := "", ctx := "" }, { act := "Portaria 1303/2001", art := "7-A", sub := "", ctx := "" }] }
 ] }
 
 /-- Portaria 1252/2003: Portaria n.º 1252/2003  - Diário da República n.º 253/2003, Série I-B de 2003-10-31 -/
 def a4298 : Act := { key := "Portaria 1252/2003", title := "Portaria n.º 1252/2003  - Diário da República n.º 253/2003, Série I-B de 2003-10-31", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "19", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "1", sub := "n1", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "1", sub := "n1/a", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "1", sub := "n1/b", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "1", sub := "n1/d", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "1", sub := "n1/c", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "1", sub := "n1/f", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "1", sub := "n1/e", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "39", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "45", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "1", sub := "n1/g", ctx := "decreto" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "1", sub := "n1", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "13", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "38", sub := "", ctx := "decreto" }] },
@@ -1241,18 +1241,18 @@ def a4298 : Act := { key := "Portaria 1252/2003", title := "Portaria n.º 1252/2
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "20", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "30", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "1", sub := "n1", ctx := "decreto" }] },
     { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "1", sub := "n1", ctx := "decreto" }] },
-    { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "4", sub := "n4", ctx := "" }] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "5", sub := "n1", ctx := "" }] },
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "5", sub := "n5", ctx := "decreto" }] },
-    { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "8", sub := "n2", ctx := "" }] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "8", sub := "n3/a", ctx := "" }, { act := "DL 168/2003", art := "8", sub := "n3", ctx := "" }] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "10", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "11", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "12", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "21", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "12", sub := "n4", ctx := "" }] },
     { ctx := "decreto", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "24", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1264,22 +1264,22 @@ def a4298 : Act := { key := "Portaria 1252/2003", title := "Portaria n.º 1252/2
     { ctx := "decreto", label := "30", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "31", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "32", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "33", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "5", sub := "n2", ctx := "" }] },
+    { ctx := "decreto", label := "33", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "14", sub := "n2/b", ctx := "" }, { act := "Portaria 1252/2003", art := "5", sub := "n2", ctx := "" }] },
     { ctx := "decreto", label := "34", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "35", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "35", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "14", sub := "n2/a", ctx := "" }, { act := "DL 168/2003", art := "14", sub := "n2/c", ctx := "" }, { act := "DL 168/2003", art := "14", sub := "n2/b", ctx := "" }] },
     { ctx := "decreto", label := "36", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "37", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "38", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "5", sub := "n5/b", ctx := "decreto" }] },
     { ctx := "decreto", label := "39", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "40", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "40", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "15", sub := "n2/d", ctx := "" }] },
     { ctx := "decreto", label := "41", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "42", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "42", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "15", sub := "n1", ctx := "" }] },
     { ctx := "decreto", label := "43", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "44", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "45", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "44", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "15", sub := "n2/e", ctx := "" }] },
+    { ctx := "decreto", label := "45", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "15", sub := "n2/f", ctx := "" }] },
     { ctx := "decreto", label := "46", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "47", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "36", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "40", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "41", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "42", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "43", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "44", sub := "", ctx := "decreto" }, { act := "Portaria 1252/2003", art := "45", sub := "", ctx := "decreto" }] },
-    { ctx := "decreto", label := "48", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "48", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/2003", art := "18", sub := "", ctx := "" }, { act := "DL 168/2003", art := "18", sub := "n2", ctx := "" }] },
     { ctx := "decreto", label := "49", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "1", sub := "n1", ctx := "" }] },
     { ctx := "decreto", label := "50", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1252/2003", art := "1", sub := "n1", ctx := "decreto" }] }
 ] }
@@ -1370,8 +1370,8 @@ def a4312 : Act := { key := "Portaria 550-E/2004", title := "Portaria n.º 550-E
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "2006-08-14", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 10/1999", art := "13", sub := "", ctx := "" }, { act := "DR 10/1999", art := "14", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 10/1999", art := "13", sub := "", ctx := "" }, { act := "DR 10/1999", art := "14", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },

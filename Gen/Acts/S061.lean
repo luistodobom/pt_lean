@@ -28,12 +28,12 @@ def a4429 : Act := { key := "Portaria 1396/2007", title := "Portaria n.º 1396/2
 
 /-- Portaria 1393/2007: Portaria n.º 1393/2007  - Diário da República n.º 206/2007, Série I de 2007-10-25 -/
 def a4430 : Act := { key := "Portaria 1393/2007", title := "Portaria n.º 1393/2007  - Diário da República n.º 206/2007, Série I de 2007-10-25", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 118/1983", art := "12", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 234/2005", art := "2", sub := "", ctx := "" }, { act := "DL 118/1983", art := "12", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1393/2007", art := "2", sub := "n6", ctx := "corpo" }, { act := "Portaria 1393/2007", art := "3", sub := "n1", ctx := "corpo" }] },
-    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 167/2005", art := "13", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 167/2005", art := "13", sub := "", ctx := "" }, { act := "Lei 53-D/2006", art := "5", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -165,7 +165,7 @@ def a4438 : Act := { key := "Portaria 220-A/2008", title := "Portaria n.º 220-A
     { ctx := "corpo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 810/2005", art := "1", sub := "", ctx := "" }, { act := "Portaria 810/2005", art := "2", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -670,7 +670,7 @@ def a4449 : Act := { key := "Portaria 229-B/2008", title := "Portaria n.º 229-B
     { ctx := "anexo", label := "18-E", status := .inForce, vigor := "2009-04-24", refs := [] },
     { ctx := "anexo", label := "18-F", status := .inForce, vigor := "2013-02-05", refs := [{ act := "Portaria 229-B/2008", art := "16", sub := "n3", ctx := "anexo" }, { act := "Portaria 229-B/2008", art := "15", sub := "n1/a", ctx := "anexo" }, { act := "Portaria 229-B/2008", art := "16", sub := "n1/a/ii", ctx := "anexo" }, { act := "Portaria 229-B/2008", art := "16", sub := "n1/a/v", ctx := "anexo" }, { act := "Portaria 229-B/2008", art := "16", sub := "n1/a/vi", ctx := "anexo" }, { act := "Portaria 229-B/2008", art := "16", sub := "n1/a/vii", ctx := "anexo" }] },
     { ctx := "anexo", label := "19", status := .inForce, vigor := "2013-02-05", refs := [] },
-    { ctx := "anexo", label := "20", status := .inForce, vigor := "2010-08-28", refs := [{ act := "Portaria 229-B/2008", art := "22", sub := "n9", ctx := "anexo" }, { act := "Portaria 229-B/2008", art := "8", sub := "n1/c", ctx := "anexo" }] },
+    { ctx := "anexo", label := "20", status := .inForce, vigor := "2010-08-28", refs := [{ act := "Portaria 229-B/2008", art := "22", sub := "n9", ctx := "anexo" }, { act := "DL 37-A/2008", art := "10", sub := "n3", ctx := "" }, { act := "Portaria 229-B/2008", art := "8", sub := "n1/c", ctx := "anexo" }] },
     { ctx := "anexo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "22", status := .inForce, vigor := "2013-04-02", refs := [] },
     { ctx := "anexo", label := "23", status := .inForce, vigor := "2009-04-24", refs := [] },
@@ -697,7 +697,7 @@ def a4450 : Act := { key := "Portaria 229-A/2008", title := "Portaria n.º 229-A
     { ctx := "anexo", label := "8", status := .inForce, vigor := "2010-08-28", refs := [] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "11", status := .inForce, vigor := "2012-10-13", refs := [] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "2012-10-13", refs := [{ act := "DL 37-A/2008", art := "10", sub := "n3", ctx := "" }] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 229-A/2008", art := "8", sub := "n3", ctx := "anexo" }] },
     { ctx := "anexo", label := "13", status := .inForce, vigor := "2012-10-13", refs := [] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 229-A/2008", art := "8", sub := "", ctx := "anexo" }] },
@@ -814,7 +814,7 @@ def a4451 : Act := { key := "Portaria 232-A/2008", title := "Portaria n.º 232-A
     { ctx := "anexo", label := "82-N", status := .inForce, vigor := "2013-02-05", refs := [{ act := "Portaria 232-A/2008", art := "5", sub := "", ctx := "anexo" }, { act := "Portaria 232-A/2008", art := "82-N", sub := "n1/f", ctx := "anexo" }, { act := "Portaria 232-A/2008", art := "82-M", sub := "n2/e", ctx := "anexo" }] },
     { ctx := "anexo", label := "82-O", status := .inForce, vigor := "2013-02-05", refs := [] },
     { ctx := "anexo", label := "83", status := .inForce, vigor := "2013-02-05", refs := [] },
-    { ctx := "anexo", label := "84", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "84", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 37-A/2008", art := "10", sub := "n3", ctx := "" }] },
     { ctx := "anexo", label := "85", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "86", status := .inForce, vigor := "2013-04-02", refs := [] },
     { ctx := "anexo", label := "87", status := .inForce, vigor := "2010-12-11", refs := [] },
@@ -1025,12 +1025,12 @@ def a4461 : Act := { key := "Portaria 383/2008", title := "Portaria n.º 383/200
     { ctx := "decreto", label := "13", status := .inForce, vigor := "2023-11-18", refs := [] },
     { ctx := "decreto", label := "13-A", status := .inForce, vigor := "2023-11-18", refs := [] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "14-A", status := .inForce, vigor := "2025-09-10", refs := [] },
+    { ctx := "decreto", label := "14-A", status := .inForce, vigor := "2025-09-10", refs := [{ act := "Lei 55-C/2025", art := "3", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "14-B", status := .inForce, vigor := "2025-09-10", refs := [] },
-    { ctx := "decreto", label := "14-C", status := .inForce, vigor := "2025-09-10", refs := [] },
+    { ctx := "decreto", label := "14-C", status := .inForce, vigor := "2025-09-10", refs := [{ act := "DL 22/2021", art := "2", sub := "n2/l", ctx := "" }] },
     { ctx := "decreto", label := "14-D", status := .inForce, vigor := "2025-09-10", refs := [{ act := "Lei 23/2007", art := "188", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "14-E", status := .inForce, vigor := "2025-09-10", refs := [] },
-    { ctx := "decreto", label := "15", status := .inForce, vigor := "2025-09-10", refs := [] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "2025-09-10", refs := [{ act := "Lei 55-C/2025", art := "4", sub := "n2", ctx := "" }, { act := "Lei 55-C/2025", art := "5", sub := "n3", ctx := "" }] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -1081,7 +1081,7 @@ def a4464 : Act := { key := "Portaria 1103/2008", title := "Portaria n.º 1103/2
     { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 84-A/2007", art := "17", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1103/2008", art := "6", sub := "n2", ctx := "anexo" }] },
@@ -1456,7 +1456,7 @@ def a4477 : Act := { key := "Portaria 1239/2008", title := "Portaria n.º 1239/2
 def a4478 : Act := { key := "Portaria 343/2008", title := "Portaria n.º 343/2008  - Diário da República n.º 84/2008, Série I de 2008-04-30", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 343/2008", art := "67", sub := "n2", ctx := "corpo" }] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 139-A/1990", art := "67", sub := "n1", ctx := "" }, { act := "Portaria 343/2008", art := "67", sub := "n2", ctx := "corpo" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -1743,7 +1743,7 @@ def a4493 : Act := { key := "Portaria 1417-A/2008", title := "Portaria n.º 1417
 def a4494 : Act := { key := "Portaria 1143/2008", title := "Portaria n.º 1143/2008  - Diário da República n.º 197/2008, Série I de 2008-10-10", articles := [
     { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 81/2008", art := "4", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 81/2008", art := "4", sub := "", ctx := "" }, { act := "Portaria 1102-E/2000", art := "14", sub := "c", ctx := "" }] },
     { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1143/2008", art := "1", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "6", status := .inForce, vigor := "2013-10-22", refs := [] },
@@ -1768,12 +1768,12 @@ def a4495 : Act := { key := "Portaria 820/2008", title := "Portaria n.º 820/200
     { ctx := "anexo", label := "9", status := .inForce, vigor := "2010-08-28", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "11", status := .inForce, vigor := "2010-08-28", refs := [] },
-    { ctx := "anexo", label := "12", status := .inForce, vigor := "2010-08-28", refs := [] },
+    { ctx := "anexo", label := "12", status := .inForce, vigor := "2010-08-28", refs := [{ act := "DL 37-A/2008", art := "6", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "13", status := .inForce, vigor := "2010-08-28", refs := [{ act := "Portaria 820/2008", art := "11", sub := "n1", ctx := "anexo" }] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "14-A", status := .inForce, vigor := "2010-08-28", refs := [{ act := "Portaria 820/2008", art := "10", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "14-B", status := .inForce, vigor := "2010-08-28", refs := [] },
-    { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 37-A/2008", art := "10", sub := "n6", ctx := "" }] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "18", status := .inForce, vigor := "2010-08-28", refs := [] },

@@ -94,10 +94,8 @@ def tgt_status(tid, label, ctx):
     if ctx:
         rows = [r for r in rows if r[0] == ctx]
     else:
-        for c in ("corpo", "anexo", "decreto"):
-            if any(r[0] == c for r in rows):
-                rows = [r for r in rows if r[0] == c]
-                break
+        # same lookup as Act.statusOf in Lean: corpo, then anexo, then decreto; never another annex
+        rows = next(([r for r in rows if r[0] == c] for c in ("corpo", "anexo", "decreto") if any(r[0] == c for r in rows)), [])
     if not rows:
         return None
     if rows[0][1]:
@@ -105,7 +103,7 @@ def tgt_status(tid, label, ctx):
     return "inForce"
 
 
-AMENDING = re.compile(r"passa(?:m)?\s+a\s+ter\s+a\s+seguinte\s+reda|proced\w*\s+[àa]\s+(?:\S+\s+)?altera[çc][ãa]o\s+d|(?:é|são)\s+aditad[oa]s?|passa(?:m)?\s+a\s+constituir|(?:é|são)\s+renumerad|(?:é|são)\s+republicad|com\s+a\s+seguinte\s+reda", re.I)
+AMENDING = re.compile(r"(?:é|são|ficam?)\s+(?:expressamente\s+)?revogad|\brevoga(?:m)?-se|passa(?:m)?\s+a\s+ter\s+a\s+seguinte\s+reda|proced\w*\s+[àa]\s+(?:\S+\s+)?altera[çc][ãa]o\s+d|(?:é|são)\s+aditad[oa]s?|passa(?:m)?\s+a\s+constituir|(?:é|são)\s+renumerad|(?:é|são)\s+republicad|com\s+a\s+seguinte\s+reda", re.I)
 EMBEDDED = re.compile(r"ARTIGO\s+\d+|\bArt\.\s*\d+\.?\s*º?\s|Artigo\s+\d+\.º(?:-[A-Z])?\s*(?:\n|\s+[A-ZÁÉÍÓÚ\[])")
 src_text, nested = {}, set()
 for aid, ctx, label, text in db.execute("select act_id, ctx, label, text from frags where kind='Artigo'"):
@@ -122,6 +120,8 @@ tipo_of = dict(db.execute("select id, tipo from acts"))
 # non-consolidated targets carry their published text only: articles added later by amendment are absent,
 # so "missing article" is never claimed for them (revocations derived by tools/dump_status.py still are)
 source_of = dict(db.execute("select id, coalesce(source, 'dre') from acts"))
+key_of_id = dict(db.execute("select id, key from acts"))
+multi_annex = {a for (a,) in db.execute("select distinct act_id from frags where ctx like 'anexo_%' and kind='Artigo'")}
 year_of = dict(db.execute("select id, ano from acts"))
 labels_any = {}
 for a_, l_ in db.execute("select act_id, label from frags where kind='Artigo'"):
@@ -142,9 +142,14 @@ for (aid, ctx, label), rl in refs.items():
         tid = key2id[tk]
         if tid not in shard_of:
             continue
+        if not tctx and tid in multi_annex:
+            continue  # e.g. DL 287/2003 carries CIMI (anexo) and CIMT (anexo2): which code is meant is unknown
         st = tgt_status(tid, tl, tctx)
         if st == "revoked":
             desc = db.execute("select amended_by from frags where act_id=? and label=? and kind='Artigo' and revoked=1 limit 1", (tid, tl)).fetchone()
+            own_key = key_of_id.get(aid)
+            if desc and own_key and re.search(r"(?:pelo/a|\])\s*" + re.escape(own_key.split(" ", 1)[1]) + r"\b|" + re.escape(own_key) + r"\s+art\.", desc[0] or ""):
+                continue  # the citing act itself revoked the target: a deliberate transitional reference
             findings.append({"kind": "DeadRef", "src": aid, "src_key": db.execute("select key from acts where id=?", (aid,)).fetchone()[0], "ctx": ctx, "label": label,
                              "ref": [tk, tl, ts, tctx], "tgt": tid, "how": how, "snippet": snip, "revoked_by": desc[0] if desc else ""})
         elif st == "toBeRevoked":
@@ -242,6 +247,10 @@ for aid, key, ctx, label, epi, text, vigor in db.execute("""select f.act_id, a.k
             findings.append({"kind": "Obsolete", "sub": sub, "src": aid, "src_key": key, "ctx": ctx, "label": label, "term": m.group(0), "tax": taxy.get(aid, False),
                              "snippet": " " + text[max(0, m.start() - 120): m.end() + 80].replace("\n", " ") + " "})
 
+# a republishing act's annex is a copy of another act's text: findings belong to that act, not to the copy
+REPUB = re.compile(r"(?:é|são)\s+republicad|republica-se|\brepublica\s+(?:o|a)\b|republica[çc][ãa]o", re.I)
+repub = {a for a, t in db.execute("select act_id, text from frags where ctx='decreto' and kind='Artigo' and (text like '%republica%')") if REPUB.search(t)}
+findings = [f for f in findings if not (f["src"] in repub and f["ctx"].startswith("anexo"))]
 for f in findings:
     f.setdefault("tax", taxy.get(f["src"], False))
     if f["kind"] == "MissingRef" and f.get("how") == "name" and year_of[f["tgt"]] > year_of[f["src"]]:

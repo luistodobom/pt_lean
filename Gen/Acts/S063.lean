@@ -248,7 +248,7 @@ def a4579 : Act := { key := "Portaria 73/2010", title := "Portaria n.º 73/2010 
 /-- Portaria 668/2010: Portaria n.º 668/2010  - Diário da República n.º 155/2010, Série I de 2010-08-11 -/
 def a4580 : Act := { key := "Portaria 668/2010", title := "Portaria n.º 668/2010  - Diário da República n.º 155/2010, Série I de 2010-08-11", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "2014-10-18", refs := [] },
-    { ctx := "decreto", label := "1-A", status := .inForce, vigor := "2010-09-27", refs := [] },
+    { ctx := "decreto", label := "1-A", status := .inForce, vigor := "2010-09-27", refs := [{ act := "DL 212/2004", art := "5", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "2015-08-01", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -324,9 +324,9 @@ def a4584 : Act := { key := "Portaria 199/2010", title := "Portaria n.º 199/201
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 199/2010", art := "7", sub := "n3", ctx := "decreto" }] },
     { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 199/2010", art := "6", sub := "", ctx := "decreto" }, { act := "Portaria 199/2010", art := "7", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 199/2010", art := "11", sub := "", ctx := "decreto" }] },
-    { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 199/2010", art := "9", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 212/2004", art := "10", sub := "n1", ctx := "" }, { act := "Portaria 199/2010", art := "9", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 199/2010", art := "9", sub := "", ctx := "decreto" }, { act := "Portaria 199/2010", art := "8", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 199/2010", art := "9", sub := "", ctx := "decreto" }, { act := "Portaria 199/2010", art := "8", sub := "", ctx := "decreto" }, { act := "DL 47/2007", art := "6", sub := "", ctx := "" }, { act := "DL 212/2004", art := "15", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -432,10 +432,10 @@ def a4589 : Act := { key := "Portaria 829/2010", title := "Portaria n.º 829/201
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 37-A/2008", art := "6", sub := "n2/a", ctx := "" }] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 829/2010", art := "10", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 37-A/2008", art := "10", sub := "n6", ctx := "" }] },
     { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 829/2010", art := "9", sub := "b", ctx := "anexo" }] },
@@ -518,7 +518,7 @@ def a4592 : Act := { key := "Portaria 1324-A/2010", title := "Portaria n.º 1324
 def a4593 : Act := { key := "Portaria 1333/2010", title := "Portaria n.º 1333/2010  - Diário da República n.º 253/2010, Série I de 2010-12-31", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 2/2010", art := "9", sub := "", ctx := "" }, { act := "Portaria 926/2010", art := "3", sub := "", ctx := "" }, { act := "Portaria 926/2010", art := "6", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -527,7 +527,7 @@ def a4593 : Act := { key := "Portaria 1333/2010", title := "Portaria n.º 1333/2
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 66-B/2007", art := "37", sub := "n2", ctx := "" }, { act := "Lei 66-B/2007", art := "37", sub := "n5", ctx := "" }, { act := "DL 75/2008", art := "13", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1333/2010", art := "9", sub := "n6", ctx := "corpo" }] },
-    { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 926/2010", art := "1", sub := "", ctx := "" }, { act := "Portaria 926/2010", art := "3", sub := "n1", ctx := "" }, { act := "Portaria 926/2010", art := "4", sub := "", ctx := "" }, { act := "Portaria 926/2010", art := "6", sub := "", ctx := "" }, { act := "Portaria 926/2010", art := "7", sub := "n2", ctx := "" }] },
     { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "14", status := .inForce, vigor := "2011-10-15", refs := [{ act := "Portaria 1333/2010", art := "2", sub := "", ctx := "corpo" }, { act := "Portaria 1333/2010", art := "9", sub := "n5", ctx := "corpo" }, { act := "Portaria 1333/2010", art := "12", sub := "n2", ctx := "corpo" }, { act := "Portaria 1333/2010", art := "12", sub := "n3", ctx := "corpo" }] },
     { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -600,8 +600,8 @@ def a4597 : Act := { key := "Portaria 1213/2010", title := "Portaria n.º 1213/2
 
 /-- Portaria 1308/2010: Portaria n.º 1308/2010  - Diário da República n.º 247/2010, Série I de 2010-12-23 -/
 def a4598 : Act := { key := "Portaria 1308/2010", title := "Portaria n.º 1308/2010  - Diário da República n.º 247/2010, Série I de 2010-12-23", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 592/2010", art := "8", sub := "c", ctx := "" }, { act := "Portaria 592/2010", art := "8", sub := "d", ctx := "" }] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 592/2010", art := "5", sub := "n1/a/i", ctx := "" }, { act := "Portaria 592/2010", art := "5", sub := "n1/b/i", ctx := "" }] }
 ] }
 
 /-- Portaria 467/2010: Portaria n.º 467/2010  - Diário da República n.º 130/2010, Série I de 2010-07-07 -/
@@ -669,11 +669,11 @@ def a4605 : Act := { key := "Portaria 1245/2010", title := "Portaria n.º 1245/2
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 37-A/2008", art := "6", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1245/2010", art := "12", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 37-A/2008", art := "10", sub := "n6", ctx := "" }] },
     { ctx := "anexo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "20", status := .inForce, vigor := "2011-06-10", refs := [] },
@@ -685,7 +685,7 @@ def a4605 : Act := { key := "Portaria 1245/2010", title := "Portaria n.º 1245/2
 
 /-- Portaria 1231/2010: Portaria n.º 1231/2010  - Diário da República n.º 237/2010, Série I de 2010-12-09 -/
 def a4606 : Act := { key := "Portaria 1231/2010", title := "Portaria n.º 1231/2010  - Diário da República n.º 237/2010, Série I de 2010-12-09", articles := [
-    { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 87/2005", art := "9", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "4", status := .revoked, vigor := "1900-01-01", refs := [] },
@@ -749,11 +749,11 @@ def a4609 : Act := { key := "Portaria 501/2010", title := "Portaria n.º 501/201
     { ctx := "anexo", label := "9", status := .inForce, vigor := "2012-07-03", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "2012-07-03", refs := [] },
     { ctx := "anexo", label := "11", status := .inForce, vigor := "2012-07-03", refs := [] },
-    { ctx := "anexo", label := "12", status := .inForce, vigor := "2012-07-03", refs := [] },
+    { ctx := "anexo", label := "12", status := .inForce, vigor := "2012-07-03", refs := [{ act := "DL 37-A/2008", art := "6", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "13", status := .inForce, vigor := "2012-07-03", refs := [{ act := "Portaria 501/2010", art := "10", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "2012-07-03", refs := [{ act := "Portaria 501/2010", art := "11", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "14-A", status := .inForce, vigor := "2012-07-03", refs := [] },
-    { ctx := "anexo", label := "15", status := .inForce, vigor := "2012-07-03", refs := [] },
+    { ctx := "anexo", label := "15", status := .inForce, vigor := "2012-07-03", refs := [{ act := "DL 37-A/2008", art := "10", sub := "n6", ctx := "" }] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "18", status := .inForce, vigor := "2012-07-03", refs := [] },
@@ -786,13 +786,13 @@ def a4611 : Act := { key := "Portaria 94/2010", title := "Portaria n.º 94/2010 
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 37-A/2008", art := "6", sub := "n2/a", ctx := "" }] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 37-A/2008", art := "10", sub := "n6", ctx := "" }] },
     { ctx := "anexo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "anexo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 37-A/2008", art := "10", sub := "n1", ctx := "" }] }
 ] }
 
 /-- Portaria 68/2010: Portaria n.º 68/2010  - Diário da República n.º 23/2010, Série I de 2010-02-03 -/

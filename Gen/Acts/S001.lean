@@ -125,11 +125,11 @@ def a266 : Act := { key := "DLR 16/1994/A", title := "Decreto Legislativo Region
 def a267 : Act := { key := "DLR 11/1994/M", title := "Decreto Legislativo Regional n.º 11/94/M  - Diário da República n.º 98/1994, 1º Suplemento, Série I-A de 1994-04-28", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 1/1987", art := "13", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 1/1987", art := "14", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 11/1994/M", art := "11", sub := "", ctx := "corpo" }] },
-    { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 1/1987", art := "7", sub := "n7", ctx := "" }, { act := "Lei 1/1987", art := "4", sub := "n1/a", ctx := "" }] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -141,7 +141,7 @@ def a267 : Act := { key := "DLR 11/1994/M", title := "Decreto Legislativo Region
     { ctx := "corpo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 11/1994/M", art := "15", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 211/1979", art := "20", sub := "n1", ctx := "" }, { act := "DL 211/1979", art := "20", sub := "n2", ctx := "" }] },
     { ctx := "corpo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -150,19 +150,19 @@ def a267 : Act := { key := "DLR 11/1994/M", title := "Decreto Legislativo Region
     { ctx := "corpo", label := "25", status := .revoked, vigor := "2021-05-01", refs := [] },
     { ctx := "corpo", label := "26", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "27", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 11/1994/M", art := "9", sub := "", ctx := "corpo" }] },
-    { ctx := "corpo", label := "28", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "29", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 11/1994/M", art := "29", sub := "", ctx := "" }] },
-    { ctx := "corpo", label := "30", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "31", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DRR 13/1993/M", art := "1", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "28", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 1/1992/M", art := "18", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "29", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 8/1990", art := "6", sub := "", ctx := "" }, { act := "DLR 11/1994/M", art := "29", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "30", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 19/1993/M", art := "1", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "31", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DRg 14/1982/M", art := "5", sub := "", ctx := "" }, { act := "DRR 13/1993/M", art := "1", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "32", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "33", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "34", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 427/1989", art := "37", sub := "", ctx := "" }, { act := "DL 427/1989", art := "38", sub := "", ctx := "" }, { act := "DL 427/1989", art := "39", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "34", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 116/1984", art := "10", sub := "", ctx := "" }, { act := "DL 409/1991", art := "6", sub := "", ctx := "" }, { act := "DL 427/1989", art := "37", sub := "", ctx := "" }, { act := "DL 427/1989", art := "38", sub := "", ctx := "" }, { act := "DL 427/1989", art := "39", sub := "", ctx := "" }, { act := "DL 407/1991", art := "1", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "35", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "36", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "37", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "38", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 24/1989/M", art := "47", sub := "", ctx := "" }, { act := "DLR 11/1994/M", art := "47", sub := "", ctx := "corpo" }] },
+    { ctx := "corpo", label := "37", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 19/1993/M", art := "19", sub := "n1", ctx := "" }] },
+    { ctx := "corpo", label := "38", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 24/1989/M", art := "47", sub := "", ctx := "" }, { act := "DLR 2/1993/M", art := "25", sub := "", ctx := "" }, { act := "DLR 11/1994/M", art := "47", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "39", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "40", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "corpo", label := "40", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 28/1992", art := "15", sub := "", ctx := "" }] }
 ] }
 
 /-- DLR 22/1994/M: Decreto Legislativo Regional n.º 22/94/M  - Diário da República n.º 212/1994, Série I-A de 1994-09-13 -/
@@ -176,10 +176,10 @@ def a268 : Act := { key := "DLR 22/1994/M", title := "Decreto Legislativo Region
 
 /-- DLR 3/1995/A: Decreto Legislativo Regional n.º 3/95/A  - Diário da República n.º 69/1995, Série I-A de 1995-03-22 -/
 def a269 : Act := { key := "DLR 3/1995/A", title := "Decreto Legislativo Regional n.º 3/95/A  - Diário da República n.º 69/1995, Série I-A de 1995-03-22", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1995-06-30", refs := [] },
-    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 247/1992", art := "2", sub := "n1", ctx := "" }] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 247/1992", art := "7", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1995-06-30", refs := [{ act := "DL 247/1992", art := "2", sub := "n1", ctx := "" }] },
+    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 247/1992", art := "11", sub := "n2", ctx := "" }] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -320,7 +320,7 @@ def a275 : Act := { key := "DLR 6/1998/A", title := "Decreto Legislativo Regiona
 
 /-- DLR 28-A/1999/M: Decreto Legislativo Regional n.º 28-A/99/M  - Diário da República n.º 279/1999, 1º Suplemento, Série I-A de 1999-11-30 -/
 def a276 : Act := { key := "DLR 28-A/1999/M", title := "Decreto Legislativo Regional n.º 28-A/99/M  - Diário da República n.º 279/1999, 1º Suplemento, Série I-A de 1999-11-30", articles := [
-    { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 8/1990", art := "6", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -443,7 +443,7 @@ def a278 : Act := { key := "DLR 2/1999/A", title := "Decreto Legislativo Regiona
     { ctx := "corpo", label := "5", status := .inForce, vigor := "2021-06-05", refs := [] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "2026-01-04", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "2021-06-05", refs := [] },
-    { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 104/1993", art := "19", sub := "", ctx := "" }, { act := "DL 325/1989", art := "9", sub := "", ctx := "" }, { act := "DL 124/1994", art := "2", sub := "", ctx := "" }, { act := "Lei 127-B/1997", art := "36", sub := "n3", ctx := "" }] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "2024-12-31", refs := [] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -501,7 +501,7 @@ def a280 : Act := { key := "DLR 7/1999/A", title := "Decreto Legislativo Regiona
     { ctx := "corpo", label := "11", status := .inForce, vigor := "2025-01-09", refs := [] },
     { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "14", status := .inForce, vigor := "2006-11-01", refs := [] },
+    { ctx := "corpo", label := "14", status := .inForce, vigor := "2006-11-01", refs := [{ act := "Lei 10/1979", art := "5", sub := "", ctx := "" }, { act := "DL 234/1981", art := "29", sub := "n1/a", ctx := "" }] },
     { ctx := "corpo", label := "15", status := .inForce, vigor := "2006-11-01", refs := [] },
     { ctx := "corpo", label := "16", status := .inForce, vigor := "2006-11-01", refs := [] },
     { ctx := "corpo", label := "17", status := .inForce, vigor := "2002-05-01", refs := [{ act := "DL 498/1972", art := "79", sub := "", ctx := "" }, { act := "DL 236/1999", art := "121", sub := "", ctx := "" }, { act := "DL 328/1999", art := "16", sub := "", ctx := "" }] },
@@ -519,7 +519,7 @@ def a281 : Act := { key := "DLR 23/1999/M", title := "Decreto Legislativo Region
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 404-A/1998", art := "23", sub := "n3", ctx := "" }] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -750,9 +750,9 @@ def a289 : Act := { key := "DLR 5/2001/A", title := "Decreto Legislativo Regiona
 /-- DLR 3/2001/M: Decreto Legislativo Regional n.º 3/2001/M  - Diário da República n.º 45/2001, Série I-A de 2001-02-22 -/
 def a290 : Act := { key := "DLR 3/2001/M", title := "Decreto Legislativo Regional n.º 3/2001/M  - Diário da República n.º 45/2001, Série I-A de 2001-02-22", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "2026-11-06", refs := [{ act := "Lei 82-E/2014", art := "68", sub := "", ctx := "" }, { act := "Lei 82-E/2014", art := "17", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "2026-11-06", refs := [{ act := "Lei 82-E/2014", art := "68", sub := "", ctx := "" }, { act := "Lei 13/1998", art := "12", sub := "a", ctx := "" }, { act := "Lei 82-E/2014", art := "17", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2-A", status := .inForce, vigor := "2013-01-01", refs := [{ act := "DLR 3/2001/M", art := "68", sub := "", ctx := "corpo" }] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 42/1991", art := "18", sub := "n5", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "2025-07-03", refs := [{ act := "Lei 82-E/2014", art := "71", sub := "", ctx := "" }, { act := "Lei 82-E/2014", art := "71", sub := "n17", ctx := "" }, { act := "Lei 82-E/2014", art := "101", sub := "n1/b", ctx := "" }] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 3/2001/M", art := "2", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -806,7 +806,7 @@ def a294 : Act := { key := "DLR 8/2002/A", title := "Decreto Legislativo Regiona
 def a295 : Act := { key := "DLR 6/2002/A", title := "Decreto Legislativo Regional n.º 6/2002/A  - Diário da República n.º 59/2002, Série I-A de 2002-03-11", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "3", status := .inForce, vigor := "2009-12-21", refs := [{ act := "DL 47344/1966", art := "2020", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2009-12-21", refs := [{ act := "DL 47344/1966", art := "2020", sub := "", ctx := "" }, { act := "DL 353-A/1989", art := "4", sub := "n2", ctx := "" }, { act := "DL 353-A/1989", art := "4", sub := "n3", ctx := "" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "2009-12-21", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "2009-12-21", refs := [] },
@@ -1265,7 +1265,7 @@ def a307 : Act := { key := "DLR 4/2003/M", title := "Decreto Legislativo Regiona
 /-- DLR 18/2003/A: Decreto Legislativo Regional n.º 18/2003/A  - Diário da República n.º 84/2003, Série I-A de 2003-04-09 -/
 def a308 : Act := { key := "DLR 18/2003/A", title := "Decreto Legislativo Regional n.º 18/2003/A  - Diário da República n.º 84/2003, Série I-A de 2003-04-09", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "2008-08-13", refs := [] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "2008-08-13", refs := [{ act := "DLR 7/1986/A", art := "16", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "2008-08-13", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "2008-08-13", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "2008-08-13", refs := [] },
@@ -1364,7 +1364,7 @@ def a308 : Act := { key := "DLR 18/2003/A", title := "Decreto Legislativo Region
 /-- DLR 31/2003/A: Decreto Legislativo Regional n.º 31/2003/A  - Diário da República n.º 149/2003, Série I-A de 2003-07-01 -/
 def a309 : Act := { key := "DLR 31/2003/A", title := "Decreto Legislativo Regional n.º 31/2003/A  - Diário da República n.º 149/2003, Série I-A de 2003-07-01", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 421/1999", art := "3", sub := "n2", ctx := "" }] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -1503,7 +1503,7 @@ def a313 : Act := { key := "DLR 5/2004/M", title := "Decreto Legislativo Regiona
     { ctx := "corpo", label := "3-B", status := .inForce, vigor := "2016-07-07", refs := [] },
     { ctx := "corpo", label := "4", status := .revoked, vigor := "2016-07-07", refs := [] },
     { ctx := "corpo", label := "4-A", status := .inForce, vigor := "2016-07-07", refs := [{ act := "DL 4/2015", art := "112", sub := "", ctx := "" }] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "2016-07-07", refs := [{ act := "Lei 2/2004", art := "12", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "2016-07-07", refs := [{ act := "Lei 49/1999", art := "33", sub := "", ctx := "" }, { act := "Lei 2/2004", art := "12", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "5-A", status := .inForce, vigor := "2016-07-07", refs := [{ act := "Lei 2/2004", art := "26-A", sub := "", ctx := "" }, { act := "Lei 2/2004", art := "26", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "5-B", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 5/2004/M", art := "5", sub := "n1", ctx := "corpo" }, { act := "DLR 5/2004/M", art := "5", sub := "n3", ctx := "corpo" }, { act := "DLR 5/2004/M", art := "5", sub := "n6", ctx := "corpo" }, { act := "DLR 5/2004/M", art := "4-A", sub := "n12", ctx := "corpo" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1855,7 +1855,7 @@ def a318 : Act := { key := "DLR 27/2005/A", title := "Decreto Legislativo Region
     { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 159/1999", art := "19", sub := "n2/a", ctx := "" }] },
     { ctx := "corpo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 27/2005/A", art := "3", sub := "", ctx := "" }] },
@@ -1871,7 +1871,7 @@ def a318 : Act := { key := "DLR 27/2005/A", title := "Decreto Legislativo Region
     { ctx := "corpo", label := "30", status := .revoked, vigor := "2015-03-06", refs := [] },
     { ctx := "corpo", label := "31", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "32", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "33", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "33", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 414/1998", art := "36", sub := "", ctx := "" }, { act := "DL 414/1998", art := "17", sub := "f", ctx := "" }] },
     { ctx := "corpo", label := "34", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "35", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "36", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1888,9 +1888,9 @@ def a318 : Act := { key := "DLR 27/2005/A", title := "Decreto Legislativo Region
     { ctx := "corpo", label := "47", status := .revoked, vigor := "2015-03-06", refs := [] },
     { ctx := "corpo", label := "48", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "49", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "50", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "50", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 159/1999", art := "19", sub := "n1", ctx := "" }] },
     { ctx := "corpo", label := "51", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 32/2002/A", art := "19", sub := "n1/c", ctx := "" }] },
-    { ctx := "corpo", label := "52", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "52", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 159/1999", art := "19", sub := "n1", ctx := "" }] },
     { ctx := "corpo", label := "53", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "54", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 27/2005/A", art := "20", sub := "", ctx := "" }, { act := "DLR 27/2005/A", art := "22", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "55", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 27/2005/A", art := "20", sub := "", ctx := "" }, { act := "DLR 27/2005/A", art := "22", sub := "", ctx := "" }] },

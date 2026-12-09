@@ -210,7 +210,7 @@ def a382 : Act := { key := "DLR 27/2009/M", title := "Decreto Legislativo Region
     { ctx := "corpo", label := "75", status := .revoked, vigor := "2025-01-01", refs := [] },
     { ctx := "corpo", label := "75-A", status := .revoked, vigor := "2025-01-01", refs := [] },
     { ctx := "corpo", label := "76", status := .revoked, vigor := "2025-01-01", refs := [] },
-    { ctx := "corpo", label := "77", status := .inForce, vigor := "2015-12-22", refs := [{ act := "DLR 27/2009/M", art := "40", sub := "", ctx := "corpo" }, { act := "DLR 27/2009/M", art := "39", sub := "n5", ctx := "corpo" }, { act := "DLR 27/2009/M", art := "39", sub := "n6", ctx := "corpo" }] },
+    { ctx := "corpo", label := "77", status := .inForce, vigor := "2015-12-22", refs := [{ act := "DLR 27/2009/M", art := "40", sub := "", ctx := "corpo" }, { act := "DLR 27/2009/M", art := "39", sub := "n5", ctx := "corpo" }, { act := "DLR 27/2009/M", art := "39", sub := "n6", ctx := "corpo" }, { act := "Lei 15/2006", art := "2", sub := "n3", ctx := "" }] },
     { ctx := "corpo", label := "78", status := .inForce, vigor := "2025-01-01", refs := [] },
     { ctx := "corpo", label := "79", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "80", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -235,7 +235,7 @@ def a383 : Act := { key := "DLR 23/2009/A", title := "Decreto Legislativo Region
     { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 23/2009/A", art := "11", sub := "", ctx := "decreto" }] },
-    { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 23/2009/A", art := "3", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 166/1993", art := "3", sub := "n1/d", ctx := "" }, { act := "DLR 23/2009/A", art := "3", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -374,7 +374,7 @@ def a386 : Act := { key := "DLR 20/2010/M", title := "Decreto Legislativo Region
     { ctx := "corpo", label := "1", status := .inForce, vigor := "2018-02-09", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "2018-02-09", refs := [] },
-    { ctx := "corpo", label := "4", status := .inForce, vigor := "2018-02-09", refs := [] },
+    { ctx := "corpo", label := "4", status := .inForce, vigor := "2018-02-09", refs := [{ act := "DLR 42/2008/M", art := "4", sub := "n1", ctx := "" }] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "2018-02-09", refs := [] },
     { ctx := "corpo", label := "6", status := .revoked, vigor := "2018-02-09", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "2018-02-09", refs := [] },
@@ -1063,7 +1063,7 @@ def a400 : Act := { key := "DLR 22/2010/M", title := "Decreto Legislativo Region
     { ctx := "corpo", label := "25", status := .inForce, vigor := "2016-03-12", refs := [] },
     { ctx := "corpo", label := "26", status := .revoked, vigor := "2016-03-12", refs := [] },
     { ctx := "corpo", label := "27", status := .inForce, vigor := "2016-03-12", refs := [] },
-    { ctx := "corpo", label := "28", status := .inForce, vigor := "2016-03-12", refs := [] },
+    { ctx := "corpo", label := "28", status := .inForce, vigor := "2016-03-12", refs := [{ act := "Lei 48/2009", art := "1-A", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "29", status := .inForce, vigor := "2016-03-12", refs := [] },
     { ctx := "corpo", label := "30", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "31", status := .inForce, vigor := "2016-03-12", refs := [] },
@@ -1154,11 +1154,11 @@ def a401 : Act := { key := "DLR 23/2010/A", title := "Decreto Legislativo Region
 def a402 : Act := { key := "DLR 14/2010/M", title := "Decreto Legislativo Regional n.º 14/2010/M  - Diário da República n.º 151/2010, Série I de 2010-08-05", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 3/2001/M", art := "2", sub := "", ctx := "" }] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 12-A/2010", art := "2", sub := "", ctx := "" }] },
-    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 2/2014", art := "120", sub := "", ctx := "" }] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 2/2014", art := "104", sub := "n1/a", ctx := "" }, { act := "Lei 2/2014", art := "120", sub := "", ctx := "" }, { act := "DLR 14/2010/M", art := "6", sub := "", ctx := "" }, { act := "Lei 2/2014", art := "122", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "LO 1/2010", art := "56", sub := "n1", ctx := "" }, { act := "Lei 12-A/2010", art := "2", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "LO 1/2010", art := "20", sub := "n1", ctx := "" }, { act := "Lei 2/2014", art := "120", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "LO 1/2010", art := "20", sub := "n1", ctx := "" }, { act := "Lei 2/2014", art := "104", sub := "n1/a", ctx := "" }, { act := "Lei 2/2014", art := "120", sub := "", ctx := "" }, { act := "DLR 14/2010/M", art := "6", sub := "", ctx := "" }, { act := "Lei 2/2014", art := "122", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 14/2010/M", art := "4", sub := "", ctx := "" }, { act := "DLR 14/2010/M", art := "5", sub := "n1/a", ctx := "" }] },
-    { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 6/2005/M", art := "17", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "LO 2/2010", art := "9", sub := "", ctx := "" }, { act := "DLR 6/2005/M", art := "17", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1221,7 +1221,7 @@ def a405 : Act := { key := "DLR 19/2011/A", title := "Decreto Legislativo Region
 
 /-- DLR 28/2011/A: Decreto Legislativo Regional n.º 28/2011/A  - Diário da República n.º 217/2011, Série I de 2011-11-11 -/
 def a406 : Act := { key := "DLR 28/2011/A", title := "Decreto Legislativo Regional n.º 28/2011/A  - Diário da República n.º 217/2011, Série I de 2011-11-11", articles := [
-    { ctx := "decreto", label := "1", status := .inForce, vigor := "2026-01-01", refs := [] },
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 15/2007/A", art := "10", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "2026-01-01", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 28/2011/A", art := "32", sub := "n1", ctx := "decreto" }, { act := "DLR 28/2011/A", art := "101", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "2026-01-01", refs := [] },
@@ -1248,10 +1248,10 @@ def a406 : Act := { key := "DLR 28/2011/A", title := "Decreto Legislativo Region
     { ctx := "decreto", label := "25", status := .inForce, vigor := "2026-01-01", refs := [] },
     { ctx := "decreto", label := "26", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 28/2011/A", art := "12", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "27", status := .inForce, vigor := "2026-01-01", refs := [] },
-    { ctx := "decreto", label := "28", status := .inForce, vigor := "2026-01-01", refs := [] },
+    { ctx := "decreto", label := "28", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 15/2012/A", art := "47", sub := "", ctx := "" }, { act := "DLR 15/2012/A", art := "49", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "29", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 28/2011/A", art := "27", sub := "n1/c", ctx := "decreto" }, { act := "DLR 28/2011/A", art := "27", sub := "n1/d", ctx := "decreto" }] },
     { ctx := "decreto", label := "30", status := .inForce, vigor := "2026-01-01", refs := [] },
-    { ctx := "decreto", label := "31", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 46/2008/A", art := "7", sub := "n1/a", ctx := "" }, { act := "DLR 46/2008/A", art := "8", sub := "", ctx := "" }, { act := "DLR 46/2008/A", art := "19", sub := "n1/a", ctx := "" }, { act := "DLR 46/2008/A", art := "20", sub := "", ctx := "" }, { act := "DLR 46/2008/A", art := "19", sub := "n1/b", ctx := "" }, { act := "DLR 46/2008/A", art := "21", sub := "", ctx := "" }, { act := "DLR 46/2008/A", art := "19", sub := "n1/c", ctx := "" }, { act := "DLR 46/2008/A", art := "22", sub := "", ctx := "" }, { act := "DLR 46/2008/A", art := "19", sub := "n1/d", ctx := "" }, { act := "DLR 46/2008/A", art := "23", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "14", sub := "n1/a", ctx := "" }, { act := "DLR 19/2008/A", art := "15", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/a", ctx := "" }, { act := "DLR 19/2008/A", art := "30", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/b", ctx := "" }, { act := "DLR 19/2008/A", art := "31", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/c", ctx := "" }, { act := "DLR 19/2008/A", art := "32", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/d", ctx := "" }, { act := "DLR 19/2008/A", art := "33", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/e", ctx := "" }, { act := "DLR 19/2008/A", art := "34", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "7", sub := "n1", ctx := "" }, { act := "DLR 47/2008/A", art := "9", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "21", sub := "n1/a", ctx := "" }, { act := "DLR 47/2008/A", art := "22", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "21", sub := "n1/b", ctx := "" }, { act := "DLR 47/2008/A", art := "23", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "21", sub := "n1/c", ctx := "" }, { act := "DLR 47/2008/A", art := "24", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "7", sub := "a", ctx := "" }, { act := "DLR 47/2008/A", art := "8", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "31", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 44/2008/A", art := "7", sub := "", ctx := "" }, { act := "DLR 8/2011/A", art := "21", sub := "", ctx := "" }, { act := "DLR 10/2011/A", art := "19", sub := "n1/a", ctx := "" }, { act := "DLR 10/2011/A", art := "20", sub := "", ctx := "" }, { act := "DLR 10/2011/A", art := "19", sub := "n1/c", ctx := "" }, { act := "DLR 10/2011/A", art := "22", sub := "", ctx := "" }, { act := "DLR 10/2011/A", art := "19", sub := "n1/b", ctx := "" }, { act := "DLR 10/2011/A", art := "21", sub := "", ctx := "" }, { act := "DLR 10/2011/A", art := "19", sub := "n1/d", ctx := "" }, { act := "DLR 10/2011/A", art := "23", sub := "", ctx := "" }, { act := "DLR 20/2008/A", art := "30", sub := "n1/a", ctx := "" }, { act := "DLR 20/2008/A", art := "31", sub := "", ctx := "" }, { act := "DLR 20/2008/A", art := "30", sub := "n1/b", ctx := "" }, { act := "DLR 20/2008/A", art := "32", sub := "", ctx := "" }, { act := "DLR 20/2008/A", art := "30", sub := "n1/c", ctx := "" }, { act := "DLR 20/2008/A", art := "33", sub := "", ctx := "" }, { act := "DLR 46/2008/A", art := "7", sub := "n1/a", ctx := "" }, { act := "DLR 46/2008/A", art := "8", sub := "", ctx := "" }, { act := "DLR 46/2008/A", art := "19", sub := "n1/a", ctx := "" }, { act := "DLR 46/2008/A", art := "20", sub := "", ctx := "" }, { act := "DLR 46/2008/A", art := "19", sub := "n1/b", ctx := "" }, { act := "DLR 46/2008/A", art := "21", sub := "", ctx := "" }, { act := "DLR 46/2008/A", art := "19", sub := "n1/c", ctx := "" }, { act := "DLR 46/2008/A", art := "22", sub := "", ctx := "" }, { act := "DLR 46/2008/A", art := "19", sub := "n1/d", ctx := "" }, { act := "DLR 46/2008/A", art := "23", sub := "", ctx := "" }, { act := "DLR 45/2008/A", art := "6", sub := "n1/a", ctx := "" }, { act := "DLR 45/2008/A", art := "7", sub := "", ctx := "" }, { act := "DLR 45/2008/A", art := "6", sub := "n1/b", ctx := "" }, { act := "DLR 45/2008/A", art := "8", sub := "", ctx := "" }, { act := "DLR 45/2008/A", art := "15", sub := "n1/a", ctx := "" }, { act := "DLR 45/2008/A", art := "16", sub := "", ctx := "" }, { act := "DLR 45/2008/A", art := "15", sub := "n1/b", ctx := "" }, { act := "DLR 45/2008/A", art := "17", sub := "", ctx := "" }, { act := "DLR 11/2011/A", art := "24", sub := "n1/b", ctx := "" }, { act := "DLR 11/2011/A", art := "26", sub := "", ctx := "" }, { act := "DLR 11/2011/A", art := "24", sub := "n1/c", ctx := "" }, { act := "DLR 11/2011/A", art := "27", sub := "", ctx := "" }, { act := "DLR 11/2011/A", art := "24", sub := "n1/d", ctx := "" }, { act := "DLR 11/2011/A", art := "28", sub := "", ctx := "" }, { act := "DLR 11/2011/A", art := "24", sub := "n1/e", ctx := "" }, { act := "DLR 11/2011/A", art := "29", sub := "", ctx := "" }, { act := "DLR 11/2011/A", art := "24", sub := "n1/f", ctx := "" }, { act := "DLR 11/2011/A", art := "30", sub := "", ctx := "" }, { act := "DLR 11/2011/A", art := "24", sub := "n1/g", ctx := "" }, { act := "DLR 11/2011/A", art := "31", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "14", sub := "n1/a", ctx := "" }, { act := "DLR 19/2008/A", art := "15", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/a", ctx := "" }, { act := "DLR 19/2008/A", art := "30", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/b", ctx := "" }, { act := "DLR 19/2008/A", art := "31", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/c", ctx := "" }, { act := "DLR 19/2008/A", art := "32", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/d", ctx := "" }, { act := "DLR 19/2008/A", art := "33", sub := "", ctx := "" }, { act := "DLR 19/2008/A", art := "29", sub := "n1/e", ctx := "" }, { act := "DLR 19/2008/A", art := "34", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "7", sub := "n1", ctx := "" }, { act := "DLR 47/2008/A", art := "9", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "21", sub := "n1/a", ctx := "" }, { act := "DLR 47/2008/A", art := "22", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "21", sub := "n1/b", ctx := "" }, { act := "DLR 47/2008/A", art := "23", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "21", sub := "n1/c", ctx := "" }, { act := "DLR 47/2008/A", art := "24", sub := "", ctx := "" }, { act := "DLR 47/2008/A", art := "7", sub := "a", ctx := "" }, { act := "DLR 47/2008/A", art := "8", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "32", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 28/2011/A", art := "3", sub := "n2", ctx := "decreto" }, { act := "DLR 28/2011/A", art := "3", sub := "n3", ctx := "decreto" }] },
     { ctx := "decreto", label := "33", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 28/2011/A", art := "31", sub := "n2", ctx := "decreto" }, { act := "DLR 28/2011/A", art := "84", sub := "n1", ctx := "decreto" }] },
     { ctx := "decreto", label := "34", status := .inForce, vigor := "2026-01-01", refs := [{ act := "DLR 28/2011/A", art := "31", sub := "n2", ctx := "decreto" }] },
@@ -1366,7 +1366,7 @@ def a407 : Act := { key := "DLR 29/2011/A", title := "Decreto Legislativo Region
     { ctx := "decreto", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "24", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "25", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 29/2011/A", art := "22", sub := "", ctx := "decreto" }] },
-    { ctx := "decreto", label := "26", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "26", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 30/2010/A", art := "17", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "27", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "28", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "29", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 29/2011/A", art := "27", sub := "", ctx := "decreto" }] },
@@ -1386,7 +1386,7 @@ def a407 : Act := { key := "DLR 29/2011/A", title := "Decreto Legislativo Region
     { ctx := "decreto", label := "43", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 29/2011/A", art := "40", sub := "", ctx := "decreto" }, { act := "DLR 29/2011/A", art := "41", sub := "", ctx := "decreto" }, { act := "DLR 29/2011/A", art := "42", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "44", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 29/2011/A", art := "41", sub := "", ctx := "decreto" }, { act := "DLR 29/2011/A", art := "42", sub := "", ctx := "decreto" }, { act := "DLR 29/2011/A", art := "11", sub := "", ctx := "decreto" }, { act := "DLR 29/2011/A", art := "14", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "45", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 29/2011/A", art := "39", sub := "", ctx := "decreto" }, { act := "DLR 29/2011/A", art := "39", sub := "n8", ctx := "decreto" }] },
-    { ctx := "decreto", label := "46", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "46", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DR 9/1990", art := "44", sub := "", ctx := "" }, { act := "DR 9/1990", art := "45", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "47", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "48", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "49", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1407,7 +1407,7 @@ def a407 : Act := { key := "DLR 29/2011/A", title := "Decreto Legislativo Region
     { ctx := "decreto", label := "64", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 29/2011/A", art := "3", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "65", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "66", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "67", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 22/2010/A", art := "31", sub := "n1/a", ctx := "" }] },
+    { ctx := "decreto", label := "67", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 12/2009/A", art := "6", sub := "n2", ctx := "" }, { act := "DLR 22/2010/A", art := "31", sub := "n1/a", ctx := "" }] },
     { ctx := "decreto", label := "68", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "69", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 29/2011/A", art := "51", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "70", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1516,7 +1516,7 @@ def a407 : Act := { key := "DLR 29/2011/A", title := "Decreto Legislativo Region
     { ctx := "decreto", label := "173", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "174", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "175", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "176", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "176", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 3/1987/A", art := "2", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "177", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "178", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 29/2011/A", art := "177", sub := "n4", ctx := "" }] },
     { ctx := "decreto", label := "179", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 29/2011/A", art := "174", sub := "n1", ctx := "decreto" }] },
@@ -1645,7 +1645,7 @@ def a409 : Act := { key := "DLR 21/2011/M", title := "Decreto Legislativo Region
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 287/2003", art := "15", sub := "n5", ctx := "" }] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 287/2003", art := "15", sub := "n5", ctx := "" }] },
-    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 60-A/2011", art := "10", sub := "", ctx := "" }] }
 ] }
 
 /-- DLR 7/2012/M: Decreto Legislativo Regional n.º 7/2012/M  - Diário da República n.º 79/2012, Série I de 2012-04-20 -/
@@ -2052,7 +2052,7 @@ def a417 : Act := { key := "DLR 22/2012/A", title := "Decreto Legislativo Region
 
 /-- DLR 20/2012/A: Decreto Legislativo Regional n.º 20/2012/A  - Diário da República n.º 77/2012, Série I de 2012-04-18 -/
 def a418 : Act := { key := "DLR 20/2012/A", title := "Decreto Legislativo Regional n.º 20/2012/A  - Diário da República n.º 77/2012, Série I de 2012-04-18", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 12/2007/A", art := "53", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -2146,13 +2146,13 @@ def a422 : Act := { key := "DLR 34/2012/M", title := "Decreto Legislativo Region
     { ctx := "anexo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "24", status := .inForce, vigor := "2016-07-16", refs := [] },
+    { ctx := "anexo", label := "24", status := .inForce, vigor := "2016-07-16", refs := [{ act := "DLR 26/2004/M", art := "48", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "24-A", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 64/2007", art := "7", sub := "", ctx := "" }, { act := "DL 64/2007", art := "8", sub := "", ctx := "" }, { act := "DL 64/2007", art := "9", sub := "", ctx := "" }, { act := "DL 64/2007", art := "11", sub := "", ctx := "" }, { act := "DL 64/2007", art := "15", sub := "", ctx := "" }, { act := "DL 64/2007", art := "16", sub := "", ctx := "" }, { act := "DL 64/2007", art := "17", sub := "", ctx := "" }, { act := "DL 64/2007", art := "19", sub := "", ctx := "" }, { act := "DL 64/2007", art := "20", sub := "", ctx := "" }, { act := "DL 64/2007", art := "26", sub := "", ctx := "" }, { act := "DL 64/2007", art := "28", sub := "", ctx := "" }, { act := "DL 64/2007", art := "30", sub := "", ctx := "" }, { act := "DL 64/2007", art := "31", sub := "", ctx := "" }, { act := "DL 64/2007", art := "32", sub := "", ctx := "" }, { act := "DL 64/2007", art := "33", sub := "", ctx := "" }, { act := "DL 64/2007", art := "36", sub := "", ctx := "" }, { act := "DL 64/2007", art := "38", sub := "", ctx := "" }, { act := "DL 64/2007", art := "39", sub := "", ctx := "" }, { act := "DL 64/2007", art := "39-C", sub := "", ctx := "" }, { act := "DL 64/2007", art := "39-K", sub := "", ctx := "" }, { act := "DL 64/2007", art := "40", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "25", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "26", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "27", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "28", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "28-A", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 17/2015/M", art := "51", sub := "n5", ctx := "" }] },
+    { ctx := "anexo", label := "28-A", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 17/2015/M", art := "51", sub := "n5", ctx := "" }, { act := "DLR 18/2014/M", art := "49", sub := "n7", ctx := "" }] },
     { ctx := "anexo", label := "29", status := .inForce, vigor := "2016-07-16", refs := [] },
     { ctx := "anexo", label := "30", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -2246,12 +2246,12 @@ def a424 : Act := { key := "DLR 17/2012/A", title := "Decreto Legislativo Region
 /-- DLR 32/2012/A: Decreto Legislativo Regional n.º 32/2012/A  - Diário da República n.º 135/2012, Série I de 2012-07-13 -/
 def a425 : Act := { key := "DLR 32/2012/A", title := "Decreto Legislativo Regional n.º 32/2012/A  - Diário da República n.º 135/2012, Série I de 2012-07-13", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 32/2012/A", art := "39", sub := "", ctx := "decreto" }, { act := "DLR 32/2012/A", art := "55", sub := "n4", ctx := "decreto" }] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 32/2012/A", art := "39", sub := "", ctx := "decreto" }, { act := "DLR 32/2012/A", art := "55", sub := "n4", ctx := "decreto" }, { act := "DLR 16/2009/A", art := "51", sub := "", ctx := "" }, { act := "DLR 16/2009/A", art := "106", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "2026-04-10", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 30/2010/A", art := "69", sub := "n3", ctx := "" }] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 32/2012/A", art := "7", sub := "", ctx := "decreto" }] },
@@ -2330,9 +2330,9 @@ def a425 : Act := { key := "DLR 32/2012/A", title := "Decreto Legislativo Region
     { ctx := "decreto", label := "83", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 32/2012/A", art := "75", sub := "", ctx := "decreto" }, { act := "DLR 32/2012/A", art := "76", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "84", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "85", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "86", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "86", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 30/2010/A", art := "93", sub := "", ctx := "" }, { act := "DLR 16/2009/A", art := "51", sub := "n1", ctx := "" }] },
     { ctx := "decreto", label := "87", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "88", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "88", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 30/2010/A", art := "10", sub := "n1/f", ctx := "" }, { act := "DLR 30/2010/A", art := "29", sub := "c", ctx := "" }] },
     { ctx := "decreto", label := "89", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 32/2012/A", art := "19", sub := "", ctx := "decreto" }, { act := "DLR 32/2012/A", art := "34", sub := "", ctx := "decreto" }, { act := "DLR 32/2012/A", art := "37", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "90", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "91", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 19/2010/A", art := "3", sub := "", ctx := "" }] },
@@ -2833,7 +2833,7 @@ def a438 : Act := { key := "DLR 17/2014/M", title := "Decreto Legislativo Region
     { ctx := "decreto", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "24", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 17/2014/M", art := "22", sub := "n1/a", ctx := "decreto" }, { act := "DLR 17/2014/M", art := "22", sub := "n1/b", ctx := "decreto" }, { act := "DLR 17/2014/M", art := "22", sub := "n1/e", ctx := "decreto" }, { act := "DLR 17/2014/M", art := "22", sub := "n1/f", ctx := "decreto" }] },
     { ctx := "decreto", label := "25", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "26", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "26", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 4/2009/M", art := "22", sub := "n2", ctx := "" }] },
     { ctx := "decreto", label := "27", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "28", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 17/2014/M", art := "20", sub := "", ctx := "" }, { act := "DLR 17/2014/M", art := "26", sub := "", ctx := "" }, { act := "DLR 17/2014/M", art := "27", sub := "", ctx := "" }] }
 ] }

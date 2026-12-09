@@ -116,7 +116,7 @@ def a1290 : Act := { key := "DL 138/1999", title := "Decreto-Lei n.º 138/99  - 
     { ctx := "corpo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "23", status := .inForce, vigor := "2004-08-24", refs := [{ act := "DL 138/1999", art := "6", sub := "", ctx := "corpo" }, { act := "DL 138/1999", art := "10", sub := "n1", ctx := "corpo" }, { act := "DL 138/1999", art := "10", sub := "n2", ctx := "corpo" }, { act := "DL 138/1999", art := "10", sub := "n3", ctx := "corpo" }, { act := "DL 138/1999", art := "12", sub := "", ctx := "corpo" }, { act := "DL 138/1999", art := "18", sub := "n1", ctx := "corpo" }, { act := "DL 138/1999", art := "18", sub := "n2", ctx := "corpo" }, { act := "DL 138/1999", art := "18", sub := "n3", ctx := "corpo" }] },
-    { ctx := "corpo", label := "24", status := .inForce, vigor := "2004-08-24", refs := [] },
+    { ctx := "corpo", label := "24", status := .inForce, vigor := "2004-08-24", refs := [{ act := "DL 10/2004", art := "13", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "25", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 138/1999", art := "23", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "26", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "27", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -136,7 +136,7 @@ def a1291 : Act := { key := "DL 236/1999", title := "Decreto-Lei n.º 236/99  - 
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "9", status := .inForce, vigor := "2008-07-28", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2008-07-28", refs := [{ act := "DL 34-A/1990", art := "12", sub := "", ctx := "" }, { act := "DL 34-A/1990", art := "13", sub := "", ctx := "" }, { act := "Lei 15/1992", art := "1", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "9-A", status := .inForce, vigor := "2009-03-09", refs := [] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -148,7 +148,7 @@ def a1291 : Act := { key := "DL 236/1999", title := "Decreto-Lei n.º 236/99  - 
     { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "20", status := .inForce, vigor := "2000-08-28", refs := [] },
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "2000-08-28", refs := [{ act := "DL 27/1994", art := "5", sub := "n2/a", ctx := "" }] },
     { ctx := "decreto", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -519,7 +519,7 @@ def a1294 : Act := { key := "DL 245/1999", title := "Decreto-Lei n.º 245/99  - 
     { ctx := "decreto", label := "2", status := .inForce, vigor := "2002-11-09", refs := [{ act := "DL 245/1999", art := "1", sub := "n1", ctx := "" }, { act := "DL 245/1999", art := "1", sub := "n2", ctx := "" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 245/1999", art := "2", sub := "i", ctx := "" }, { act := "DL 245/1999", art := "9", sub := "n1", ctx := "decreto" }, { act := "DL 245/1999", art := "12", sub := "n1", ctx := "decreto" }, { act := "DL 245/1999", art := "12", sub := "n2", ctx := "decreto" }, { act := "DL 245/1999", art := "13", sub := "n1", ctx := "decreto" }, { act := "DL 245/1999", art := "13", sub := "n2", ctx := "decreto" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 245/1999", art := "16", sub := "n1", ctx := "decreto" }, { act := "DL 245/1999", art := "16", sub := "n3", ctx := "decreto" }] },
-    { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 216/1999", art := "13", sub := "n1", ctx := "" }] },
     { ctx := "decreto", label := "5-A", status := .inForce, vigor := "2002-11-09", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 245/1999", art := "3", sub := "n2", ctx := "" }] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 245/1999", art := "4", sub := "n2", ctx := "" }] },
@@ -538,10 +538,10 @@ def a1294 : Act := { key := "DL 245/1999", title := "Decreto-Lei n.º 245/99  - 
     { ctx := "decreto", label := "25", status := .inForce, vigor := "2002-11-09", refs := [{ act := "DL 245/1999", art := "18", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "26", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "19-A", status := .inForce, vigor := "2002-11-09", refs := [{ act := "DL 245/1999", art := "1", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "19-A", status := .inForce, vigor := "2002-11-09", refs := [{ act := "DL 245/1999", art := "1", sub := "", ctx := "decreto" }, { act := "DL 148/1999", art := "10", sub := "", ctx := "" }, { act := "DL 148/1999", art := "8", sub := "", ctx := "" }, { act := "DL 148/1999", art := "11", sub := "", ctx := "" }, { act := "DL 148/1999", art := "13", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "19-B", status := .inForce, vigor := "2002-11-09", refs := [] },
     { ctx := "decreto", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "21", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 216/1999", art := "4", sub := "n1/a", ctx := "" }, { act := "DL 216/1999", art := "4", sub := "n1/b", ctx := "" }, { act := "DL 216/1999", art := "4", sub := "n1/c", ctx := "" }, { act := "DL 216/1999", art := "4", sub := "n1/d", ctx := "" }, { act := "DL 216/1999", art := "4", sub := "n1/e", ctx := "" }, { act := "DL 216/1999", art := "4", sub := "n1/f", ctx := "" }, { act := "DL 216/1999", art := "4", sub := "n1/g", ctx := "" }, { act := "DL 216/1999", art := "13", sub := "n1/a", ctx := "" }, { act := "DL 216/1999", art := "13", sub := "n1/b", ctx := "" }, { act := "DL 216/1999", art := "13", sub := "n1/c", ctx := "" }, { act := "DL 216/1999", art := "13", sub := "n1/d", ctx := "" }] },
     { ctx := "decreto", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -574,14 +574,14 @@ def a1296 : Act := { key := "DL 4/1999", title := "Decreto-Lei n.º 4/99  - Diá
 
 /-- DL 257/1999: Decreto-Lei n.º 257/99  - Diário da República n.º 156/1999, Série I-A de 1999-07-07 -/
 def a1297 : Act := { key := "DL 257/1999", title := "Decreto-Lei n.º 257/99  - Diário da República n.º 156/1999, Série I-A de 1999-07-07", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 268/1981", art := "2", sub := "", ctx := "" }, { act := "DL 268/1981", art := "5", sub := "", ctx := "" }, { act := "DL 268/1981", art := "7", sub := "", ctx := "" }, { act := "DL 268/1981", art := "8", sub := "", ctx := "" }, { act := "DL 268/1981", art := "10", sub := "", ctx := "" }, { act := "DL 268/1981", art := "11", sub := "", ctx := "" }, { act := "DL 268/1981", art := "12", sub := "", ctx := "" }, { act := "DL 268/1981", art := "14", sub := "", ctx := "" }, { act := "DL 268/1981", art := "15", sub := "", ctx := "" }, { act := "DL 268/1981", art := "16", sub := "", ctx := "" }, { act := "DL 268/1981", art := "17", sub := "", ctx := "" }, { act := "DL 268/1981", art := "18", sub := "", ctx := "" }, { act := "DL 268/1981", art := "21", sub := "", ctx := "" }, { act := "DL 268/1981", art := "36-D", sub := "", ctx := "" }, { act := "DL 268/1981", art := "38", sub := "", ctx := "" }, { act := "DL 268/1981", art := "43", sub := "", ctx := "" }, { act := "DL 268/1981", art := "46", sub := "", ctx := "" }, { act := "DL 268/1981", art := "47", sub := "", ctx := "" }, { act := "DL 268/1981", art := "50", sub := "", ctx := "" }, { act := "DL 268/1981", art := "62", sub := "", ctx := "" }, { act := "DL 268/1981", art := "113", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 41/1984", art := "6", sub := "b", ctx := "" }] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 319/1989", art := "2", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -599,7 +599,7 @@ def a1298 : Act := { key := "DL 147/1999", title := "Decreto-Lei n.º 147/99  - 
 /-- DL 323-D/2000: Decreto-Lei n.º 323-D/2000  - Diário da República n.º 292/2000, 3º Suplemento, Série I-A de 2000-12-20 -/
 def a1299 : Act := { key := "DL 323-D/2000", title := "Decreto-Lei n.º 323-D/2000  - Diário da República n.º 292/2000, 3º Suplemento, Série I-A de 2000-12-20", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 146/2000", art := "35", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -976,7 +976,7 @@ def a1311 : Act := { key := "DL 288/2000", title := "Decreto-Lei n.º 288/2000  
     { ctx := "decreto", label := "11-A", status := .inForce, vigor := "2025-04-03", refs := [] },
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "13-A", status := .inForce, vigor := "2015-01-01", refs := [{ act := "DL 288/2000", art := "14", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "13-A", status := .inForce, vigor := "2015-01-01", refs := [{ act := "DL 11/2012", art := "13", sub := "n7", ctx := "" }, { act := "DL 288/2000", art := "14", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "2025-12-25", refs := [] },
@@ -984,7 +984,7 @@ def a1311 : Act := { key := "DL 288/2000", title := "Decreto-Lei n.º 288/2000  
     { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "20", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 288/2000", art := "5", sub := "n1", ctx := "decreto" }] },
-    { ctx := "decreto", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "21", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 353-A/1989", art := "18", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "24", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -999,16 +999,16 @@ def a1312 : Act := { key := "DL 209/2000", title := "Decreto-Lei n.º 209/2000  
     { ctx := "decreto", label := "3", status := .inForce, vigor := "2000-09-07", refs := [{ act := "DL 262/1986", art := "545", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 262/1986", art := "501", sub := "", ctx := "" }, { act := "DL 262/1986", art := "503", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 495/1988", art := "1", sub := "", ctx := "" }, { act := "DL 495/1988", art := "5", sub := "", ctx := "" }] },
-    { ctx := "decreto", label := "6", status := .inForce, vigor := "2018-05-16", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2018-05-16", refs := [{ act := "DL 558/1999", art := "10", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 71/1988", art := "2", sub := "n1", ctx := "" }] },
     { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 294/1995", art := "34", sub := "n2", ctx := "" }, { act := "DL 294/1995", art := "31", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 135/1991", art := "2", sub := "n2", ctx := "" }, { act := "DL 135/1991", art := "5", sub := "", ctx := "" }, { act := "DL 135/1991", art := "6", sub := "", ctx := "" }, { act := "DL 135/1991", art := "7", sub := "n2", ctx := "" }, { act := "DL 135/1991", art := "7", sub := "n3", ctx := "" }, { act := "DL 135/1991", art := "8", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "2000-09-07", refs := [{ act := "DL 209/2000", art := "17", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1292,8 +1292,8 @@ def a1318 : Act := { key := "DL 238/2000", title := "Decreto-Lei n.º 238/2000  
 /-- DL 323-F/2000: Decreto-Lei n.º 323-F/2000  - Diário da República n.º 292/2000, 5º Suplemento, Série I-A de 2000-12-20 -/
 def a1319 : Act := { key := "DL 323-F/2000", title := "Decreto-Lei n.º 323-F/2000  - Diário da República n.º 292/2000, 5º Suplemento, Série I-A de 2000-12-20", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 560/1999", art := "4", sub := "n1/c", ctx := "" }] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 560/1999", art := "3", sub := "n2/f", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 323-F/2000", art := "3", sub := "", ctx := "corpo" }] },
@@ -1335,7 +1335,7 @@ def a1320 : Act := { key := "DL 75/2000", title := "Decreto-Lei n.º 75/2000  - 
     { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "17", status := .inForce, vigor := "2023-10-29", refs := [] },
     { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 115/1999", art := "8", sub := "", ctx := "" }] },
-    { ctx := "decreto", label := "19", status := .inForce, vigor := "2023-10-29", refs := [] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "2023-10-29", refs := [{ act := "DL 39/1998", art := "3", sub := "n1/b", ctx := "" }, { act := "DL 39/1998", art := "3", sub := "n4", ctx := "" }] },
     { ctx := "decreto", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -1734,7 +1734,7 @@ def a1333 : Act := { key := "DL 223/2000", title := "Decreto-Lei n.º 223/2000  
     { ctx := "corpo", label := "24-A", status := .inForce, vigor := "2015-04-10", refs := [] },
     { ctx := "corpo", label := "24-B", status := .inForce, vigor := "2015-04-10", refs := [] },
     { ctx := "corpo", label := "24-C", status := .inForce, vigor := "2015-04-10", refs := [] },
-    { ctx := "corpo", label := "24-D", status := .inForce, vigor := "2015-04-10", refs := [] },
+    { ctx := "corpo", label := "24-D", status := .inForce, vigor := "2015-04-10", refs := [{ act := "Lei 54/2008", art := "2", sub := "n1/a", ctx := "" }] },
     { ctx := "corpo", label := "25", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "26", status := .inForce, vigor := "2015-04-10", refs := [] },
     { ctx := "corpo", label := "27", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -2048,10 +2048,10 @@ def a1337 : Act := { key := "DL 39/2000", title := "Decreto-Lei n.º 39/2000  - 
     { ctx := "decreto", label := "7", status := .inForce, vigor := "2024-01-06", refs := [] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 427/1989", art := "6", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 265/1988", art := "5", sub := "", ctx := "" }, { act := "DL 427/1989", art := "6", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 427/1989", art := "6", sub := "", ctx := "" }] },
-    { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 265/1988", art := "5", sub := "", ctx := "" }, { act := "DL 427/1989", art := "6", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 353-A/1989", art := "18", sub := "n2", ctx := "" }, { act := "DL 353-A/1989", art := "18", sub := "n3", ctx := "" }] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 39/2000", art := "12", sub := "n4", ctx := "decreto" }] },
     { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 39/2000", art := "10", sub := "n3", ctx := "decreto" }] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -2099,7 +2099,7 @@ def a1339 : Act := { key := "DL 289/2000", title := "Decreto-Lei n.º 289/2000  
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 174/1999", art := "12", sub := "n1", ctx := "" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 30/1987", art := "27", sub := "n2", ctx := "" }, { act := "Lei 30/1987", art := "27", sub := "n3", ctx := "" }] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "1", status := .inForce, vigor := "2009-03-03", refs := [] },
     { ctx := "anexo", label := "2", status := .inForce, vigor := "2009-03-03", refs := [] },
@@ -2188,18 +2188,18 @@ def a1339 : Act := { key := "DL 289/2000", title := "Decreto-Lei n.º 289/2000  
 
 /-- DL 283/2000: Decreto-Lei n.º 283/2000  - Diário da República n.º 260/2000, Série I-A de 2000-11-10 -/
 def a1340 : Act := { key := "DL 283/2000", title := "Decreto-Lei n.º 283/2000  - Diário da República n.º 260/2000, Série I-A de 2000-11-10", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 101/1994", art := "5", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
 /-- DL 197/2000: Decreto-Lei n.º 197/2000  - Diário da República n.º 195/2000, Série I-A de 2000-08-24 -/
 def a1341 : Act := { key := "DL 197/2000", title := "Decreto-Lei n.º 197/2000  - Diário da República n.º 195/2000, Série I-A de 2000-08-24", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "2000-12-04", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "2000-12-04", refs := [{ act := "Lei 43/1999", art := "1", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 43/1999", art := "1", sub := "", ctx := "" }, { act := "Lei 43/1999", art := "6", sub := "", ctx := "" }, { act := "Lei 43/1999", art := "4", sub := "", ctx := "" }, { act := "Lei 43/1999", art := "3", sub := "n1/c", ctx := "" }] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 43/1999", art := "1", sub := "", ctx := "" }, { act := "Lei 43/1999", art := "5", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 43/1999", art := "5", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 43/1999", art := "3", sub := "n1/c", ctx := "" }] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -2218,7 +2218,7 @@ def a1341 : Act := { key := "DL 197/2000", title := "Decreto-Lei n.º 197/2000  
 def a1342 : Act := { key := "DL 152/2000", title := "Decreto-Lei n.º 152/2000  - Diário da República n.º 167/2000, Série I-A de 2000-07-21", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "2004-08-24", refs := [] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "2004-08-24", refs := [{ act := "DL 10/2004", art := "13", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .revoked, vigor := "2004-08-24", refs := [] },
     { ctx := "corpo", label := "5", status := .revoked, vigor := "2004-08-24", refs := [] },
     { ctx := "corpo", label := "6", status := .revoked, vigor := "2004-08-24", refs := [] },
@@ -2303,7 +2303,7 @@ def a1344 : Act := { key := "DL 145/2000", title := "Decreto-Lei n.º 145/2000  
 
 /-- DL 236/2000: Decreto-Lei n.º 236/2000  - Diário da República n.º 223/2000, Série I-A de 2000-09-26 -/
 def a1345 : Act := { key := "DL 236/2000", title := "Decreto-Lei n.º 236/2000  - Diário da República n.º 223/2000, Série I-A de 2000-09-26", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 269-A/1995", art := "3", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 28/1984", art := "80", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },

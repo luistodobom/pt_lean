@@ -101,6 +101,83 @@ numbers and regional adaptations of national acts being read as article cites.
 - Substantive tax loopholes beyond broken or stale references and sunsets: definitions that conflict between codes,
   and obligations with no matching RGIT sanction. This is the next pass.
 
+## Non-consolidated acts (DRE data dump), branch `non-consolidated`
+
+Series I acts that DRE does not consolidate come from the DRE data dump (`data/raw/DRE.sqlite3`).
+
+**What was loaded**
+
+| | |
+|---|---|
+| Series I acts in the dump | 286,886 |
+| Skipped: consolidated by DRE (the official consolidation wins) | 5,697 |
+| Skipped: rectifications, rulings, summaries, maps | 11,957 |
+| With text | 172,229 acts, 737,213 articles |
+| **No text in the dump** | **97,003**: everything before 1960 and ~15% of 1980–2019 |
+
+**Deriving status.** The dump gives each act as first published, and its `in_force` flag is true for 99.7% of
+acts, so it is useless. Status is derived from explicit clauses in all other acts (`tools/dump_status.py`):
+- 15,701 whole acts revoked;
+- 4,128 articles revoked;
+- 1,043 articles amended (their text here is the original and now stale).
+
+A revocation counts only if:
+- the revoking act is later than the target;
+- it ranks at least as high (a Portaria cannot revoke a Decreto-Lei);
+- a regional act only revokes acts of its own region.
+
+Implicit revocation (a law replaced without saying so) cannot be seen, so some acts still look in force.
+
+**Not claimed for these acts.** A missing article is never claimed in a non-consolidated act, since the article
+may have been added later by an amendment the dump does not apply.
+
+**Text handling.** Quoted amendments without «» (older texts) stay inside the amending article. Republication
+annexes are not treated as the republishing act's own text.
+
+**Kernel-checked findings, all sources together: 47,921**
+
+| Kind | From consolidated acts | From non-consolidated acts |
+|---|---|---|
+| DeadRef | 3,620 | 13,167 |
+| StaleCodeRef | 47 | 377 |
+| WillBreak | 49 | 35 |
+| MissingRef | 48 | 78 |
+| Obsolete | 1,287 | 23,740 |
+| Spent | 992 | 4,263 |
+| RepeatedWord | 15 | 183 |
+| BadDate | 0 | 7 |
+| EbfSunset | 13 | 0 |
+
+Dead references involving non-consolidated acts: about 19 of 20 in the final hand sample are real. Typical cases
+are a regulation still citing an article revoked decades ago; e.g. Portaria 39/2020 art. 3 applies DL 13/86 art. 3,
+which DL 321-B/90 revoked.
+
+**Impossible dates in published texts**
+
+| Act | Date |
+|---|---|
+| DL 72-H/2003 art. 14 | "até 31 de Junho de 2004" |
+| DL 206/2007 art. 4 | "até 31 de Junho de 2007" |
+| RAR 35/1992 | "31 de Novembro de 1982" (citing an EU Official Journal) |
+| Decreto 48232/1968 | "31 de Junho de 1956" |
+| Decreto 45205/1963 | "31 de Abril de 1961" |
+| Decreto 44/1981 and Decreto 621/1971 | promulgated on "0 de Março" / "00 de Dezembro" |
+
+**Tax, non-consolidated sources**
+- 550 dead references;
+- 86 stale-code references;
+- 1,513 obsolete terms.
+
+Examples:
+- **Lei 42/2018 art. 2, Lei 10-A/2017 art. 2 and DL 141/2017 art. 5** compute reductions and deadlines from
+  **CIRC art. 106** (the special payment on account), which has since been revoked. These are mostly spent
+  temporary regimes, but any that still apply now compute from nothing.
+- **Portarias 141/2016 and 162/2017** fix rates "nos termos do" DL 47/2005 art. 22 (revoked by DL 113/2017)
+  and DL 205/2006 art. 37 (revoked by DL 117/2011).
+- **Madeira and Azores regulations:**
+  - DRR 31/2024/M cites DRR 14/2024/M art. 5, revoked by DRR 12/2025/M;
+  - DRR 21/2022/A cites DRR 6/2022/A arts. 13 and 17.
+
 ## Files
 
 - `PtLaw/Basic.lean`: the model (acts, articles, statuses, refs) and the predicates.

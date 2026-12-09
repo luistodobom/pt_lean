@@ -51,28 +51,28 @@ def a4928 : Act := { key := "Portaria 195-A/2015", title := "Portaria n.º 195-A
 
 /-- Portaria 14/2015: Portaria n.º 14/2015  - Diário da República n.º 16/2015, Série I de 2015-01-23 -/
 def a4929 : Act := { key := "Portaria 14/2015", title := "Portaria n.º 14/2015  - Diário da República n.º 16/2015, Série I de 2015-01-23", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "37", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "24", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 14/2015", art := "12", sub := "", ctx := "corpo" }, { act := "Portaria 14/2015", art := "13", sub := "", ctx := "corpo" }, { act := "Portaria 14/2015", art := "16", sub := "", ctx := "corpo" }, { act := "Portaria 14/2015", art := "14", sub := "", ctx := "corpo" }, { act := "DL 172/2006", art := "33-G", sub := "n2", ctx := "" }] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 14/2015", art := "7", sub := "n2", ctx := "corpo" }, { act := "Portaria 14/2015", art := "7", sub := "n3", ctx := "corpo" }, { act := "Portaria 14/2015", art := "9", sub := "n5", ctx := "corpo" }, { act := "Portaria 14/2015", art := "9", sub := "n7", ctx := "corpo" }] },
-    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 14/2015", art := "19", sub := "", ctx := "corpo" }] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "31", sub := "n1", ctx := "" }, { act := "DL 153/2014", art := "31", sub := "n2", ctx := "" }, { act := "DL 153/2014", art := "30", sub := "n1", ctx := "" }, { act := "Portaria 14/2015", art := "7", sub := "n2", ctx := "corpo" }, { act := "Portaria 14/2015", art := "7", sub := "n3", ctx := "corpo" }, { act := "Portaria 14/2015", art := "9", sub := "n5", ctx := "corpo" }, { act := "Portaria 14/2015", art := "9", sub := "n7", ctx := "corpo" }] },
+    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "2", sub := "n2", ctx := "" }, { act := "DL 154/2014", art := "5", sub := "n1", ctx := "" }, { act := "DL 154/2014", art := "30", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "37", sub := "", ctx := "" }, { act := "Portaria 14/2015", art := "19", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "9", status := .inForce, vigor := "2015-03-03", refs := [] },
-    { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "9", status := .inForce, vigor := "2015-03-03", refs := [{ act := "DL 153/2014", art := "29", sub := "n3", ctx := "" }] },
+    { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "31", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 14/2015", art := "8", sub := "n11", ctx := "corpo" }, { act := "Portaria 14/2015", art := "9", sub := "", ctx := "corpo" }, { act := "Portaria 14/2015", art := "10", sub := "", ctx := "corpo" }, { act := "Portaria 14/2015", art := "9", sub := "n3", ctx := "corpo" }] },
-    { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 14/2015", art := "14", sub := "n1", ctx := "corpo" }, { act := "Portaria 14/2015", art := "14", sub := "n2", ctx := "corpo" }, { act := "Portaria 14/2015", art := "6", sub := "", ctx := "corpo" }, { act := "Portaria 14/2015", art := "7", sub := "", ctx := "corpo" }] },
-    { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 14/2015", art := "14", sub := "n1", ctx := "corpo" }, { act := "Portaria 14/2015", art := "14", sub := "n2", ctx := "corpo" }, { act := "DL 153/2014", art := "24", sub := "", ctx := "" }, { act := "Portaria 14/2015", art := "6", sub := "", ctx := "corpo" }, { act := "Portaria 14/2015", art := "7", sub := "", ctx := "corpo" }] },
+    { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "4", sub := "n3", ctx := "" }, { act := "DL 153/2014", art := "4", sub := "n6", ctx := "" }, { act := "DL 153/2014", art := "4", sub := "n9", ctx := "" }, { act := "DL 153/2014", art := "5", sub := "n1/c", ctx := "" }] },
+    { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "24", sub := "", ctx := "" }, { act := "DL 153/2014", art := "38", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "17", status := .inForce, vigor := "2015-03-03", refs := [{ act := "Portaria 14/2015", art := "8", sub := "n12", ctx := "corpo" }, { act := "Portaria 14/2015", art := "13", sub := "n13", ctx := "corpo" }, { act := "DL 39/2010", art := "6", sub := "n1", ctx := "" }, { act := "DL 39/2010", art := "27", sub := "n1", ctx := "" }, { act := "DL 39/2010", art := "27", sub := "n3", ctx := "" }] },
-    { ctx := "corpo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "14", sub := "", ctx := "" }, { act := "DL 153/2014", art := "15", sub := "", ctx := "" }, { act := "DL 153/2014", art := "16", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "17", status := .inForce, vigor := "2015-03-03", refs := [{ act := "Portaria 14/2015", art := "8", sub := "n12", ctx := "corpo" }, { act := "Portaria 14/2015", art := "13", sub := "n13", ctx := "corpo" }, { act := "DL 39/2010", art := "6", sub := "n1", ctx := "" }, { act := "DL 39/2010", art := "27", sub := "n1", ctx := "" }, { act := "DL 39/2010", art := "27", sub := "n3", ctx := "" }, { act := "DL 153/2014", art := "15", sub := "", ctx := "" }, { act := "DL 153/2014", art := "16", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "24", sub := "", ctx := "" }, { act := "DL 153/2014", art := "34", sub := "", ctx := "" }, { act := "DL 153/2014", art := "23", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "30", sub := "n1", ctx := "" }, { act := "DL 153/2014", art := "31", sub := "n1", ctx := "" }, { act := "DL 153/2014", art := "31", sub := "n2", ctx := "" }, { act := "DL 153/2014", art := "45", sub := "n1/a", ctx := "" }, { act := "DL 153/2014", art := "45", sub := "n1/b", ctx := "" }] },
     { ctx := "corpo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 153/2014", art := "29", sub := "n3", ctx := "" }] },
     { ctx := "corpo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -430,12 +430,12 @@ def a4940 : Act := { key := "Portaria 348/2015", title := "Portaria n.º 348/201
     { ctx := "corpo", label := "6", status := .inForce, vigor := "2026-02-28", refs := [{ act := "Portaria 348/2015", art := "4", sub := "n4", ctx := "corpo" }] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "2022-02-05", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "9", status := .inForce, vigor := "2026-02-28", refs := [{ act := "Portaria 348/2015", art := "1", sub := "n2", ctx := "corpo" }, { act := "Portaria 348/2015", art := "4", sub := "", ctx := "corpo" }] },
-    { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "9", status := .inForce, vigor := "2026-02-28", refs := [{ act := "Portaria 348/2015", art := "1", sub := "n2", ctx := "corpo" }, { act := "DL 176/2015", art := "3", sub := "n3", ctx := "" }, { act := "Portaria 348/2015", art := "4", sub := "", ctx := "corpo" }] },
+    { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 176/2015", art := "3", sub := "n3", ctx := "" }, { act := "DL 176/2015", art := "5", sub := "n4", ctx := "" }] },
     { ctx := "corpo", label := "11", status := .revoked, vigor := "2026-02-28", refs := [] },
     { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 348/2015", art := "1", sub := "n2", ctx := "corpo" }] },
-    { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "13-A", status := .inForce, vigor := "2016-06-22", refs := [] },
+    { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 176/2015", art := "2", sub := "n2", ctx := "" }] },
+    { ctx := "corpo", label := "13-A", status := .inForce, vigor := "2016-06-22", refs := [{ act := "DL 176/2015", art := "8", sub := "n1", ctx := "" }] },
     { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -898,7 +898,7 @@ def a4959 : Act := { key := "Portaria 246-A/2016", title := "Portaria n.º 246-A
     { ctx := "corpo", label := "13", status := .inForce, vigor := "2023-12-27", refs := [] },
     { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 246-A/2016", art := "12", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "14-B", status := .inForce, vigor := "2023-12-27", refs := [{ act := "Portaria 246-A/2016", art := "13", sub := "n1", ctx := "corpo" }, { act := "Portaria 246-A/2016", art := "13", sub := "n2", ctx := "corpo" }, { act := "Portaria 246-A/2016", art := "10", sub := "n4", ctx := "corpo" }, { act := "Portaria 246-A/2016", art := "7", sub := "", ctx := "corpo" }] },
-    { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 24/2016", art := "4", sub := "", ctx := "" }] }
 ] }
 
 /-- Portaria 286-A/2016: Portaria n.º 286-A/2016  - Diário da República n.º 215/2016, 1º Suplemento, Série I de 2016-11-09 -/
@@ -1088,7 +1088,7 @@ def a4964 : Act := { key := "Portaria 227/2016", title := "Portaria n.º 227/201
     { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "6", status := .inForce, vigor := "2025-07-26", refs := [{ act := "Portaria 227/2016", art := "11", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "6", status := .inForce, vigor := "2025-07-26", refs := [{ act := "DL 43/2016", art := "5", sub := "n1", ctx := "" }, { act := "DL 43/2016", art := "5", sub := "n2", ctx := "" }, { act := "Portaria 227/2016", art := "11", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 227/2016", art := "5", sub := "n2", ctx := "anexo" }] },
     { ctx := "anexo", label := "8", status := .inForce, vigor := "2025-07-26", refs := [{ act := "Portaria 227/2016", art := "3", sub := "n3", ctx := "anexo" }] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1144,7 +1144,7 @@ def a4967 : Act := { key := "Portaria 293-A/2016", title := "Portaria n.º 293-A
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "2020-03-06", refs := [{ act := "DL 262/1986", art := "167", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "2020-03-06", refs := [{ act := "DL 262/1986", art := "167", sub := "", ctx := "" }, { act := "Lei 98/2019", art := "8", sub := "n2", ctx := "" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "2017-09-14", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -1325,7 +1325,7 @@ def a4975 : Act := { key := "Portaria 254-A/2016", title := "Portaria n.º 254-A
     { ctx := "decreto", label := "6", status := .inForce, vigor := "2021-12-23", refs := [{ act := "Portaria 254-A/2016", art := "2", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "2021-12-23", refs := [] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "2021-12-23", refs := [{ act := "DL 159/2014", art := "24", sub := "", ctx := "" }] },
-    { ctx := "decreto", label := "9", status := .inForce, vigor := "2021-12-23", refs := [{ act := "Portaria 298/2019", art := "7", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2021-12-23", refs := [{ act := "Portaria 298/2019", art := "7", sub := "", ctx := "" }, { act := "Portaria 123/2021", art := "7", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 137/2014", art := "31", sub := "n1/m", ctx := "" }] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 254-A/2016", art := "9", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 254-A/2016", art := "5", sub := "", ctx := "decreto" }, { act := "Portaria 254-A/2016", art := "6", sub := "", ctx := "decreto" }, { act := "DL 159/2014", art := "11", sub := "n3", ctx := "" }] },
@@ -1388,7 +1388,7 @@ def a4977 : Act := { key := "Portaria 266/2016", title := "Portaria n.º 266/201
 def a4978 : Act := { key := "Portaria 188/2016", title := "Portaria n.º 188/2016  - Diário da República n.º 133/2016, Série I de 2016-07-13", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "2018-03-30", refs := [] },
-    { ctx := "decreto", label := "3", status := .inForce, vigor := "2023-07-29", refs := [{ act := "DL 159/2014", art := "3", sub := "", ctx := "" }, { act := "Portaria 11/2009", art := "5", sub := "", ctx := "" }, { act := "DL 202/2004", art := "8", sub := "", ctx := "" }, { act := "DL 202/2004", art := "9", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2023-07-29", refs := [{ act := "DL 159/2014", art := "3", sub := "", ctx := "" }, { act := "Decreto 44623/1962", art := "6", sub := "", ctx := "" }, { act := "Portaria 11/2009", art := "5", sub := "", ctx := "" }, { act := "DL 202/2004", art := "8", sub := "", ctx := "" }, { act := "DL 202/2004", art := "9", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 159/2014", art := "13", sub := "", ctx := "" }] },
@@ -1574,7 +1574,7 @@ def a4986 : Act := { key := "Portaria 229/2016", title := "Portaria n.º 229/201
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 229/2016", art := "11", sub := "a", ctx := "decreto" }, { act := "Portaria 229/2016", art := "11", sub := "b", ctx := "decreto" }] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 159/2014", art := "13", sub := "", ctx := "" }] },
-    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 229/2016", art := "12", sub := "", ctx := "decreto" }, { act := "Portaria 229/2016", art := "11", sub := "a", ctx := "decreto" }, { act := "Lei 111/2015", art := "22", sub := "", ctx := "" }, { act := "Portaria 229/2016", art := "18", sub := "n1/k", ctx := "decreto" }] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 229/2016", art := "12", sub := "", ctx := "decreto" }, { act := "Portaria 229/2016", art := "11", sub := "a", ctx := "decreto" }, { act := "Lei 111/2015", art := "22", sub := "", ctx := "" }, { act := "DL 103/1990", art := "16", sub := "", ctx := "" }, { act := "Portaria 229/2016", art := "18", sub := "n1/k", ctx := "decreto" }] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 229/2016", art := "11", sub := "a", ctx := "decreto" }, { act := "Portaria 229/2016", art := "11", sub := "b", ctx := "decreto" }] },
     { ctx := "decreto", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 159/2014", art := "24", sub := "", ctx := "" }, { act := "Portaria 229/2016", art := "6", sub := "n5/a", ctx := "decreto" }] },

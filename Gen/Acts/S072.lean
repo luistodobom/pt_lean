@@ -154,7 +154,7 @@ def a5113 : Act := { key := "Portaria 303/2018", title := "Portaria n.º 303/201
     { ctx := "corpo", label := "20", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "21", status := .inForce, vigor := "2018-11-27", refs := [] },
     { ctx := "corpo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 145/2016", art := "8", sub := "", ctx := "" }] }
+    { ctx := "corpo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 145/2016", art := "8", sub := "", ctx := "" }, { act := "Portaria 301-B/2016", art := "2", sub := "", ctx := "" }] }
 ] }
 
 /-- Portaria 300-A/2018: Portaria n.º 300-A/2018  - Diário da República n.º 225/2018, 1º Suplemento, Série I de 2018-11-22 -/
@@ -433,7 +433,7 @@ def a5127 : Act := { key := "Portaria 232-A/2018", title := "Portaria n.º 232-A
 /-- Portaria 240/2018: Portaria n.º 240/2018  - Diário da República n.º 166/2018, Série I de 2018-08-29 -/
 def a5128 : Act := { key := "Portaria 240/2018", title := "Portaria n.º 240/2018  - Diário da República n.º 166/2018, Série I de 2018-08-29", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 240/2018", art := "3", sub := "", ctx := "decreto" }, { act := "Portaria 240/2018", art := "1", sub := "", ctx := "decreto" }, { act := "Portaria 240/2018", art := "4", sub := "", ctx := "decreto" }] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "2019-05-30", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2019-05-30", refs := [{ act := "DL 5/2018", art := "8", sub := "n1", ctx := "" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "2019-05-30", refs := [{ act := "Lei 114/2017", art := "210", sub := "n2/a", ctx := "" }, { act := "Lei 114/2017", art := "210", sub := "n2/b", ctx := "" }, { act := "Portaria 240/2018", art := "2", sub := "n2", ctx := "" }, { act := "Portaria 240/2018", art := "2", sub := "n10", ctx := "decreto" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "2019-05-30", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -579,7 +579,7 @@ def a5133 : Act := { key := "Portaria 295-A/2018", title := "Portaria n.º 295-A
 def a5134 : Act := { key := "Portaria 37/2018", title := "Portaria n.º 37/2018  - Diário da República n.º 20/2018, Série I de 2018-01-29", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "2019-10-08", refs := [{ act := "Lei 28/2006", art := "9-A", sub := "", ctx := "" }] },
-    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 117/2017", art := "4", sub := "n2", ctx := "" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 28/2006", art := "9-A", sub := "n4", ctx := "" }, { act := "Lei 28/2006", art := "9-A", sub := "n5", ctx := "" }] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -817,7 +817,7 @@ def a5147 : Act := { key := "Portaria 65/2019", title := "Portaria n.º 65/2019 
     { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "15-A", status := .inForce, vigor := "2026-08-01", refs := [] },
+    { ctx := "decreto", label := "15-A", status := .inForce, vigor := "2026-08-01", refs := [{ act := "Lei 3/2019", art := "3", sub := "n1", ctx := "" }] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "16-A", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 65/2019", art := "15-A", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1202,7 +1202,7 @@ def a5155 : Act := { key := "Portaria 114/2019", title := "Portaria n.º 114/201
 /-- Portaria 113/2019: Portaria n.º 113/2019  - Diário da República n.º 74/2019, Série I de 2019-04-15 -/
 def a5156 : Act := { key := "Portaria 113/2019", title := "Portaria n.º 113/2019  - Diário da República n.º 74/2019, Série I de 2019-04-15", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 55/2012", art := "12-A", sub := "n3", ctx := "" }, { act := "DL 103/2006", art := "2", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 55/2012", art := "12-A", sub := "n3", ctx := "" }, { act := "Lei 28/2014", art := "4", sub := "n3", ctx := "" }, { act := "DL 103/2006", art := "2", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "2019-04-16", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }

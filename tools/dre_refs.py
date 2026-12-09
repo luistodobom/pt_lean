@@ -53,7 +53,8 @@ for name, cs in cand.items():
         alias[name] = max(cs)[2]
 for name, vc in votes.items():
     k, n = vc.most_common(1)[0]
-    if n >= 2 or name not in alias:
+    # the act's own approving article (latest, not revoked) wins; votes only fill names nobody approves
+    if name not in alias and (n >= 2 or len(vc) == 1):
         alias[name] = k
 FIXED = {"lei geral tributaria": "DL 398/1998", "codigo do imposto sobre o rendimento das pessoas singulares": "Lei 82-E/2014",
          "codigo do imposto sobre o rendimento das pessoas coletivas": "Lei 2/2014", "codigo do imposto sobre o rendimento das pessoas colectivas": "Lei 2/2014",

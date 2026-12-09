@@ -420,8 +420,8 @@ def a4373 : Act := { key := "Portaria 1416-A/2006", title := "Portaria n.º 1416
 /-- Portaria 657-A/2006: Portaria n.º 657-A/2006  - Diário da República n.º 124/2006, 1º Suplemento, Série I-B de 2006-06-29 -/
 def a4374 : Act := { key := "Portaria 657-A/2006", title := "Portaria n.º 657-A/2006  - Diário da República n.º 124/2006, 1º Suplemento, Série I-B de 2006-06-29", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 657-A/2006", art := "8", sub := "n1/a", ctx := "" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 657-A/2006", art := "1", sub := "n1", ctx := "decreto" }, { act := "Portaria 657-A/2006", art := "2", sub := "", ctx := "decreto" }, { act := "Portaria 657-A/2006", art := "3", sub := "n1", ctx := "" }, { act := "Portaria 657-A/2006", art := "3", sub := "n4", ctx := "" }, { act := "Portaria 657-A/2006", art := "3", sub := "n8", ctx := "" }, { act := "Portaria 657-A/2006", art := "8", sub := "", ctx := "" }, { act := "Portaria 657-A/2006", art := "9", sub := "", ctx := "" }, { act := "Portaria 657-A/2006", art := "11", sub := "", ctx := "" }, { act := "Portaria 657-A/2006", art := "13", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "2", status := .inForce, vigor := "2009-10-29", refs := [] },
     { ctx := "anexo", label := "3", status := .inForce, vigor := "2006-12-20", refs := [] },
@@ -565,9 +565,9 @@ def a4377 : Act := { key := "Portaria 1230/2006", title := "Portaria n.º 1230/2
 
 /-- Portaria 1211/2006: Portaria n.º 1211/2006  - Diário da República n.º 218/2006, Série I de 2006-11-13 -/
 def a4378 : Act := { key := "Portaria 1211/2006", title := "Portaria n.º 1211/2006  - Diário da República n.º 218/2006, Série I de 2006-11-13", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 326/1999", art := "4", sub := "n1", ctx := "" }] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 326/1999", art := "4", sub := "n1", ctx := "" }, { act := "DL 94/2006", art := "7", sub := "n3", ctx := "" }, { act := "DL 94/2006", art := "8", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "2008-04-16", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 94/2006", art := "3", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "2008-04-16", refs := [{ act := "DL 326/1999", art := "8", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "2008-04-16", refs := [] },
@@ -579,16 +579,16 @@ def a4378 : Act := { key := "Portaria 1211/2006", title := "Portaria n.º 1211/2
     { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 326/1999", art := "7", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "13", status := .inForce, vigor := "2008-04-16", refs := [] },
     { ctx := "corpo", label := "14", status := .inForce, vigor := "2008-04-16", refs := [] },
-    { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1211/2006", art := "4", sub := "n1", ctx := "corpo" }, { act := "Portaria 1211/2006", art := "6", sub := "n4/d", ctx := "corpo" }, { act := "Portaria 1211/2006", art := "13", sub := "", ctx := "corpo" }] },
+    { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 94/2006", art := "7", sub := "", ctx := "" }, { act := "DL 94/2006", art := "4", sub := "", ctx := "" }, { act := "Portaria 1211/2006", art := "4", sub := "n1", ctx := "corpo" }, { act := "Portaria 1211/2006", art := "6", sub := "n4/d", ctx := "corpo" }, { act := "Portaria 1211/2006", art := "13", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "15-A", status := .inForce, vigor := "2008-04-16", refs := [] },
-    { ctx := "corpo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 94/2006", art := "7", sub := "n3", ctx := "" }] },
     { ctx := "corpo", label := "17", status := .inForce, vigor := "2008-04-16", refs := [{ act := "Portaria 1211/2006", art := "6", sub := "n4/d", ctx := "corpo" }, { act := "Portaria 1211/2006", art := "13", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
 /-- Portaria 931/2006: Portaria n.º 931/2006  - Diário da República n.º 174/2006, Série I de 2006-09-08 -/
 def a4379 : Act := { key := "Portaria 931/2006", title := "Portaria n.º 931/2006  - Diário da República n.º 174/2006, Série I de 2006-09-08", articles := [
-    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 5/2006", art := "3", sub := "n5/a", ctx := "" }, { act := "Lei 5/2006", art := "3", sub := "n5/c", ctx := "" }] }
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 12/2011", art := "3", sub := "n2", ctx := "" }, { act := "Lei 5/2006", art := "3", sub := "n5/a", ctx := "" }, { act := "Lei 5/2006", art := "3", sub := "n5/c", ctx := "" }] }
 ] }
 
 /-- Portaria 736/2006: Portaria n.º 736/2006  - Diário da República n.º 143/2006, Série I de 2006-07-26 -/
@@ -644,7 +644,7 @@ def a4383 : Act := { key := "Portaria 657-C/2006", title := "Portaria n.º 657-C
 
 /-- Portaria 91/2006: Portaria n.º 91/2006  - Diário da República n.º 20/2006, Série I-B de 2006-01-27 -/
 def a4384 : Act := { key := "Portaria 91/2006", title := "Portaria n.º 91/2006  - Diário da República n.º 20/2006, Série I-B de 2006-01-27", articles := [
-    { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 398/1998", art := "64", sub := "n2/a", ctx := "" }] },
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 118/1992", art := "3", sub := "n1", ctx := "" }, { act := "DL 398/1998", art := "64", sub := "n2/a", ctx := "" }] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -754,10 +754,10 @@ def a4395 : Act := { key := "Portaria 1594/2007", title := "Portaria n.º 1594/2
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 131/1995", art := "5", sub := "", ctx := "" }, { act := "DL 131/1995", art := "272-B", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1594/2007", art := "11", sub := "", ctx := "corpo" }] },
-    { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 131/1995", art := "210-F", sub := "n1/g", ctx := "" }] },
+    { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 324/2007", art := "19", sub := "n1", ctx := "" }, { act := "DL 131/1995", art := "210-F", sub := "n1/g", ctx := "" }] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "2012-10-01", refs := [{ act := "DL 224/1984", art := "110", sub := "n6", ctx := "" }, { act := "DL 403/1986", art := "75", sub := "n6", ctx := "" }] },
     { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 324/2007", art := "18", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 131/1995", art := "210-A", sub := "", ctx := "" }, { act := "DL 131/1995", art := "210-R", sub := "", ctx := "" }, { act := "DL 131/1995", art := "272-A", sub := "", ctx := "" }, { act := "DL 131/1995", art := "272-C", sub := "", ctx := "" }] }
 ] }
 
@@ -990,7 +990,7 @@ def a4412 : Act := { key := "Portaria 784/2007", title := "Portaria n.º 784/200
     { ctx := "corpo", label := "6", status := .inForce, vigor := "2016-04-25", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 16/1994", art := "75", sub := "", ctx := "" }] }
 ] }
 
 /-- Portaria 373/2007: Portaria n.º 373/2007  - Diário da República n.º 64/2007, Série I de 2007-03-30 -/
@@ -1017,7 +1017,7 @@ def a4415 : Act := { key := "Portaria 8-B/2007", title := "Portaria n.º 8-B/200
     { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 8-B/2007", art := "51", sub := "n1", ctx := "corpo" }, { act := "Portaria 8-B/2007", art := "53", sub := "n1", ctx := "corpo" }, { act := "Portaria 8-B/2007", art := "53", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 8-B/2007", art := "56", sub := "b", ctx := "corpo" }, { act := "Portaria 8-B/2007", art := "11", sub := "", ctx := "corpo" }] },
-    { ctx := "corpo", label := "15", status := .inForce, vigor := "2026-08-28", refs := [{ act := "Portaria 8-B/2007", art := "57", sub := "", ctx := "corpo" }] },
+    { ctx := "corpo", label := "15", status := .inForce, vigor := "2026-08-28", refs := [{ act := "Portaria 8-B/2007", art := "57", sub := "", ctx := "corpo" }, { act := "DL 119/1999", art := "46", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 8-B/2007", art := "69", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 8-B/2007", art := "77", sub := "n3", ctx := "corpo" }] },
@@ -1029,11 +1029,11 @@ def a4415 : Act := { key := "Portaria 8-B/2007", title := "Portaria n.º 8-B/200
 
 /-- Portaria 170/2007: Portaria n.º 170/2007  - Diário da República n.º 26/2007, Série I de 2007-02-06 -/
 def a4416 : Act := { key := "Portaria 170/2007", title := "Portaria n.º 170/2007  - Diário da República n.º 26/2007, Série I de 2007-02-06", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 381/1998", art := "12", sub := "n3", ctx := "" }, { act := "DL 381/1998", art := "14", sub := "n5", ctx := "" }] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 381/1998", art := "12", sub := "n3", ctx := "" }, { act := "DL 381/1998", art := "14", sub := "n5", ctx := "" }, { act := "DL 20/2007", art := "1", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "2007-02-11", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "2007-02-11", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 381/1998", art := "12", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 381/1998", art := "12", sub := "", ctx := "" }, { act := "DL 20/2007", art := "1", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "2007-02-11", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1044,7 +1044,7 @@ def a4416 : Act := { key := "Portaria 170/2007", title := "Portaria n.º 170/200
     { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "16", status := .inForce, vigor := "2009-03-21", refs := [{ act := "DL 381/1998", art := "2", sub := "b", ctx := "" }] }
+    { ctx := "corpo", label := "16", status := .inForce, vigor := "2009-03-21", refs := [{ act := "DL 381/1998", art := "2", sub := "b", ctx := "" }, { act := "DL 20/2007", art := "1", sub := "", ctx := "" }] }
 ] }
 
 /-- Portaria 1395/2007: Portaria n.º 1395/2007  - Diário da República n.º 206/2007, Série I de 2007-10-25 -/
@@ -1058,12 +1058,12 @@ def a4422 : Act := { key := "Portaria 1395/2007", title := "Portaria n.º 1395/2
 
 /-- Portaria 1402/2007: Portaria n.º 1402/2007  - Diário da República n.º 207/2007, Série I de 2007-10-26 -/
 def a4423 : Act := { key := "Portaria 1402/2007", title := "Portaria n.º 1402/2007  - Diário da República n.º 207/2007, Série I de 2007-10-26", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 118/1983", art := "12", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 234/2005", art := "2", sub := "", ctx := "" }, { act := "DL 118/1983", art := "12", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 1402/2007", art := "2", sub := "n6", ctx := "corpo" }, { act := "Portaria 1402/2007", art := "3", sub := "n1", ctx := "corpo" }] },
-    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 212/2005", art := "7", sub := "", ctx := "" }, { act := "Lei 53-D/2006", art := "7", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -1071,7 +1071,7 @@ def a4423 : Act := { key := "Portaria 1402/2007", title := "Portaria n.º 1402/2
 
 /-- Portaria 1513/2007: Portaria n.º 1513/2007  - Diário da República n.º 230/2007, Série I de 2007-11-29 -/
 def a4424 : Act := { key := "Portaria 1513/2007", title := "Portaria n.º 1513/2007  - Diário da República n.º 230/2007, Série I de 2007-11-29", articles := [
-    { ctx := "decreto", label := "1", status := .inForce, vigor := "2025-05-24", refs := [{ act := "Lei 33/1999", art := "41", sub := "", ctx := "" }, { act := "Lei 7/2007", art := "5", sub := "n3", ctx := "" }] },
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2025-05-24", refs := [{ act := "Lei 6/2013", art := "2", sub := "p", ctx := "" }, { act := "Lei 33/1999", art := "41", sub := "", ctx := "" }, { act := "Lei 7/2007", art := "5", sub := "n3", ctx := "" }] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "2025-05-24", refs := [{ act := "DL 47344/1966", art := "1318", sub := "", ctx := "" }, { act := "DL 47344/1966", art := "1323", sub := "", ctx := "" }, { act := "Portaria 1513/2007", art := "7", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "2025-05-24", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "2025-05-24", refs := [{ act := "Portaria 1513/2007", art := "3", sub := "n1", ctx := "decreto" }] },

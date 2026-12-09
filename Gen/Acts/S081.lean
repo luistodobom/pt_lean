@@ -6,9 +6,9 @@ open PtLaw
 /-- Resolução da Assembleia Legislativa Regional 15/2003/M: Resolução da Assembleia Legislativa Regional n.º 15/2003/M  - Diário da República n.º 191/2003, Série I-B de 2003-08-20 -/
 def a5670 : Act := { key := "Resolução da Assembleia Legislativa Regional 15/2003/M", title := "Resolução da Assembleia Legislativa Regional n.º 15/2003/M  - Diário da República n.º 191/2003, Série I-B de 2003-08-20", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 10-A/2000/M", art := "36", sub := "", ctx := "" }, { act := "DLR 10-A/2000/M", art := "36-B", sub := "", ctx := "" }, { act := "DLR 10-A/2000/M", art := "36-C", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 10-A/2000/M", art := "36-F", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DLR 10-A/2000/M", art := "36-J", sub := "", ctx := "" }, { act := "DLR 10-A/2000/M", art := "36-K", sub := "", ctx := "" }, { act := "DL 149/2002", art := "7", sub := "", ctx := "" }] }
 ] }
 
 /-- Resolução da Assembleia Legislativa Regional 1/2005/A: Resolução da Assembleia Legislativa Regional n.º 1/2005/A  - Diário da República n.º 14/2005, Série I-B de 2005-01-20 -/
@@ -851,7 +851,7 @@ def a5727 : Act := { key := "RCM 73/1996", title := "Resolução do Conselho de 
     { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "RCM 73/1996", art := "17", sub := "n3", ctx := "anexo" }, { act := "RCM 73/1996", art := "18", sub := "n3", ctx := "anexo" }] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "10", status := .inForce, vigor := "1996-05-30", refs := [{ act := "RCM 73/1996", art := "5", sub := "n5", ctx := "anexo" }, { act := "RCM 73/1996", art := "4", sub := "n2", ctx := "anexo" }, { act := "RCM 73/1996", art := "5", sub := "n2", ctx := "anexo" }, { act := "RCM 73/1996", art := "34", sub := "", ctx := "anexo" }, { act := "RCM 73/1996", art := "36", sub := "", ctx := "anexo" }, { act := "RCM 73/1996", art := "4", sub := "n6", ctx := "anexo" }] },
+    { ctx := "anexo", label := "10", status := .inForce, vigor := "1996-05-30", refs := [{ act := "RCM 73/1996", art := "5", sub := "n5", ctx := "anexo" }, { act := "RCM 73/1996", art := "4", sub := "n2", ctx := "anexo" }, { act := "RCM 73/1996", art := "5", sub := "n2", ctx := "anexo" }, { act := "RCM 73/1996", art := "34", sub := "", ctx := "anexo" }, { act := "RCM 73/1996", art := "36", sub := "", ctx := "anexo" }, { act := "DL 33/1996", art := "5", sub := "n1/b", ctx := "" }, { act := "RCM 73/1996", art := "4", sub := "n6", ctx := "anexo" }] },
     { ctx := "anexo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "RCM 73/1996", art := "25", sub := "", ctx := "anexo" }, { act := "RCM 73/1996", art := "15", sub := "", ctx := "anexo" }, { act := "RCM 73/1996", art := "24", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "RCM 73/1996", art := "9", sub := "", ctx := "anexo" }, { act := "RCM 73/1996", art := "10", sub := "n1", ctx := "anexo" }, { act := "RCM 73/1996", art := "10", sub := "n2", ctx := "anexo" }, { act := "RCM 73/1996", art := "9", sub := "n1/a", ctx := "anexo" }] },
     { ctx := "anexo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -875,9 +875,9 @@ def a5727 : Act := { key := "RCM 73/1996", title := "Resolução do Conselho de 
     { ctx := "anexo", label := "31", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "32", status := .inForce, vigor := "1900-01-01", refs := [{ act := "RCM 73/1996", art := "30", sub := "n3", ctx := "anexo" }] },
     { ctx := "anexo", label := "33", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "34", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "35", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "36", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "34", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 33/1996", art := "3", sub := "", ctx := "" }, { act := "DL 33/1996", art := "490", sub := "n3", ctx := "" }] },
+    { ctx := "anexo", label := "35", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 33/1996", art := "5", sub := "", ctx := "" }, { act := "DL 33/1996", art := "6", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "36", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 33/1996", art := "7", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "37", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "38", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "39", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -896,7 +896,7 @@ def a5735 : Act := { key := "RCM 92/1999", title := "Resolução do Conselho de 
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 69/1990", art := "25", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1095,7 +1095,7 @@ def a5735 : Act := { key := "RCM 92/1999", title := "Resolução do Conselho de 
     { ctx := "decreto", label := "201", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "202", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "203", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "204", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "204", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 69/1990", art := "19", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "205", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "206", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "207", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1149,7 +1149,7 @@ def a5746 : Act := { key := "RCM 103/2005", title := "Resolução do Conselho de
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 468/1971", art := "3", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "RCM 103/2005", art := "25", sub := "", ctx := "" }] },
@@ -1200,7 +1200,7 @@ def a5746 : Act := { key := "RCM 103/2005", title := "Resolução do Conselho de
     { ctx := "decreto", label := "58", status := .inForce, vigor := "2016-10-24", refs := [{ act := "RCM 103/2005", art := "11", sub := "", ctx := "" }, { act := "RCM 103/2005", art := "22", sub := "", ctx := "" }, { act := "RCM 103/2005", art := "23", sub := "n4", ctx := "" }] },
     { ctx := "decreto", label := "59", status := .inForce, vigor := "2016-10-24", refs := [] },
     { ctx := "decreto", label := "60", status := .inForce, vigor := "2016-10-24", refs := [{ act := "DL 159/2012", art := "11", sub := "n3", ctx := "" }, { act := "DL 159/2012", art := "11", sub := "n5", ctx := "" }] },
-    { ctx := "decreto", label := "61", status := .inForce, vigor := "2016-10-24", refs := [] },
+    { ctx := "decreto", label := "61", status := .inForce, vigor := "2016-10-24", refs := [{ act := "DL 124/2004", art := "47", sub := "n1/b", ctx := "" }] },
     { ctx := "decreto", label := "62", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "63", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "64", status := .inForce, vigor := "1900-01-01", refs := [{ act := "RCM 103/2005", art := "62", sub := "n4", ctx := "decreto" }] },
@@ -1231,7 +1231,7 @@ def a5746 : Act := { key := "RCM 103/2005", title := "Resolução do Conselho de
     { ctx := "decreto", label := "88", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "89", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "90", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "91", status := .inForce, vigor := "1900-01-01", refs := [{ act := "RCM 103/2005", art := "93", sub := "", ctx := "" }, { act := "RCM 103/2005", art := "94", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "91", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 309/1993", art := "17", sub := "", ctx := "" }, { act := "RCM 103/2005", art := "93", sub := "", ctx := "" }, { act := "RCM 103/2005", art := "94", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "92", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "93", status := .inForce, vigor := "2016-10-24", refs := [] },
     { ctx := "decreto", label := "94", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1246,7 +1246,7 @@ def a5746 : Act := { key := "RCM 103/2005", title := "Resolução do Conselho de
 /-- RCM 117/2007: Resolução do Conselho de Ministros n.º 117/2007  - Diário da República n.º 162/2007, Série I de 2007-08-23 -/
 def a5754 : Act := { key := "RCM 117/2007", title := "Resolução do Conselho de Ministros n.º 117/2007  - Diário da República n.º 162/2007, Série I de 2007-08-23", articles := [
     { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 19/1993", art := "3", sub := "", ctx := "" }, { act := "DR 10/2000", art := "3", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1309,7 +1309,7 @@ def a5754 : Act := { key := "RCM 117/2007", title := "Resolução do Conselho de
     { ctx := "anexo", label := "62", status := .inForce, vigor := "1900-01-01", refs := [{ act := "RCM 117/2007", art := "43", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "63", status := .inForce, vigor := "1900-01-01", refs := [{ act := "RCM 117/2007", art := "47", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "64", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "65", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 380/1999", art := "104", sub := "n1", ctx := "" }] },
+    { ctx := "anexo", label := "65", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 19/1993", art := "22", sub := "", ctx := "" }, { act := "DL 380/1999", art := "104", sub := "n1", ctx := "" }] },
     { ctx := "anexo", label := "66", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "67", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -1440,7 +1440,7 @@ def a5767 : Act := { key := "RCM 57/2010", title := "Resolução do Conselho de 
 /-- RCM 11-A/2011: Resolução do Conselho de Ministros n.º 11-A/2011  - Diário da República n.º 25/2011, 1º Suplemento, Série I de 2011-02-04 -/
 def a5768 : Act := { key := "RCM 11-A/2011", title := "Resolução do Conselho de Ministros n.º 11-A/2011  - Diário da República n.º 25/2011, 1º Suplemento, Série I de 2011-02-04", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 519-C/1979", art := "4", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -2025,6 +2025,205 @@ def a5945 : Act := { key := "RCM 41-A/2022", title := "Resolução do Conselho d
     { ctx := "anexo", label := "4", status := .revoked, vigor := "2022-10-25", refs := [] },
     { ctx := "anexo", label := "5", status := .revoked, vigor := "2022-10-25", refs := [] },
     { ctx := "anexo", label := "6", status := .revoked, vigor := "2022-10-25", refs := [] }
+] }
+
+/-- Decreto 42797/1960: Decreto n.º 42797 - Diário do Governo n.º 1/1960, Série I de 1960-01-04. -/
+def a80510 : Act := { key := "Decreto 42797/1960", title := "Decreto n.º 42797 - Diário do Governo n.º 1/1960, Série I de 1960-01-04.", articles := [
+    { ctx := "decreto", label := "único", status := .inForce, vigor := "1960-01-04", refs := [] }
+] }
+
+/-- Decreto 42798/1960: Decreto n.º 42798 - Diário do Governo n.º 1/1960, Série I de 1960-01-04. -/
+def a80512 : Act := { key := "Decreto 42798/1960", title := "Decreto n.º 42798 - Diário do Governo n.º 1/1960, Série I de 1960-01-04.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1960-01-04", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1960-01-04", refs := [] }
+] }
+
+/-- Portaria 17521/1960: Portaria n.º 17521 - Diário do Governo n.º 3/1960, Série I de 1960-01-06. -/
+def a80520 : Act := { key := "Portaria 17521/1960", title := "Portaria n.º 17521 - Diário do Governo n.º 3/1960, Série I de 1960-01-06.", articles := [
+    { ctx := "decreto", label := "37", status := .inForce, vigor := "1960-01-06", refs := [] },
+    { ctx := "decreto", label := "38", status := .inForce, vigor := "1960-01-06", refs := [{ act := "Portaria 17521/1960", art := "1356", sub := "n9", ctx := "decreto" }, { act := "Portaria 17521/1960", art := "1371", sub := "", ctx := "decreto" }] }
+] }
+
+/-- Portaria 17524/1960: Portaria n.º 17524 - Diário do Governo n.º 4/1960, Série I de 1960-01-07. -/
+def a80526 : Act := { key := "Portaria 17524/1960", title := "Portaria n.º 17524 - Diário do Governo n.º 4/1960, Série I de 1960-01-07.", articles := [
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1960-01-07", refs := [] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "1960-01-07", refs := [] },
+    { ctx := "decreto", label := "34", status := .inForce, vigor := "1960-01-07", refs := [] },
+    { ctx := "decreto", label := "60", status := .inForce, vigor := "1960-01-07", refs := [] },
+    { ctx := "decreto", label := "66", status := .inForce, vigor := "1960-01-07", refs := [] }
+] }
+
+/-- Portaria 17525/1960: Portaria n.º 17525 - Diário do Governo n.º 5/1960, Série I de 1960-01-08. -/
+def a80527 : Act := { key := "Portaria 17525/1960", title := "Portaria n.º 17525 - Diário do Governo n.º 5/1960, Série I de 1960-01-08.", articles := [
+    { ctx := "decreto", label := "210", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "213", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "217", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "204", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "206", status := .inForce, vigor := "1960-01-08", refs := [{ act := "Portaria 17525/1960", art := "213", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "214", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "215", status := .inForce, vigor := "1960-01-08", refs := [{ act := "Portaria 17525/1960", art := "225", sub := "n2", ctx := "decreto" }] },
+    { ctx := "decreto", label := "224", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "235", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "1283", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "1286", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "1287", status := .inForce, vigor := "1960-01-08", refs := [{ act := "Portaria 17525/1960", art := "1277", sub := "n3", ctx := "decreto" }] },
+    { ctx := "decreto", label := "1483", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "1488", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "1489", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "1493", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "1494", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "1495", status := .inForce, vigor := "1960-01-08", refs := [] },
+    { ctx := "decreto", label := "1500", status := .inForce, vigor := "1960-01-08", refs := [{ act := "Portaria 17525/1960", art := "1483", sub := "", ctx := "decreto" }, { act := "Portaria 17525/1960", art := "1494", sub := "n5", ctx := "decreto" }] },
+    { ctx := "decreto", label := "1499", status := .inForce, vigor := "1960-01-08", refs := [{ act := "Portaria 17525/1960", art := "1360", sub := "n4", ctx := "decreto" }, { act := "Portaria 17525/1960", art := "1371", sub := "", ctx := "decreto" }, { act := "Portaria 17525/1960", art := "1619", sub := "n12", ctx := "decreto" }] },
+    { ctx := "decreto", label := "1191", status := .inForce, vigor := "1960-01-08", refs := [] }
+] }
+
+/-- Decreto 42799/1960: Decreto n.º 42799 - Diário do Governo n.º 6/1960, Série I de 1960-01-09. -/
+def a80529 : Act := { key := "Decreto 42799/1960", title := "Decreto n.º 42799 - Diário do Governo n.º 6/1960, Série I de 1960-01-09.", articles := [
+    { ctx := "decreto", label := "único", status := .inForce, vigor := "1960-01-09", refs := [] }
+] }
+
+/-- Portaria 17527/1960: Portaria n.º 17527 - Diário do Governo n.º 6/1960, Série I de 1960-01-09. -/
+def a80530 : Act := { key := "Portaria 17527/1960", title := "Portaria n.º 17527 - Diário do Governo n.º 6/1960, Série I de 1960-01-09.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1960-01-09", refs := [{ act := "Portaria 17527/1960", art := "3", sub := "n2", ctx := "decreto" }] }
+] }
+
+/-- DL 42800/1960: Decreto-Lei n.º 42800 - Diário do Governo n.º 7/1960, Série I de 1960-01-11. -/
+def a80532 : Act := { key := "DL 42800/1960", title := "Decreto-Lei n.º 42800 - Diário do Governo n.º 7/1960, Série I de 1960-01-11.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "6", status := .revoked, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "7", status := .revoked, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "12", status := .revoked, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "13", status := .revoked, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "15", status := .revoked, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "16", status := .revoked, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "17", status := .revoked, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "1960-01-11", refs := [] }
+] }
+
+/-- Decreto 42801/1960: Decreto n.º 42801 - Diário do Governo n.º 7/1960, Série I de 1960-01-11. -/
+def a80533 : Act := { key := "Decreto 42801/1960", title := "Decreto n.º 42801 - Diário do Governo n.º 7/1960, Série I de 1960-01-11.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1960-01-11", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1960-01-11", refs := [] }
+] }
+
+/-- DL 42802/1960: Decreto-Lei n.º 42802 - Diário do Governo n.º 9/1960, Série I de 1960-01-13. -/
+def a80545 : Act := { key := "DL 42802/1960", title := "Decreto-Lei n.º 42802 - Diário do Governo n.º 9/1960, Série I de 1960-01-13.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1960-01-13", refs := [] }
+] }
+
+/-- DL 42803/1960: Decreto-Lei n.º 42803 - Diário do Governo n.º 9/1960, Série I de 1960-01-13. -/
+def a80546 : Act := { key := "DL 42803/1960", title := "Decreto-Lei n.º 42803 - Diário do Governo n.º 9/1960, Série I de 1960-01-13.", articles := [
+    { ctx := "decreto", label := "único", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "24", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "4", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "3", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "4", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "12", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "10", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "15", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "16", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "9", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "9", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "11", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "11", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "9", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "12", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "33", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "12", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "11", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "19", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "14", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "31", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "32", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "30", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "33", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "29", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "12", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "30", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "32", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "29", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "33", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "14", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "31", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "22", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "21", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "22", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "20", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "23", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "23", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "24", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "25", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "26", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "3", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "27", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "3", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "28", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "decreto", label := "29", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "7", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "4", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "6", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "30", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "29", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "4", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "7", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "31", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "14", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "33", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "32", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "31", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "30", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "33", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "33", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "3", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "30", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "4", sub := "", ctx := "decreto" }, { act := "DL 42803/1960", art := "7", sub := "", ctx := "decreto" }] },
+    { ctx := "anexo", label := "1", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "24", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "2", status := .inForce, vigor := "1960-01-13", refs := [] },
+    { ctx := "anexo", label := "4", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "3", sub := "", ctx := "anexo" }, { act := "DL 42803/1960", art := "4", sub := "", ctx := "anexo" }, { act := "DL 42803/1960", art := "30", sub := "", ctx := "anexo" }, { act := "DL 42803/1960", art := "31", sub := "", ctx := "anexo" }, { act := "DL 42803/1960", art := "32", sub := "", ctx := "anexo" }, { act := "DL 42803/1960", art := "33", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "5", status := .inForce, vigor := "1960-01-13", refs := [{ act := "DL 42803/1960", art := "4", sub := "", ctx := "anexo" }] }
+] }
+
+/-- DL 42805/1960: Decreto-Lei n.º 42805 - Diário do Governo n.º 10/1960, Série I de 1960-01-14. -/
+def a80547 : Act := { key := "DL 42805/1960", title := "Decreto-Lei n.º 42805 - Diário do Governo n.º 10/1960, Série I de 1960-01-14.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1960-01-14", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1960-01-14", refs := [{ act := "DL 42805/1960", art := "1", sub := "", ctx := "decreto" }, { act := "DL 42805/1960", art := "2", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1960-01-14", refs := [{ act := "DL 42805/1960", art := "1", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1960-01-14", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "1960-01-14", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "1960-01-14", refs := [{ act := "DL 42805/1960", art := "1", sub := "", ctx := "decreto" }, { act := "DL 42805/1960", art := "4", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "1960-01-14", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "1960-01-14", refs := [{ act := "DL 42805/1960", art := "3", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "1960-01-14", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "1960-01-14", refs := [{ act := "DL 42805/1960", art := "3", sub := "a", ctx := "decreto" }, { act := "DL 42805/1960", art := "3", sub := "d", ctx := "decreto" }] }
+] }
+
+/-- DL 42806/1960: Decreto-Lei n.º 42806 - Diário do Governo n.º 10/1960, Série I de 1960-01-14. -/
+def a80548 : Act := { key := "DL 42806/1960", title := "Decreto-Lei n.º 42806 - Diário do Governo n.º 10/1960, Série I de 1960-01-14.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "1960-01-14", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "1960-01-14", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "1960-01-14", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "1960-01-14", refs := [] }
+] }
+
+/-- Decreto 42807/1960: Decreto n.º 42807 - Diário do Governo n.º 10/1960, Série I de 1960-01-14. -/
+def a80553 : Act := { key := "Decreto 42807/1960", title := "Decreto n.º 42807 - Diário do Governo n.º 10/1960, Série I de 1960-01-14.", articles := [
+    { ctx := "decreto", label := "único", status := .inForce, vigor := "1960-01-14", refs := [] }
+] }
+
+/-- Decreto 42808/1960: Decreto n.º 42808 - Diário do Governo n.º 12/1960, Série I de 1960-01-16. -/
+def a80558 : Act := { key := "Decreto 42808/1960", title := "Decreto n.º 42808 - Diário do Governo n.º 12/1960, Série I de 1960-01-16.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "1960-01-16", refs := [{ act := "Decreto 42808/1960", art := "2", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "1960-01-16", refs := [] },
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "1960-01-16", refs := [{ act := "Decreto 42808/1960", art := "15", sub := "", ctx := "decreto" }] }
+] }
+
+/-- DL 42809/1960: Decreto-Lei n.º 42809 - Diário do Governo n.º 14/1960, Série I de 1960-01-19. -/
+def a80575 : Act := { key := "DL 42809/1960", title := "Decreto-Lei n.º 42809 - Diário do Governo n.º 14/1960, Série I de 1960-01-19.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1960-01-19", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1960-01-19", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1960-01-19", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1960-01-19", refs := [] }
 ] }
 
 end PtLaw.Acts

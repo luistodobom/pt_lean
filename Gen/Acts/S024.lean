@@ -14,7 +14,7 @@ def a1648 : Act := { key := "DL 142/2006", title := "Decreto-Lei n.º 142/2006  
     { ctx := "decreto", label := "5", status := .inForce, vigor := "2017-03-24", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 142/2006", art := "15", sub := "", ctx := "decreto" }] },
-    { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 139/1990", art := "9", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "9", status := .inForce, vigor := "2017-03-24", refs := [] },
     { ctx := "decreto", label := "10", status := .revoked, vigor := "2009-02-08", refs := [] },
     { ctx := "decreto", label := "11", status := .revoked, vigor := "2017-03-24", refs := [] },
@@ -85,7 +85,7 @@ def a1648 : Act := { key := "DL 142/2006", title := "Decreto-Lei n.º 142/2006  
 /-- DL 103/2006: Decreto-Lei n.º 103/2006  - Diário da República n.º 110/2006, Série I-A de 2006-06-07 -/
 def a1649 : Act := { key := "DL 103/2006", title := "Decreto-Lei n.º 103/2006  - Diário da República n.º 110/2006, Série I-A de 2006-06-07", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "2018-05-16", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2018-05-16", refs := [{ act := "Lei 53/2005", art := "50", sub := "g", ctx := "" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -191,7 +191,7 @@ def a1650 : Act := { key := "DL 74/2006", title := "Decreto-Lei n.º 74/2006  - 
     { ctx := "corpo", label := "40-W", status := .toBeRevoked, vigor := "2027-01-04", refs := [] },
     { ctx := "corpo", label := "40-X", status := .toBeRevoked, vigor := "2027-01-04", refs := [] },
     { ctx := "corpo", label := "40-Y", status := .toBeRevoked, vigor := "2027-01-04", refs := [] },
-    { ctx := "corpo", label := "40-Z", status := .toBeRevoked, vigor := "2027-01-04", refs := [] },
+    { ctx := "corpo", label := "40-Z", status := .toBeRevoked, vigor := "2027-01-04", refs := [{ act := "DR 20/2012", art := "6", sub := "n3", ctx := "" }] },
     { ctx := "corpo", label := "40-AA", status := .toBeRevoked, vigor := "2027-01-04", refs := [] },
     { ctx := "corpo", label := "40-AB", status := .toBeRevoked, vigor := "2027-01-04", refs := [{ act := "DL 74/2006", art := "40-D", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "40-AC", status := .toBeRevoked, vigor := "2027-01-04", refs := [] },
@@ -275,7 +275,7 @@ def a1651 : Act := { key := "DL 169/2006", title := "Decreto-Lei n.º 169/2006  
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 236/1999", art := "42", sub := "n6", ctx := "" }] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 349/1998", art := "27", sub := "", ctx := "" }, { act := "DL 169/2006", art := "8", sub := "n4", ctx := "" }] },
-    { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 41/1984", art := "11", sub := "", ctx := "" }, { act := "DL 41/1984", art := "17", sub := "n5", ctx := "" }] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -293,7 +293,7 @@ def a1652 : Act := { key := "DL 224/2006", title := "Decreto-Lei n.º 224/2006  
     { ctx := "decreto", label := "9", status := .inForce, vigor := "2008-07-16", refs := [{ act := "DL 224/2006", art := "8", sub := "n5", ctx := "decreto" }] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "12", status := .inForce, vigor := "2008-07-16", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2008-07-16", refs := [{ act := "DL 353-A/1989", art := "7", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "2008-07-16", refs := [{ act := "DL 224/2006", art := "9", sub := "n6", ctx := "decreto" }, { act := "DL 224/2006", art := "12", sub := "n5", ctx := "decreto" }, { act := "DL 224/2006", art := "9", sub := "", ctx := "decreto" }, { act := "DL 100/1999", art := "47", sub := "n6", ctx := "" }, { act := "DL 100/1999", art := "47", sub := "n8", ctx := "" }] },
     { ctx := "decreto", label := "15", status := .inForce, vigor := "2008-07-16", refs := [] },
@@ -383,7 +383,7 @@ def a1657 : Act := { key := "DL 40/2006", title := "Decreto-Lei n.º 40/2006  - 
     { ctx := "decreto", label := "5", status := .inForce, vigor := "2012-08-12", refs := [{ act := "DL 40/2006", art := "4", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "2008-12-20", refs := [{ act := "DL 40/2006", art := "4", sub := "", ctx := "decreto" }, { act := "DL 40/2006", art := "5", sub := "n5", ctx := "decreto" }] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 40/2006", art := "5", sub := "n5", ctx := "decreto" }] },
-    { ctx := "decreto", label := "8", status := .inForce, vigor := "2008-12-20", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2008-12-20", refs := [{ act := "DL 145/2007", art := "19", sub := "n5/b", ctx := "" }] },
     { ctx := "decreto", label := "9", status := .revoked, vigor := "2008-12-20", refs := [] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 40/2006", art := "4", sub := "", ctx := "decreto" }, { act := "DL 40/2006", art := "8", sub := "n1", ctx := "decreto" }, { act := "DL 40/2006", art := "8", sub := "n4", ctx := "decreto" }, { act := "DL 40/2006", art := "8", sub := "n2", ctx := "decreto" }] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "2008-12-20", refs := [] },
@@ -476,7 +476,7 @@ def a1660 : Act := { key := "DL 18/2006", title := "Decreto-Lei n.º 18/2006  - 
 /-- DL 114/2006: Decreto-Lei n.º 114/2006  - Diário da República n.º 113/2006, Série I-A de 2006-06-12 -/
 def a1661 : Act := { key := "DL 114/2006", title := "Decreto-Lei n.º 114/2006  - Diário da República n.º 113/2006, Série I-A de 2006-06-12", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 302/2003", art := "5", sub := "", ctx := "" }] }
 ] }
 
 /-- DL 9/2006: Decreto-Lei n.º 9/2006  - Diário da República n.º 5/2006, Série I-A de 2006-01-06 -/
@@ -855,7 +855,7 @@ def a1673 : Act := { key := "DL 367/2007", title := "Decreto-Lei n.º 367/2007  
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 367/2007", art := "13", sub := "", ctx := "corpo" }, { act := "DL 367/2007", art := "16", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 367/2007", art := "14", sub := "n1/c", ctx := "corpo" }] },
-    { ctx := "corpo", label := "8", status := .inForce, vigor := "2010-04-29", refs := [] },
+    { ctx := "corpo", label := "8", status := .inForce, vigor := "2010-04-29", refs := [{ act := "Lei 39-B/1994", art := "32", sub := "n6", ctx := "" }] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1186,9 +1186,9 @@ def a1685 : Act := { key := "DL 384/2007", title := "Decreto-Lei n.º 384/2007  
 
 /-- DL 171/2007: Decreto-Lei n.º 171/2007  - Diário da República n.º 88/2007, Série I de 2007-05-08 -/
 def a1686 : Act := { key := "DL 171/2007", title := "Decreto-Lei n.º 171/2007  - Diário da República n.º 88/2007, Série I de 2007-05-08", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "2008-06-28", refs := [{ act := "Lei 24/1996", art := "2", sub := "n1", ctx := "" }] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "2008-06-28", refs := [{ act := "Lei 24/1996", art := "2", sub := "n1", ctx := "" }, { act := "DL 240/2006", art := "3", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 240/2006", art := "3", sub := "", ctx := "" }, { act := "DL 240/2006", art := "10", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -1295,7 +1295,7 @@ def a1692 : Act := { key := "DL 28/2007", title := "Decreto-Lei n.º 28/2007  - 
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 113/1993", art := "9", sub := "n2", ctx := "" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "2021-07-28", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 28/2007", art := "6", sub := "", ctx := "corpo" }, { act := "DL 28/2007", art := "7", sub := "", ctx := "corpo" }] },
@@ -1381,7 +1381,7 @@ def a1697 : Act := { key := "DL 390/2007", title := "Decreto-Lei n.º 390/2007  
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 113/1993", art := "9", sub := "n2", ctx := "" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "2021-07-28", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1401,12 +1401,12 @@ def a1698 : Act := { key := "DL 340/2007", title := "Decreto-Lei n.º 340/2007  
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 340/2007", art := "41", sub := "", ctx := "anexo" }] },
-    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 340/2007", art := "35", sub := "n6", ctx := "" }] },
-    { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/1990", art := "36", sub := "", ctx := "" }, { act := "DL 90/1990", art := "37", sub := "", ctx := "" }, { act := "DL 90/1990", art := "5", sub := "", ctx := "" }, { act := "DL 340/2007", art := "41", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/1990", art := "37", sub := "", ctx := "" }, { act := "DL 340/2007", art := "35", sub := "n6", ctx := "" }] },
+    { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/1990", art := "38", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 340/2007", art := "8", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/1990", art := "41", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/1990", art := "34", sub := "", ctx := "" }, { act := "DL 340/2007", art := "8", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1435,7 +1435,7 @@ def a1698 : Act := { key := "DL 340/2007", title := "Decreto-Lei n.º 340/2007  
     { ctx := "anexo", label := "32", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "33", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 340/2007", art := "33", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "34", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 340/2007", art := "27", sub := "", ctx := "anexo" }, { act := "DL 340/2007", art := "28", sub := "", ctx := "" }] },
-    { ctx := "anexo", label := "35", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 340/2007", art := "3", sub := "", ctx := "" }, { act := "DL 340/2007", art := "29", sub := "n3", ctx := "anexo" }, { act := "DL 340/2007", art := "31", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "35", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/1990", art := "37", sub := "", ctx := "" }, { act := "DL 340/2007", art := "3", sub := "", ctx := "" }, { act := "DL 340/2007", art := "29", sub := "n3", ctx := "anexo" }, { act := "DL 340/2007", art := "31", sub := "", ctx := "anexo" }] },
     { ctx := "anexo", label := "36", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "37", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "38", status := .inForce, vigor := "1900-01-01", refs := [] },

@@ -36,6 +36,20 @@ PARTIAL = re.compile(r"(?:\bbases?|n\.\s*os?|n\.\s*º|al[íi]neas?|cap[íi]tulos
                      r"itens?|\bpar[áa]grafos?|corpo)\b[^;)]{0,55}?\b(?:d[oa]s?|n[oa]s?|a[oa]s?)\s*$", re.I)
 
 
+RANK = {"LC": 0, "Lei": 1, "LO": 1, "DL": 1, "DLR": 1, "DR": 2, "DRR": 2, "Decreto": 2, "DRg": 2,
+        "Portaria": 3, "RCM": 3, "DN": 3, "RAR": 3}
+
+
+def can_revoke(src_key, tgt_key):
+    """A norm can only be revoked by one of equal or higher rank, and a regional act (…/A, …/M) only reaches
+    acts of its own region."""
+    if not src_key:
+        return False
+    rs, rt = RANK.get(src_key.split(" ")[0], 4), RANK.get(tgt_key.split(" ")[0], 4)
+    reg = lambda k: k.rsplit("/", 1)[1] if re.search(r"/[AM]$", k) else ""
+    return rs <= rt and (not reg(src_key) or reg(src_key) == reg(tgt_key))
+
+
 def mask_quoted(t):
     out, depth = [], 0
     for ch in t:
@@ -92,7 +106,7 @@ def main():
                     if tkey not in meta or meta[tkey][2] != "dump":
                         continue
                     tid = meta[tkey][0]
-                    if date_of.get(tid, "") >= src_date or tkey == akey:
+                    if date_of.get(tid, "") >= src_date or tkey == akey or not can_revoke(akey, tkey):
                         continue
                     for lab in c.labels:
                         (art_rev if kind == "rev" else art_amd).setdefault((tid, lab), who)
@@ -107,7 +121,7 @@ def main():
                     if re.match(r"\s*,?\s*(?:de\s+\d+\s+de\s+\w+(?:\s+de\s+\d{4})?\s*,?\s*)?(?:na\s+(?:sua\s+)?reda|que\s+)", seg[en: en + 80]) and \
                             re.search(r"(?:artigos?|n\.os?|al[íi]neas?)\s+[^;]{0,60}$", seg[max(0, st - 80): st]):
                         continue
-                    if tkey in meta and meta[tkey][2] == "dump" and tkey != akey:
+                    if tkey in meta and meta[tkey][2] == "dump" and tkey != akey and can_revoke(akey, tkey):
                         tid = meta[tkey][0]
                         if date_of.get(tid, "") < src_date:
                             act_rev.setdefault(tid, who)

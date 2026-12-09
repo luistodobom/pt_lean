@@ -188,7 +188,7 @@ def a5238 : Act := { key := "Portaria 174/2020", title := "Portaria n.º 174/202
 
 /-- Portaria 41/2020: Portaria n.º 41/2020  - Diário da República n.º 31/2020, Série I de 2020-02-13 -/
 def a5239 : Act := { key := "Portaria 41/2020", title := "Portaria n.º 41/2020  - Diário da República n.º 31/2020, Série I de 2020-02-13", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 35/2013", art := "3", sub := "n1/b", ctx := "" }, { act := "DL 35/2013", art := "3", sub := "n1/c", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "2020-08-14", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -468,7 +468,7 @@ def a5256 : Act := { key := "Portaria 170-A/2020", title := "Portaria n.º 170-A
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 170-A/2020", art := "5", sub := "n1", ctx := "corpo" }, { act := "Portaria 170-A/2020", art := "5", sub := "n1/a", ctx := "corpo" }, { act := "Portaria 170-A/2020", art := "5", sub := "n1/b", ctx := "corpo" }, { act := "Portaria 170-A/2020", art := "3", sub := "", ctx := "corpo" }, { act := "Portaria 170-A/2020", art := "4", sub := "", ctx := "corpo" }, { act := "DL 27-B/2020", art := "5", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "8-A", status := .inForce, vigor := "2020-12-19", refs := [] },
     { ctx := "corpo", label := "8-B", status := .inForce, vigor := "2022-08-12", refs := [{ act := "Portaria 170-A/2020", art := "5", sub := "n4", ctx := "corpo" }, { act := "DL 27-B/2020", art := "6", sub := "n5", ctx := "" }] },
-    { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 27-B/2020", art := "5", sub := "n2", ctx := "" }, { act := "DL 27-B/2020", art := "5", sub := "n1", ctx := "" }, { act := "Lei 7/2009", art := "389", sub := "", ctx := "" }, { act := "DL 27-B/2020", art := "5", sub := "n5", ctx := "" }, { act := "DL 27-B/2020", art := "4", sub := "n9/c", ctx := "" }, { act := "Portaria 170-A/2020", art := "7", sub := "", ctx := "corpo" }, { act := "Portaria 170-A/2020", art := "5", sub := "n4", ctx := "corpo" }, { act := "Portaria 170-A/2020", art := "10", sub := "n1", ctx := "corpo" }] },
+    { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 27-B/2020", art := "5", sub := "n2", ctx := "" }, { act := "DL 27-B/2020", art := "5", sub := "n1", ctx := "" }, { act := "Lei 7/2009", art := "389", sub := "", ctx := "" }, { act := "DL 27-B/2020", art := "5", sub := "n5", ctx := "" }, { act := "DL 13/2015", art := "22", sub := "", ctx := "" }, { act := "DL 27-B/2020", art := "4", sub := "n9/c", ctx := "" }, { act := "Portaria 170-A/2020", art := "7", sub := "", ctx := "corpo" }, { act := "Portaria 170-A/2020", art := "5", sub := "n4", ctx := "corpo" }, { act := "Portaria 170-A/2020", art := "10", sub := "n1", ctx := "corpo" }] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 170-A/2020", art := "5", sub := "n1", ctx := "corpo" }, { act := "Portaria 170-A/2020", art := "5", sub := "n5", ctx := "corpo" }] },
     { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -669,7 +669,7 @@ def a5267 : Act := { key := "Portaria 261/2020", title := "Portaria n.º 261/202
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 261/2020", art := "16", sub := "n1", ctx := "corpo" }] },
     { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 13/2015", art := "22", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 261/2020", art := "6", sub := "n1/b", ctx := "corpo" }, { act := "Portaria 261/2020", art := "1", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 261/2020", art := "6", sub := "n1/b", ctx := "corpo" }, { act := "Portaria 60-A/2015", art := "13", sub := "", ctx := "" }] },
@@ -825,7 +825,7 @@ def a5275 : Act := { key := "Portaria 201-A/2020", title := "Portaria n.º 201-A
 
 /-- Portaria 244/2020: Portaria n.º 244/2020  - Diário da República n.º 201/2020, Série I de 2020-10-15 -/
 def a5276 : Act := { key := "Portaria 244/2020", title := "Portaria n.º 244/2020  - Diário da República n.º 201/2020, Série I de 2020-10-15", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 35/2013", art := "3", sub := "n1/b", ctx := "" }, { act := "DL 35/2013", art := "3", sub := "n1/c", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "2024-02-06", refs := [{ act := "Portaria 244/2020", art := "3", sub := "n1", ctx := "corpo" }] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 76/2019", art := "8", sub := "n6", ctx := "" }, { act := "DL 76/2019", art := "8", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 244/2020", art := "2", sub := "", ctx := "corpo" }] }
@@ -833,7 +833,7 @@ def a5276 : Act := { key := "Portaria 244/2020", title := "Portaria n.º 244/202
 
 /-- Portaria 303-A/2020: Portaria n.º 303-A/2020  - Diário da República n.º 250/2020, 1º Suplemento, Série I de 2020-12-28 -/
 def a5277 : Act := { key := "Portaria 303-A/2020", title := "Portaria n.º 303-A/2020  - Diário da República n.º 250/2020, 1º Suplemento, Série I de 2020-12-28", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 119/2015", art := "79-A", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 119/2015", art := "79-A", sub := "", ctx := "" }, { act := "DL 116/2018", art := "5", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -1000,7 +1000,7 @@ def a5286 : Act := { key := "Portaria 60/2021", title := "Portaria n.º 60/2021 
     { ctx := "corpo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "24", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "24", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 61/2018", art := "23", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "25", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "26", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -1071,7 +1071,7 @@ def a5288 : Act := { key := "Portaria 37-A/2021", title := "Portaria n.º 37-A/2
     { ctx := "anexo", label := "20", status := .inForce, vigor := "2021-04-08", refs := [] },
     { ctx := "anexo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 37-A/2021", art := "2", sub := "n1", ctx := "anexo" }] },
+    { ctx := "anexo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 37-A/2021", art := "2", sub := "n1", ctx := "anexo" }, { act := "Lei 58/2019", art := "23", sub := "", ctx := "" }] },
     { ctx := "anexo", label := "24", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 37-A/2021", art := "3", sub := "", ctx := "anexo" }] }
 ] }
 

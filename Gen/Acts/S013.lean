@@ -296,7 +296,7 @@ def a984 : Act := { key := "DL 265/1993", title := "Decreto-Lei n.º 265/93  - D
 
 /-- DL 91/1993: Decreto-Lei n.º 91/93  - Diário da República n.º 70/1993, Série I-A de 1993-03-24 -/
 def a985 : Act := { key := "DL 91/1993", title := "Decreto-Lei n.º 91/93  - Diário da República n.º 70/1993, Série I-A de 1993-03-24", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 48/1979", art := "1", sub := "", ctx := "" }, { act := "DL 464/1979", art := "1", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1993-06-30", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -344,9 +344,9 @@ def a989 : Act := { key := "DL 280/1994", title := "Decreto-Lei n.º 280/94  - D
 def a990 : Act := { key := "DL 178/1994", title := "Decreto-Lei n.º 178/94  - Diário da República n.º 147/1994, 1º Suplemento, Série I-A de 1994-06-28", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1997-12-24", refs := [{ act := "DL 178/1994", art := "3", sub := "n3", ctx := "corpo" }, { act := "DL 178/1994", art := "17", sub := "", ctx := "corpo" }] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1997-12-24", refs := [{ act := "DL 178/1994", art := "17", sub := "", ctx := "corpo" }] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1997-12-24", refs := [{ act := "DL 167/1997", art := "1", sub := "", ctx := "" }, { act := "DL 169/1997", art := "4", sub := "", ctx := "" }, { act := "DL 167/1997", art := "57", sub := "", ctx := "" }, { act := "DL 178/1994", art := "17", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1997-12-24", refs := [] },
-    { ctx := "corpo", label := "5", status := .inForce, vigor := "1997-12-24", refs := [] },
+    { ctx := "corpo", label := "5", status := .inForce, vigor := "1997-12-24", refs := [{ act := "DL 167/1997", art := "57", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1997-12-24", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1997-12-24", refs := [{ act := "DL 178/1994", art := "17", sub := "", ctx := "corpo" }, { act := "DL 178/1994", art := "4", sub := "n1/c", ctx := "corpo" }, { act := "DL 178/1994", art := "3", sub := "n1", ctx := "corpo" }] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1997-12-24", refs := [{ act := "DL 178/1994", art := "17", sub := "", ctx := "corpo" }] },
@@ -361,7 +361,7 @@ def a990 : Act := { key := "DL 178/1994", title := "Decreto-Lei n.º 178/94  - D
     { ctx := "corpo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "18", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "19", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "20", status := .inForce, vigor := "1997-12-24", refs := [{ act := "DL 178/1994", art := "9", sub := "", ctx := "corpo" }, { act := "DL 178/1994", art := "3", sub := "n3", ctx := "" }] },
+    { ctx := "corpo", label := "20", status := .inForce, vigor := "1997-12-24", refs := [{ act := "DL 439/1988", art := "9", sub := "", ctx := "" }, { act := "DL 178/1994", art := "9", sub := "", ctx := "corpo" }, { act := "DL 178/1994", art := "3", sub := "n3", ctx := "" }] },
     { ctx := "corpo", label := "21", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "22", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "23", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -588,14 +588,14 @@ def a1001 : Act := { key := "DL 168/1994", title := "Decreto-Lei n.º 168/94  - 
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/1994", art := "6", sub := "", ctx := "decreto" }] },
-    { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 14-A/1991", art := "9", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/1994", art := "8", sub := "", ctx := "decreto" }, { act := "DL 168/1994", art := "10", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 168/1994", art := "8", sub := "", ctx := "decreto" }, { act := "DL 168/1994", art := "11", sub := "n2", ctx := "decreto" }, { act := "DL 168/1994", art := "11", sub := "n3", ctx := "decreto" }] },
     { ctx := "decreto", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 45987/1964", art := "4", sub := "", ctx := "" }, { act := "DL 309/1987", art := "6", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -667,9 +667,9 @@ def a1007 : Act := { key := "DL 294/1994", title := "Decreto-Lei n.º 294/94  - 
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 46/1977", art := "4", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "6", status := .inForce, vigor := "2010-01-01", refs := [] }
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2010-01-01", refs := [{ act := "DL 379/1993", art := "3", sub := "n1", ctx := "" }, { act := "DL 379/1993", art := "3", sub := "n2", ctx := "" }, { act := "DL 379/1993", art := "10", sub := "", ctx := "" }, { act := "DL 379/1993", art := "11", sub := "", ctx := "" }] }
 ] }
 
 /-- DL 319/1994: Decreto-Lei n.º 319/94  - Diário da República n.º 296/1994, Série I-A de 1994-12-24 -/
@@ -677,9 +677,9 @@ def a1008 : Act := { key := "DL 319/1994", title := "Decreto-Lei n.º 319/94  - 
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 46/1977", art := "4", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "6", status := .inForce, vigor := "2010-01-01", refs := [] }
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2010-01-01", refs := [{ act := "DL 379/1993", art := "3", sub := "n1", ctx := "" }, { act := "DL 379/1993", art := "3", sub := "n2", ctx := "" }, { act := "DL 379/1993", art := "10", sub := "", ctx := "" }, { act := "DL 379/1993", art := "11", sub := "", ctx := "" }] }
 ] }
 
 /-- DL 252/1994: Decreto-Lei n.º 252/94  - Diário da República n.º 243/1994, Série I-A de 1994-10-20 -/
@@ -697,7 +697,7 @@ def a1009 : Act := { key := "DL 252/1994", title := "Decreto-Lei n.º 252/94  - 
     { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 63/1985", art := "40", sub := "", ctx := "" }, { act := "DL 63/1985", art := "45", sub := "", ctx := "" }, { act := "DL 63/1985", art := "51", sub := "", ctx := "" }, { act := "DL 63/1985", art := "55", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 109/1991", art := "9", sub := "n1", ctx := "" }] },
     { ctx := "corpo", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -708,7 +708,7 @@ def a1010 : Act := { key := "DL 317/1994", title := "Decreto-Lei n.º 317/94  - 
     { ctx := "corpo", label := "1", status := .inForce, vigor := "2016-12-28", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "2009-06-06", refs := [{ act := "Lei 67/1998", art := "3", sub := "d", ctx := "" }] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "2009-06-06", refs := [] },
-    { ctx := "corpo", label := "4", status := .inForce, vigor := "2021-01-08", refs := [] },
+    { ctx := "corpo", label := "4", status := .inForce, vigor := "2021-01-08", refs := [{ act := "DL 114/1994", art := "148", sub := "n7", ctx := "" }] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "2016-12-28", refs := [] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "2016-12-28", refs := [{ act := "DL 317/1994", art := "3", sub := "", ctx := "corpo" }, { act := "DL 317/1994", art := "4", sub := "n3", ctx := "" }, { act := "DL 317/1994", art := "4", sub := "n5", ctx := "" }] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "2021-01-08", refs := [{ act := "DL 317/1994", art := "1", sub := "", ctx := "corpo" }] },
@@ -742,12 +742,12 @@ def a1012 : Act := { key := "DL 269/1994", title := "Decreto-Lei n.º 269/94  - 
 
 /-- DL 11/1994: Decreto-Lei n.º 11/94  - Diário da República n.º 10/1994, Série I-A de 1994-01-13 -/
 def a1013 : Act := { key := "DL 11/1994", title := "Decreto-Lei n.º 11/94  - Diário da República n.º 10/1994, Série I-A de 1994-01-13", articles := [
-    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 374/1989", art := "18", sub := "d", ctx := "" }] },
+    { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 374/1989", art := "18", sub := "d", ctx := "" }, { act := "DL 274-A/1993", art := "1", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 374/1989", art := "10", sub := "n4", ctx := "" }, { act := "DL 374/1989", art := "10", sub := "n5", ctx := "" }, { act := "DL 11/1994", art := "7", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 11/1994", art := "4", sub := "", ctx := "corpo" }] },
+    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 11/1994", art := "4", sub := "", ctx := "corpo" }, { act := "DL 141/1990", art := "85", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 374/1989", art := "10", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 11/1994", art := "2", sub := "n2", ctx := "corpo" }, { act := "DL 11/1994", art := "4", sub := "", ctx := "corpo" }, { act := "DL 374/1989", art := "10", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -857,7 +857,7 @@ def a1018 : Act := { key := "DL 172/1994", title := "Decreto-Lei n.º 172/94  - 
     { ctx := "corpo", label := "8", status := .revoked, vigor := "2024-10-05", refs := [] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "2024-10-05", refs := [] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "2024-10-05", refs := [] },
-    { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/2015", art := "122", sub := "n3", ctx := "" }] },
+    { ctx := "corpo", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 90/2015", art := "122", sub := "n3", ctx := "" }, { act := "DL 119/1985", art := "10", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "12", status := .inForce, vigor := "2024-10-05", refs := [{ act := "DL 172/1994", art := "7", sub := "n2", ctx := "corpo" }, { act := "DL 172/1994", art := "9", sub := "b", ctx := "corpo" }, { act := "DL 172/1994", art := "9", sub := "c", ctx := "corpo" }, { act := "DL 172/1994", art := "10", sub := "n2", ctx := "corpo" }] },
     { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] }
@@ -949,7 +949,7 @@ def a1023 : Act := { key := "DL 221/1994", title := "Decreto-Lei n.º 221/94  - 
 def a1024 : Act := { key := "DL 151/1994", title := "Decreto-Lei n.º 151/94  - Diário da República n.º 122/1994, Série I-A de 1994-05-26", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1994-08-04", refs := [{ act := "DL 151/1994", art := "541", sub := "", ctx := "corpo" }, { act := "DL 151/1994", art := "3921", sub := "", ctx := "corpo" }, { act := "DL 151/1994", art := "3920", sub := "", ctx := "corpo" }, { act := "DL 151/1994", art := "1129", sub := "", ctx := "corpo" }, { act := "DL 151/1994", art := "223", sub := "", ctx := "corpo" }, { act := "DL 151/1994", art := "47", sub := "", ctx := "corpo" }, { act := "DL 151/1994", art := "1259", sub := "", ctx := "corpo" }] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 419/1991", art := "5", sub := "", ctx := "" }, { act := "DL 419/1991", art := "6", sub := "", ctx := "" }, { act := "DL 419/1991", art := "7", sub := "", ctx := "" }, { act := "DL 419/1991", art := "10", sub := "", ctx := "" }] },
+    { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 419/1991", art := "5", sub := "", ctx := "" }, { act := "DL 419/1991", art := "6", sub := "", ctx := "" }, { act := "DL 419/1991", art := "7", sub := "", ctx := "" }, { act := "DL 419/1991", art := "10", sub := "", ctx := "" }, { act := "Lei 75/1993", art := "3", sub := "n3", ctx := "" }] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -961,7 +961,7 @@ def a1025 : Act := { key := "DL 194/1994", title := "Decreto-Lei n.º 194/94  - 
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 323/1989", art := "5", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 194/1994", art := "2", sub := "", ctx := "decreto" }, { act := "DL 194/1994", art := "17", sub := "", ctx := "decreto" }, { act := "DL 194/1994", art := "2", sub := "f", ctx := "decreto" }, { act := "DL 194/1994", art := "2", sub := "g", ctx := "decreto" }] },
     { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 194/1994", art := "2", sub := "g", ctx := "decreto" }, { act := "DL 194/1994", art := "17", sub := "", ctx := "decreto" }] },
@@ -1049,7 +1049,7 @@ def a1030 : Act := { key := "DL 192/1995", title := "Decreto-Lei n.º 192/95  - 
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 497/1988", art := "30", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1083,7 +1083,7 @@ def a1032 : Act := { key := "DL 195/1995", title := "Decreto-Lei n.º 195/95  - 
 /-- DL 214/1995: Decreto-Lei n.º 214/95  - Diário da República n.º 190/1995, Série I-A de 1995-08-18 -/
 def a1033 : Act := { key := "DL 214/1995", title := "Decreto-Lei n.º 214/95  - Diário da República n.º 190/1995, Série I-A de 1995-08-18", articles := [
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 378/1993", art := "2", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -1100,7 +1100,7 @@ def a1034 : Act := { key := "DL 330-A/1995", title := "Decreto-Lei n.º 330-A/95
     { ctx := "decreto", label := "4", status := .inForce, vigor := "2003-01-01", refs := [] },
     { ctx := "decreto", label := "5", status := .revoked, vigor := "1997-10-25", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1997-10-25", refs := [] },
-    { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 315/1991", art := "3", sub := "n2", ctx := "" }] },
     { ctx := "decreto", label := "8", status := .revoked, vigor := "1997-10-25", refs := [] }
 ] }
 
@@ -1116,7 +1116,7 @@ def a1035 : Act := { key := "DL 149/1995", title := "Decreto-Lei n.º 149/95  - 
     { ctx := "corpo", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "10", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "corpo", label := "11", status := .inForce, vigor := "1997-10-07", refs := [] },
+    { ctx := "corpo", label := "11", status := .inForce, vigor := "1997-10-07", refs := [{ act := "DL 321-B/1990", art := "115", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "12", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 47344/1966", art := "1034", sub := "", ctx := "" }] },
     { ctx := "corpo", label := "13", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },

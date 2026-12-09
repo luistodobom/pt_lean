@@ -67,33 +67,49 @@ def paragraphs(h):
     return out
 
 
+QUOTE_INTRO = re.compile(r"(?:reda[cç]?[çc][ãa]o|seguintes?\s+(?:artigos?|n[úu]meros?|al[íi]neas?|disposi[çc][õo]es|termos)|aditad[oa]s?\s+[^:]{0,200}|o\s+seguinte)\s*:\s*$", re.I)
+
+
 def articles(paras):
-    """Split into (ctx, label, epigraph, text). Text inside «…» (amendments quoting another act) stays in the
-    article that quotes it."""
+    """Split into (ctx, label, epigraph, text).
+
+    Amending acts quote the new wording of other acts' articles. Text inside «…» stays in the quoting article.
+    Older texts quote without «…»: after "… passa a ter a seguinte redacção:" any article heading out of the
+    act's own sequence (or repeating a label) is part of the quote, not a new article of this act."""
     arts, cur, depth, ctx, n_anexo = [], None, 0, "decreto", 0
+    expected, quoting, seen = 1, False, set()
     for p in paras:
         if depth == 0:
             m, u = ART.match(p), UNICO.match(p)
             if ANEXO.match(p):
                 n_anexo += 1
                 ctx = "anexo" if n_anexo == 1 else f"anexo{n_anexo}"
-                cur = None
-            elif m or u:
-                label = "único" if u else str(int(m.group(1))) + ("-" + m.group(2) if m.group(2) else "")
-                rest = (u.group(1) if u else (m.group(3) or "")).strip(" -")
-                cur = {"ctx": ctx, "label": label, "epigraph": rest if rest and len(rest) < 200 else "", "lines": []}
-                if rest and len(rest) >= 200:
-                    cur["lines"].append(rest)
-                arts.append(cur)
-                depth += p.count("«") - p.count("»")
-                depth = max(depth, 0)
+                cur, expected, quoting = None, 1, False
                 continue
+            if m or u:
+                label = "único" if u else str(int(m.group(1))) + ("-" + m.group(2) if m.group(2) else "")
+                base = None if u else int(m.group(1))
+                own = (ctx, label) not in seen and (not quoting or base == expected or (base == expected - 1 and m.group(2)))
+                if own:
+                    rest = (u.group(1) if u else (m.group(3) or "")).strip(" -")
+                    cur = {"ctx": ctx, "label": label, "epigraph": rest if rest and len(rest) < 200 else "", "lines": []}
+                    if rest and len(rest) >= 200:
+                        cur["lines"].append(rest)
+                    arts.append(cur)
+                    seen.add((ctx, label))
+                    quoting = False
+                    if base is not None and not m.group(2):
+                        expected = base + 1
+                    depth = max(depth + p.count("«") - p.count("»"), 0)
+                    continue
         if cur is not None:
             # a short line right after the heading, not numbered, is the epigraph
             if not cur["lines"] and not cur["epigraph"] and len(p) < 160 and not re.match(r"^(\d+\s*[-–.]|[a-z]\))", p) and depth == 0:
                 cur["epigraph"] = p
             else:
                 cur["lines"].append(p)
+            if depth == 0 and QUOTE_INTRO.search(p):
+                quoting = True
         depth = max(depth + p.count("«") - p.count("»"), 0)
     return [(a["ctx"], a["label"], a["epigraph"], "\n".join(a["lines"])) for a in arts]
 

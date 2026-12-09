@@ -133,7 +133,7 @@ def a4809 : Act := { key := "Portaria 65/2014", title := "Portaria n.º 65/2014 
 /-- Portaria 286-D/2014: Portaria n.º 286-D/2014  - Diário da República n.º 252/2014, 3º Suplemento, Série I de 2014-12-31 -/
 def a4810 : Act := { key := "Portaria 286-D/2014", title := "Portaria n.º 286-D/2014  - Diário da República n.º 252/2014, 3º Suplemento, Série I de 2014-12-31", articles := [
     { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "2022-11-23", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2022-11-23", refs := [{ act := "Lei 34/2006", art := "6", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 286-D/2014", art := "2", sub := "n1/a", ctx := "decreto" }, { act := "Portaria 286-D/2014", art := "2", sub := "n1/b", ctx := "decreto" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 286-D/2014", art := "2", sub := "n1/a", ctx := "decreto" }, { act := "Portaria 286-D/2014", art := "2", sub := "n1/b", ctx := "decreto" }] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -149,7 +149,7 @@ def a4811 : Act := { key := "Portaria 145/2014", title := "Portaria n.º 145/201
     { ctx := "corpo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "3", status := .inForce, vigor := "2018-05-16", refs := [] },
-    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "corpo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 286/1979", art := "1", sub := "n1", ctx := "" }] },
     { ctx := "corpo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "corpo", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -281,9 +281,9 @@ def a4817 : Act := { key := "Portaria 186/2014", title := "Portaria n.º 186/201
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 186/2014", art := "5", sub := "n4", ctx := "decreto" }] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 254/2007", art := "16", sub := "n2", ctx := "" }] },
     { ctx := "anexo", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 254/2007", art := "16", sub := "n1", ctx := "" }] },
     { ctx := "anexo", label := "4", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "anexo", label := "5", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 186/2014", art := "2", sub := "b", ctx := "" }, { act := "Portaria 186/2014", art := "2", sub := "c", ctx := "" }, { act := "Portaria 186/2014", art := "4", sub := "n2/b", ctx := "" }] },
     { ctx := "anexo", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -877,7 +877,7 @@ def a4852 : Act := { key := "Portaria 17/2014", title := "Portaria n.º 17/2014 
 
 /-- Portaria 182-B/2014: Portaria n.º 182-B/2014  - Diário da República n.º 176/2014, 1º Suplemento, Série I de 2014-09-12 -/
 def a4853 : Act := { key := "Portaria 182-B/2014", title := "Portaria n.º 182-B/2014  - Diário da República n.º 176/2014, 1º Suplemento, Série I de 2014-09-12", articles := [
-    { ctx := "decreto", label := "1", status := .inForce, vigor := "2026-11-02", refs := [{ act := "Lei 71/2013", art := "5", sub := "", ctx := "" }, { act := "Lei 71/2013", art := "19", sub := "n2", ctx := "" }, { act := "Lei 71/2013", art := "19", sub := "n6", ctx := "" }] },
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2026-11-02", refs := [{ act := "Lei 71/2013", art := "5", sub := "", ctx := "" }, { act := "Portaria 181/2014", art := "4", sub := "n2", ctx := "" }, { act := "Lei 71/2013", art := "19", sub := "n2", ctx := "" }, { act := "Lei 71/2013", art := "19", sub := "n6", ctx := "" }] },
     { ctx := "decreto", label := "2", status := .inForce, vigor := "2026-11-02", refs := [] },
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 71/2013", art := "14", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 71/2013", art := "14", sub := "", ctx := "" }] },

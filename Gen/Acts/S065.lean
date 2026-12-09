@@ -19,15 +19,15 @@ def a4686 : Act := { key := "Portaria 148/2012", title := "Portaria n.º 148/201
 
 /-- Portaria 426/2012: Portaria n.º 426/2012  - Diário da República n.º 251/2012, Série I de 2012-12-28 -/
 def a4687 : Act := { key := "Portaria 426/2012", title := "Portaria n.º 426/2012  - Diário da República n.º 251/2012, Série I de 2012-12-28", articles := [
-    { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 94/2012", art := "2", sub := "n1", ctx := "" }, { act := "DL 94/2012", art := "11", sub := "n1", ctx := "" }, { act := "DL 94/2012", art := "9", sub := "n1/a", ctx := "" }] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 94/2012", art := "2", sub := "n1", ctx := "" }, { act := "DL 94/2012", art := "11", sub := "n1", ctx := "" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 94/2012", art := "2", sub := "", ctx := "" }, { act := "DL 94/2012", art := "3", sub := "n1/b", ctx := "" }, { act := "DL 94/2012", art := "3", sub := "n1/c", ctx := "" }, { act := "DL 94/2012", art := "11", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 426/2012", art := "2", sub := "n1", ctx := "decreto" }] },
-    { ctx := "decreto", label := "5", status := .inForce, vigor := "2023-01-04", refs := [] },
-    { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "7", status := .inForce, vigor := "2023-01-04", refs := [] },
-    { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2023-01-04", refs := [{ act := "DL 94/2012", art := "13", sub := "n1", ctx := "" }, { act := "DL 94/2012", art := "13", sub := "n2", ctx := "" }] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 94/2012", art := "13", sub := "n2", ctx := "" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2023-01-04", refs := [{ act := "DL 94/2012", art := "9", sub := "n1/a", ctx := "" }, { act := "DL 94/2012", art := "3", sub := "n1/a", ctx := "" }, { act := "DL 94/2012", art := "6", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 94/2012", art := "5", sub := "n3", ctx := "" }, { act := "DL 94/2012", art := "6", sub := "n1", ctx := "" }] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 94/2012", art := "5", sub := "n2", ctx := "" }] },
     { ctx := "decreto", label := "10", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 426/2012", art := "8", sub := "", ctx := "decreto" }, { act := "Portaria 426/2012", art := "9", sub := "", ctx := "decreto" }] },
     { ctx := "decreto", label := "11", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 426/2012", art := "9", sub := "", ctx := "decreto" }, { act := "Portaria 426/2012", art := "8", sub := "n5", ctx := "decreto" }] },
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
@@ -351,7 +351,7 @@ def a4700 : Act := { key := "Portaria 379/2012", title := "Portaria n.º 379/201
     { ctx := "decreto", label := "12", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "13", status := .inForce, vigor := "2015-08-01", refs := [] },
     { ctx := "decreto", label := "14", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 212/2004", art := "12", sub := "", ctx := "" }, { act := "DL 212/2004", art := "12", sub := "n3", ctx := "" }] },
     { ctx := "decreto", label := "16", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "17", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
@@ -773,7 +773,7 @@ def a4720 : Act := { key := "Portaria 310/2012", title := "Portaria n.º 310/201
     { ctx := "decreto", label := "3", status := .inForce, vigor := "1900-01-01", refs := [] },
     { ctx := "decreto", label := "4", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Portaria 310/2012", art := "2", sub := "", ctx := "decreto" }, { act := "Portaria 310/2012", art := "3", sub := "n1", ctx := "decreto" }] },
     { ctx := "decreto", label := "5", status := .inForce, vigor := "1900-01-01", refs := [] },
-    { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "Lei 53/2006", art := "13", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 200/2006", art := "10", sub := "", ctx := "" }, { act := "Lei 53/2006", art := "13", sub := "", ctx := "" }] },
     { ctx := "decreto", label := "7", status := .inForce, vigor := "1900-01-01", refs := [] }
 ] }
 
@@ -802,7 +802,7 @@ def a4723 : Act := { key := "Portaria 115/2012", title := "Portaria n.º 115/201
 
 /-- Portaria 21/2012: Portaria n.º 21/2012  - Diário da República n.º 17/2012, Série I de 2012-01-24 -/
 def a4724 : Act := { key := "Portaria 21/2012", title := "Portaria n.º 21/2012  - Diário da República n.º 17/2012, Série I de 2012-01-24", articles := [
-    { ctx := "decreto", label := "único", status := .inForce, vigor := "1900-01-01", refs := [] }
+    { ctx := "decreto", label := "único", status := .inForce, vigor := "1900-01-01", refs := [{ act := "DL 103/1990", art := "11", sub := "n1", ctx := "" }] }
 ] }
 
 /-- Portaria 202/2012: Portaria n.º 202/2012  - Diário da República n.º 127/2012, Série I de 2012-07-03 -/

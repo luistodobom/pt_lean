@@ -1,0 +1,1537 @@
+import PtLaw.Basic
+set_option maxRecDepth 100000
+namespace PtLaw.Acts
+open PtLaw
+
+/-- DL 301/2001: Decreto-Lei n.º 301/2001 - Diário da República n.º 272/2001, Série I-A de 2001-11-23. -/
+def a219245 : Act := { key := "DL 301/2001", title := "Decreto-Lei n.º 301/2001 - Diário da República n.º 272/2001, Série I-A de 2001-11-23.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-11-23", refs := [{ act := "DL 522/1985", art := "6", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-11-23", refs := [] }
+] }
+
+/-- DL 302/2001: Decreto-Lei n.º 302/2001 - Diário da República n.º 272/2001, Série I-A de 2001-11-23. -/
+def a219246 : Act := { key := "DL 302/2001", title := "Decreto-Lei n.º 302/2001 - Diário da República n.º 272/2001, Série I-A de 2001-11-23.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-11-23", refs := [{ act := "DL 246/1992", art := "2", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-11-23", refs := [{ act := "DL 433/1982", art := "21", sub := "n1", ctx := "" }] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-11-23", refs := [] }
+] }
+
+/-- DL 303/2001: Decreto-Lei n.º 303/2001 - Diário da República n.º 272/2001, Série I-A de 2001-11-23. -/
+def a219247 : Act := { key := "DL 303/2001", title := "Decreto-Lei n.º 303/2001 - Diário da República n.º 272/2001, Série I-A de 2001-11-23.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-11-23", refs := [{ act := "Lei 171/1999", art := "13", sub := "", ctx := "" }, { act := "Lei 171/1999", art := "3", sub := "", ctx := "" }, { act := "Lei 171/1999", art := "4", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-11-23", refs := [{ act := "Lei 171/1999", art := "2", sub := "n2", ctx := "" }, { act := "Lei 30-C/2000", art := "54", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-11-23", refs := [{ act := "Lei 171/1999", art := "2", sub := "n2", ctx := "" }, { act := "Lei 30-C/2000", art := "54", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-11-23", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-11-23", refs := [{ act := "DL 303/2001", art := "5", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-11-23", refs := [{ act := "DL 303/2001", art := "2", sub := "n1", ctx := "decreto" }, { act := "DL 303/2001", art := "3", sub := "n1", ctx := "decreto" }] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-11-23", refs := [{ act := "DL 303/2001", art := "3", sub := "", ctx := "decreto" }, { act := "DL 303/2001", art := "4", sub := "", ctx := "decreto" }, { act := "DL 303/2001", art := "2", sub := "n2", ctx := "decreto" }] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-11-23", refs := [] }
+] }
+
+/-- Portaria 1314/2001: Portaria n.º 1314/2001 - Diário da República n.º 273/2001, Série I-B de 2001-11-24. -/
+def a219256 : Act := { key := "Portaria 1314/2001", title := "Portaria n.º 1314/2001 - Diário da República n.º 273/2001, Série I-B de 2001-11-24.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "2001-11-24", refs := [{ act := "Portaria 1314/2001", art := "15", sub := "", ctx := "decreto" }, { act := "Portaria 1314/2001", art := "21", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "21", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "22", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "23", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "24", status := .inForce, vigor := "2001-11-24", refs := [] },
+    { ctx := "decreto", label := "25", status := .inForce, vigor := "2001-11-24", refs := [] }
+] }
+
+/-- LO 5-A/2001: Lei Orgânica n.º 5-A/2001 - Diário da República n.º 274/2001, 1º Suplemento, Série I-A de 2001-11-26. -/
+def a219259 : Act := { key := "LO 5-A/2001", title := "Lei Orgânica n.º 5-A/2001 - Diário da República n.º 274/2001, 1º Suplemento, Série I-A de 2001-11-26.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-11-26", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-11-26", refs := [] }
+] }
+
+/-- Portaria 1316/2001: Portaria n.º 1316/2001 - Diário da República n.º 275/2001, Série I-B de 2001-11-27. -/
+def a219260 : Act := { key := "Portaria 1316/2001", title := "Portaria n.º 1316/2001 - Diário da República n.º 275/2001, Série I-B de 2001-11-27.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-11-27", refs := [{ act := "Portaria 1316/2001", art := "2", sub := "i", ctx := "" }] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-11-27", refs := [{ act := "Portaria 1316/2001", art := "2", sub := "n1", ctx := "" }] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-11-27", refs := [{ act := "Portaria 1316/2001", art := "10", sub := "n1/a", ctx := "" }, { act := "Portaria 1316/2001", art := "10", sub := "n1/b", ctx := "" }] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "2001-11-27", refs := [] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "2001-11-27", refs := [{ act := "Portaria 1316/2001", art := "11", sub := "d", ctx := "" }, { act := "Portaria 1316/2001", art := "11", sub := "e", ctx := "" }, { act := "Portaria 1316/2001", art := "11", sub := "f", ctx := "" }, { act := "Portaria 1316/2001", art := "11", sub := "g", ctx := "" }] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "2001-11-27", refs := [] }
+] }
+
+/-- Lei 108/2001: Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28. -/
+def a219261 : Act := { key := "Lei 108/2001", title := "Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-11-28", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-11-28", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-11-28", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-11-28", refs := [] }
+] }
+
+/-- DLR 24/2001/A: Decreto Legislativo Regional n.º 24/2001/A - Diário da República n.º 277/2001, Série I-A de 2001-11-29. -/
+def a219266 : Act := { key := "DLR 24/2001/A", title := "Decreto Legislativo Regional n.º 24/2001/A - Diário da República n.º 277/2001, Série I-A de 2001-11-29.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-11-29", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-11-29", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "1", status := .revoked, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "2", status := .revoked, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "3", status := .revoked, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "4", status := .revoked, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "5", status := .revoked, vigor := "2001-11-29", refs := [] }
+] }
+
+/-- DRR 17/2001/A: Decreto Regulamentar Regional n.º 17/2001/A - Diário da República n.º 277/2001, Série I-B de 2001-11-29. -/
+def a219268 : Act := { key := "DRR 17/2001/A", title := "Decreto Regulamentar Regional n.º 17/2001/A - Diário da República n.º 277/2001, Série I-B de 2001-11-29.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "1", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DLR 14/1998/A", art := "3", sub := "n1", ctx := "" }] },
+    { ctx := "anexo", label := "2", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DRR 17/2001/A", art := "1", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "4", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "5", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "6", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DRR 17/2001/A", art := "4", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "7", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "8", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "9", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DRR 17/2001/A", art := "10", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "10", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DRR 17/2001/A", art := "8", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "12", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "14", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "15", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DRR 17/2001/A", art := "13", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "16", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "17", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "18", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "19", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "20", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "21", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "22", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DLR 14/1998/A", art := "5", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "23", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "24", status := .inForce, vigor := "2001-11-29", refs := [{ act := "Lei 5/1997", art := "16", sub := "", ctx := "" }, { act := "DLR 14/1998/A", art := "24", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "25", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "26", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "27", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DRR 17/2001/A", art := "25", sub := "", ctx := "" }, { act := "DLR 14/1998/A", art := "7", sub := "n1", ctx := "" }, { act := "DLR 14/1998/A", art := "7", sub := "n2", ctx := "" }] },
+    { ctx := "anexo", label := "28", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DLR 14/1998/A", art := "7", sub := "n4", ctx := "" }] },
+    { ctx := "anexo", label := "29", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DRR 17/2001/A", art := "25", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "30", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "31", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "32", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "33", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "34", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "35", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DLR 14/1998/A", art := "11", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "36", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "37", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "38", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "39", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DRR 17/2001/A", art := "17", sub := "", ctx := "" }, { act := "DRR 17/2001/A", art := "36", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "40", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DLR 14/1998/A", art := "9", sub := "n3", ctx := "" }] },
+    { ctx := "anexo", label := "41", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "42", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "43", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "44", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "45", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "46", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "anexo", label := "47", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DRR 17/2001/A", art := "10", sub := "", ctx := "" }] }
+] }
+
+/-- DRR 33/2001/M: Decreto Regulamentar Regional n.º 33/2001/M - Diário da República n.º 277/2001, Série I-B de 2001-11-29. -/
+def a219269 : Act := { key := "DRR 33/2001/M", title := "Decreto Regulamentar Regional n.º 33/2001/M - Diário da República n.º 277/2001, Série I-B de 2001-11-29.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-11-29", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DL 794/1976", art := "11", sub := "", ctx := "" }, { act := "DL 794/1976", art := "13", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-11-29", refs := [{ act := "DL 794/1976", art := "12", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-11-29", refs := [] }
+] }
+
+/-- DL 305/2001: Decreto-Lei n.º 305/2001 - Diário da República n.º 279/2001, Série I-A de 2001-12-03. -/
+def a219284 : Act := { key := "DL 305/2001", title := "Decreto-Lei n.º 305/2001 - Diário da República n.º 279/2001, Série I-A de 2001-12-03.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "45", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "46", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "47", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "48", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "49", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "50", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "51", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "52", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "53", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "54", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "55", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "56", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "57", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "58", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "59", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "60", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "61", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "62", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "63", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "64", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "65", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "66", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "67", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "68", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "69", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "70", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "71", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "72", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "73", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "74", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "75", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "76", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "77", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "78", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "79", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "80", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "81", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "82", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "83", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "84", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "85", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "86", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "87", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "88", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "89", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "90", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "91", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "92", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "93", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "94", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "95", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "96", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "97", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "98", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "99", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "100", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "101", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "102", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "103", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "104", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "105", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "106", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "107", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "108", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "109", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "110", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "111", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "112", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "113", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "114", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "115", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "116", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "117", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "118", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "119", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "120", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "121", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "122", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "123", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "124", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "125", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "126", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "127", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "128", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "129", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "130", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "131", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "132", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "133", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "134", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "135", status := .revoked, vigor := "2001-12-03", refs := [] },
+    { ctx := "anexo", label := "136", status := .revoked, vigor := "2001-12-03", refs := [] }
+] }
+
+/-- RCM 164-A/2001: Resolução do Conselho de Ministros n.º 164-A/2001 - Diário da República n.º 279/2001, 1º Suplemento, Série I-B de 2001-12-03. -/
+def a219285 : Act := { key := "RCM 164-A/2001", title := "Resolução do Conselho de Ministros n.º 164-A/2001 - Diário da República n.º 279/2001, 1º Suplemento, Série I-B de 2001-12-03.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-03", refs := [{ act := "RCM 164-A/2001", art := "7", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "2001-12-03", refs := [{ act := "RCM 164-A/2001", art := "18", sub := "", ctx := "decreto" }, { act := "RCM 164-A/2001", art := "18", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "21", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "22", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "23", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "24", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "25", status := .inForce, vigor := "2001-12-03", refs := [] },
+    { ctx := "decreto", label := "26", status := .inForce, vigor := "2001-12-03", refs := [] }
+] }
+
+/-- DR 16/2001: Decreto Regulamentar n.º 16/2001 - Diário da República n.º 281/2001, Série I-B de 2001-12-05. -/
+def a219327 : Act := { key := "DR 16/2001", title := "Decreto Regulamentar n.º 16/2001 - Diário da República n.º 281/2001, Série I-B de 2001-12-05.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-05", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-05", refs := [{ act := "DL 45/1994", art := "8", sub := "n2", ctx := "" }, { act := "DL 47344/1966", art := "1386", sub := "", ctx := "" }, { act := "DL 47344/1966", art := "1387", sub := "", ctx := "" }, { act := "DL 468/1971", art := "8", sub := "", ctx := "" }, { act := "DR 16/2001", art := "3", sub := "", ctx := "decreto" }, { act := "DR 16/2001", art := "13", sub := "", ctx := "decreto" }, { act := "DR 16/2001", art := "175", sub := "", ctx := "decreto" }, { act := "DL 382/1999", art := "6", sub := "", ctx := "" }, { act := "DL 45/1994", art := "13", sub := "", ctx := "" }, { act := "DL 380/1999", art := "2", sub := "", ctx := "" }] }
+] }
+
+/-- DL 306/2001: Decreto-Lei n.º 306/2001 - Diário da República n.º 282/2001, Série I-A de 2001-12-06. -/
+def a219328 : Act := { key := "DL 306/2001", title := "Decreto-Lei n.º 306/2001 - Diário da República n.º 282/2001, Série I-A de 2001-12-06.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-06", refs := [] }
+] }
+
+/-- DL 307/2001: Decreto-Lei n.º 307/2001 - Diário da República n.º 282/2001, Série I-A de 2001-12-06. -/
+def a219329 : Act := { key := "DL 307/2001", title := "Decreto-Lei n.º 307/2001 - Diário da República n.º 282/2001, Série I-A de 2001-12-06.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "1", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "2", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "3", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "4", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "5", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "6", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "7", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "8", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "9", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "10", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "11", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "12", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "13", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "14", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "15", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "16", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "16-A", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "16-B", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "17", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "18", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "19", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "20", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "21", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "22", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "23", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "24", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "25", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "26", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "27", status := .revoked, vigor := "2001-12-06", refs := [] },
+    { ctx := "anexo", label := "28", status := .revoked, vigor := "2001-12-06", refs := [] }
+] }
+
+/-- DL 308/2001: Decreto-Lei n.º 308/2001 - Diário da República n.º 282/2001, Série I-A de 2001-12-06. -/
+def a219330 : Act := { key := "DL 308/2001", title := "Decreto-Lei n.º 308/2001 - Diário da República n.º 282/2001, Série I-A de 2001-12-06.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-06", refs := [{ act := "DL 90/1992", art := "11", sub := "n1", ctx := "" }] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-06", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-06", refs := [] }
+] }
+
+/-- DL 309/2001: Decreto-Lei n.º 309/2001 - Diário da República n.º 283/2001, Série I-A de 2001-12-07. -/
+def a219351 : Act := { key := "DL 309/2001", title := "Decreto-Lei n.º 309/2001 - Diário da República n.º 283/2001, Série I-A de 2001-12-07.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "decreto", label := "5", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "decreto", label := "6", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "1", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "2", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "3", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "4", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "5", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "6", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "7", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "8", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "9", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "10", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "11", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "12", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "13", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "14", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "15", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "16", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "17", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "18", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "19", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "20", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "21", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "22", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "23", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "24", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "25", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "26", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "27", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "28", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "29", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "30", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "31", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "32", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "33", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "34", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "35", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "36", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "37", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "38", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "39", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "40", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "41", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "42", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "43", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "44", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "45", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "46", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "47", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "48", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "49", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "50", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "51", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "52", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "53", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "54", status := .revoked, vigor := "2001-12-07", refs := [] },
+    { ctx := "anexo", label := "55", status := .revoked, vigor := "2001-12-07", refs := [] }
+] }
+
+/-- Portaria 1389-A/2001: Portaria n.º 1389-A/2001 - Diário da República n.º 283/2001, 1º Suplemento, Série I-B de 2001-12-07. -/
+def a219363 : Act := { key := "Portaria 1389-A/2001", title := "Portaria n.º 1389-A/2001 - Diário da República n.º 283/2001, 1º Suplemento, Série I-B de 2001-12-07.", articles := [
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "2001-12-07", refs := [{ act := "Portaria 1389-A/2001", art := "4", sub := "c", ctx := "anexo" }] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "2001-12-07", refs := [{ act := "Portaria 1389-A/2001", art := "4", sub := "b", ctx := "anexo" }, { act := "Portaria 1389-A/2001", art := "4", sub := "c", ctx := "anexo" }] }
+] }
+
+/-- DL 310/2001: Decreto-Lei n.º 310/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10. -/
+def a219364 : Act := { key := "DL 310/2001", title := "Decreto-Lei n.º 310/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "5", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "6", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "7", status := .revoked, vigor := "2001-12-10", refs := [] }
+] }
+
+/-- DL 311/2001: Decreto-Lei n.º 311/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10. -/
+def a219366 : Act := { key := "DL 311/2001", title := "Decreto-Lei n.º 311/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-10", refs := [] }
+] }
+
+/-- DL 313/2001: Decreto-Lei n.º 313/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10. -/
+def a219372 : Act := { key := "DL 313/2001", title := "Decreto-Lei n.º 313/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 538/1999", art := "23", sub := "", ctx := "" }] }
+] }
+
+/-- DL 314/2001: Decreto-Lei n.º 314/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10. -/
+def a219373 : Act := { key := "DL 314/2001", title := "Decreto-Lei n.º 314/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "1", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "2", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 47344/1966", art := "157", sub := "", ctx := "" }, { act := "DL 47344/1966", art := "184", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "4", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "5", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "6", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 314/2001", art := "4", sub := "", ctx := "anexo" }, { act := "DL 314/2001", art := "2", sub := "n2", ctx := "anexo" }] },
+    { ctx := "anexo", label := "7", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "8", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "9", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "10", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "12", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 47344/1966", art := "168", sub := "n2", ctx := "" }] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "14", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "15", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 314/2001", art := "12", sub := "n1", ctx := "anexo" }] },
+    { ctx := "anexo", label := "16", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 314/2001", art := "4", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "17", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "18", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "19", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "20", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "21", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "22", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "23", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "24", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "25", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "26", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "27", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "28", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 47344/1966", art := "182", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "29", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "30", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "31", status := .inForce, vigor := "2001-12-10", refs := [] }
+] }
+
+/-- DL 315/2001: Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10. -/
+def a219375 : Act := { key := "DL 315/2001", title := "Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "5", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "6", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "7", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "8", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "9", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "10", status := .revoked, vigor := "2001-12-10", refs := [] }
+] }
+
+/-- DL 316/2001: Decreto-Lei n.º 316/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10. -/
+def a219378 : Act := { key := "DL 316/2001", title := "Decreto-Lei n.º 316/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-10", refs := [{ act := "Lei 158/1999", art := "2", sub := "a", ctx := "" }, { act := "Lei 158/1999", art := "2", sub := "c", ctx := "" }, { act := "Lei 158/1999", art := "2", sub := "d", ctx := "" }, { act := "Lei 158/1999", art := "2", sub := "e", ctx := "" }, { act := "Lei 158/1999", art := "2", sub := "g", ctx := "" }, { act := "Lei 158/1999", art := "2", sub := "i", ctx := "" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-10", refs := [{ act := "Lei 158/1999", art := "7", sub := "n2", ctx := "" }] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-10", refs := [{ act := "Lei 158/1999", art := "7", sub := "n2", ctx := "" }, { act := "Lei 158/1999", art := "8", sub := "n3", ctx := "" }] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-10", refs := [{ act := "Lei 158/1999", art := "7", sub := "n2", ctx := "" }, { act := "DL 433/1982", art := "21", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "2001-12-10", refs := [{ act := "Lei 158/1999", art := "6", sub := "", ctx := "" }, { act := "DL 316/2001", art := "3", sub := "e", ctx := "decreto" }] }
+] }
+
+/-- DL 317/2001: Decreto-Lei n.º 317/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10. -/
+def a219379 : Act := { key := "DL 317/2001", title := "Decreto-Lei n.º 317/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 558/1999", art := "13", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "1", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "2", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "4", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "5", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "6", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "7", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "8", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "9", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "10", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "12", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "14", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "15", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "16", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "17", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "18", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "anexo", label := "19", status := .inForce, vigor := "2001-12-10", refs := [] }
+] }
+
+/-- DL 318/2001: Decreto-Lei n.º 318/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10. -/
+def a219381 : Act := { key := "DL 318/2001", title := "Decreto-Lei n.º 318/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "único", status := .inForce, vigor := "2001-12-10", refs := [] }
+] }
+
+/-- DL 319/2001: Decreto-Lei n.º 319/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10. -/
+def a219383 : Act := { key := "DL 319/2001", title := "Decreto-Lei n.º 319/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "único", status := .inForce, vigor := "2001-12-10", refs := [] }
+] }
+
+/-- DL 319-A/2001: Decreto-Lei n.º 319-A/2001 - Diário da República n.º 284/2001, 1º Suplemento, Série I-A de 2001-12-10. -/
+def a219386 : Act := { key := "DL 319-A/2001", title := "Decreto-Lei n.º 319-A/2001 - Diário da República n.º 284/2001, 1º Suplemento, Série I-A de 2001-12-10.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 379/1993", art := "1", sub := "n2", ctx := "" }] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-10", refs := [{ act := "DL 319-A/2001", art := "5", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "5", status := .revoked, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-10", refs := [] },
+    { ctx := "decreto", label := "7", status := .revoked, vigor := "2001-12-10", refs := [] }
+] }
+
+/-- LC 1/2001: Lei Constitucional n.º 1/2001 - Diário da República n.º 286/2001, Série I-A de 2001-12-12. -/
+def a219406 : Act := { key := "LC 1/2001", title := "Lei Constitucional n.º 1/2001 - Diário da República n.º 286/2001, Série I-A de 2001-12-12.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "21", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "22", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "23", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "24", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "25", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "26", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "27", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "28", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "29", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "30", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "31", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "32", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "33", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "34", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "35", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "36", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "37", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "38", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "39", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "40", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "41", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "42", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "43", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "44", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "45", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "46", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "47", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "48", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "49", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "50", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "51", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "52", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "53", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "54", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "55", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "56", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "57", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "58", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "59", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "60", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "61", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "62", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "63", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "67", sub := "n2/b", ctx := "decreto" }, { act := "LC 1/2001", art := "69", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "70", sub := "n1/e", ctx := "decreto" }, { act := "LC 1/2001", art := "71", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "72", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "64", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "65", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "66", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "67", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "68", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "69", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "70", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "71", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "72", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "73", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "74", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "75", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "76", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "77", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "78", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "79", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "80", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "81", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "82", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "83", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "84", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "85", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "86", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "87", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "88", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "89", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "90", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "91", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "92", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "93", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "94", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "95", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "96", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "97", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "98", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "99", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "100", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "101", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "102", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "103", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "104", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "105", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "106", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "107", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "108", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "109", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "110", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "111", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "112", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "227", sub := "n1/b", ctx := "decreto" }] },
+    { ctx := "decreto", label := "113", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "15", sub := "n4", ctx := "decreto" }, { act := "LC 1/2001", art := "15", sub := "n5", ctx := "decreto" }, { act := "LC 1/2001", art := "121", sub := "n2", ctx := "decreto" }] },
+    { ctx := "decreto", label := "114", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "115", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "113", sub := "n1", ctx := "decreto" }, { act := "LC 1/2001", art := "113", sub := "n2", ctx := "decreto" }, { act := "LC 1/2001", art := "113", sub := "n3", ctx := "decreto" }, { act := "LC 1/2001", art := "113", sub := "n4", ctx := "decreto" }, { act := "LC 1/2001", art := "113", sub := "n7", ctx := "decreto" }, { act := "LC 1/2001", art := "121", sub := "n2", ctx := "decreto" }] },
+    { ctx := "decreto", label := "116", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "117", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "118", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "119", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "120", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "121", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "122", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "123", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "124", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "125", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "126", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "127", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "128", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "129", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "130", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "131", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "132", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "133", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "172", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "187", sub := "n1", ctx := "decreto" }, { act := "LC 1/2001", art := "195", sub := "n2", ctx := "decreto" }, { act := "LC 1/2001", art := "186", sub := "n4", ctx := "decreto" }] },
+    { ctx := "decreto", label := "134", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "115", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "232", sub := "n2", ctx := "decreto" }, { act := "LC 1/2001", art := "256", sub := "n3", ctx := "decreto" }, { act := "LC 1/2001", art := "19", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "138", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "135", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "136", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "278", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "279", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "137", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "134", sub := "b", ctx := "decreto" }] },
+    { ctx := "decreto", label := "138", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "139", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "133", sub := "e", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "n", ctx := "decreto" }, { act := "LC 1/2001", art := "134", sub := "c", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "b", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "c", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "f", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "m", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "p", ctx := "decreto" }, { act := "LC 1/2001", art := "134", sub := "a", ctx := "decreto" }, { act := "LC 1/2001", art := "135", sub := "a", ctx := "decreto" }] },
+    { ctx := "decreto", label := "140", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "133", sub := "h", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "j", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "l", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "m", ctx := "decreto" }, { act := "LC 1/2001", art := "133", sub := "p", ctx := "decreto" }, { act := "LC 1/2001", art := "134", sub := "b", ctx := "decreto" }, { act := "LC 1/2001", art := "134", sub := "d", ctx := "decreto" }, { act := "LC 1/2001", art := "134", sub := "f", ctx := "decreto" }, { act := "LC 1/2001", art := "135", sub := "a", ctx := "decreto" }, { act := "LC 1/2001", art := "135", sub := "b", ctx := "decreto" }, { act := "LC 1/2001", art := "135", sub := "c", ctx := "decreto" }] },
+    { ctx := "decreto", label := "141", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "142", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "143", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "142", sub := "a", ctx := "decreto" }, { act := "LC 1/2001", art := "142", sub := "e", ctx := "decreto" }, { act := "LC 1/2001", art := "142", sub := "g", ctx := "decreto" }, { act := "LC 1/2001", art := "142", sub := "h", ctx := "decreto" }] },
+    { ctx := "decreto", label := "144", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "145", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "195", sub := "n2", ctx := "decreto" }, { act := "LC 1/2001", art := "139", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "146", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "145", sub := "a", ctx := "decreto" }, { act := "LC 1/2001", art := "145", sub := "e", ctx := "decreto" }] },
+    { ctx := "decreto", label := "147", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "148", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "149", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "150", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "151", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "152", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "153", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "154", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "155", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "156", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "157", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "158", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "159", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "160", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "161", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "162", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "227", sub := "n1/b", ctx := "decreto" }] },
+    { ctx := "decreto", label := "163", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "196", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "164", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "165", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "166", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "161", sub := "a", ctx := "decreto" }, { act := "LC 1/2001", art := "164", sub := "l", ctx := "decreto" }, { act := "LC 1/2001", art := "164", sub := "q", ctx := "decreto" }, { act := "LC 1/2001", art := "164", sub := "t", ctx := "decreto" }, { act := "LC 1/2001", art := "255", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "161", sub := "b", ctx := "decreto" }, { act := "LC 1/2001", art := "161", sub := "h", ctx := "decreto" }, { act := "LC 1/2001", art := "163", sub := "d", ctx := "decreto" }, { act := "LC 1/2001", art := "163", sub := "e", ctx := "decreto" }, { act := "LC 1/2001", art := "179", sub := "n3/e", ctx := "decreto" }, { act := "LC 1/2001", art := "179", sub := "n3/f", ctx := "decreto" }] },
+    { ctx := "decreto", label := "167", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "168", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "164", sub := "a", ctx := "decreto" }, { act := "LC 1/2001", art := "164", sub := "f", ctx := "decreto" }, { act := "LC 1/2001", art := "164", sub := "h", ctx := "decreto" }, { act := "LC 1/2001", art := "164", sub := "n", ctx := "decreto" }, { act := "LC 1/2001", art := "164", sub := "o", ctx := "decreto" }, { act := "LC 1/2001", art := "165", sub := "n1/q", ctx := "decreto" }, { act := "LC 1/2001", art := "255", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "121", sub := "n2", ctx := "decreto" }, { act := "LC 1/2001", art := "148", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "149", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "239", sub := "n3", ctx := "decreto" }] },
+    { ctx := "decreto", label := "169", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "170", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "171", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "172", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "173", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "175", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "174", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "175", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "176", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "174", sub := "n4", ctx := "decreto" }] },
+    { ctx := "decreto", label := "177", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "178", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "179", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "180", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "181", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "182", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "183", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "184", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "185", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "186", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "187", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "188", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "189", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "190", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "191", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "192", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "193", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "194", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "195", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "196", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "197", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "140", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "115", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "162", sub := "d", ctx := "decreto" }, { act := "LC 1/2001", art := "161", sub := "n", ctx := "decreto" }, { act := "LC 1/2001", art := "163", sub := "f", ctx := "decreto" }] },
+    { ctx := "decreto", label := "198", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "199", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "200", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "201", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "202", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "203", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "204", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "205", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "206", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "207", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "208", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "209", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "210", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "211", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "212", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "213", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "214", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "133", sub := "m", ctx := "decreto" }] },
+    { ctx := "decreto", label := "215", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "216", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "217", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "218", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "219", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "220", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "133", sub := "m", ctx := "decreto" }] },
+    { ctx := "decreto", label := "221", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "222", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "223", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "277", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "129", sub := "n3", ctx := "decreto" }, { act := "LC 1/2001", art := "130", sub := "n3", ctx := "decreto" }, { act := "LC 1/2001", art := "124", sub := "n3", ctx := "decreto" }] },
+    { ctx := "decreto", label := "224", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "225", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "226", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "227", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "165", sub := "n1/f", ctx := "decreto" }, { act := "LC 1/2001", art := "165", sub := "n1/g", ctx := "decreto" }, { act := "LC 1/2001", art := "165", sub := "n1/h", ctx := "decreto" }, { act := "LC 1/2001", art := "165", sub := "n1/n", ctx := "decreto" }, { act := "LC 1/2001", art := "165", sub := "n1/t", ctx := "decreto" }, { act := "LC 1/2001", art := "165", sub := "n1/u", ctx := "decreto" }, { act := "LC 1/2001", art := "226", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "167", sub := "n1", ctx := "decreto" }, { act := "LC 1/2001", art := "165", sub := "n1/d", ctx := "decreto" }, { act := "LC 1/2001", art := "165", sub := "n2", ctx := "decreto" }, { act := "LC 1/2001", art := "165", sub := "n3", ctx := "decreto" }, { act := "LC 1/2001", art := "169", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "228", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "112", sub := "n4", ctx := "decreto" }, { act := "LC 1/2001", art := "227", sub := "n1/a", ctx := "decreto" }, { act := "LC 1/2001", art := "227", sub := "n1/c", ctx := "decreto" }] },
+    { ctx := "decreto", label := "229", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "164", sub := "t", ctx := "decreto" }] },
+    { ctx := "decreto", label := "230", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "231", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "232", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "227", sub := "n1/l", ctx := "decreto" }, { act := "LC 1/2001", art := "227", sub := "n1/n", ctx := "decreto" }, { act := "LC 1/2001", art := "227", sub := "n1/q", ctx := "decreto" }, { act := "LC 1/2001", art := "115", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "175", sub := "c", ctx := "decreto" }, { act := "LC 1/2001", art := "178", sub := "n1", ctx := "decreto" }, { act := "LC 1/2001", art := "178", sub := "n2", ctx := "decreto" }, { act := "LC 1/2001", art := "178", sub := "n3", ctx := "decreto" }, { act := "LC 1/2001", art := "179", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "180", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "233", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "278", sub := "", ctx := "decreto" }, { act := "LC 1/2001", art := "279", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "234", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "235", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "236", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "237", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "238", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "239", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "240", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "241", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "242", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "243", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "244", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "245", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "246", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "247", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "248", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "249", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "250", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "251", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "252", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "253", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "254", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "255", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "256", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "115", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "257", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "258", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "259", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "260", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "261", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "262", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "263", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "264", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "265", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "266", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "267", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "268", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "269", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "270", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "271", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "272", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "273", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "274", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "275", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "276", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "277", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "278", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "279", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "280", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "281", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "282", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "283", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "284", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "285", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "286", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "287", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "288", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "289", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "290", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "291", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "292", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "293", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "294", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "295", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "296", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "297", status := .inForce, vigor := "2001-12-12", refs := [{ act := "LC 1/2001", art := "121", sub := "n2", ctx := "decreto" }] },
+    { ctx := "decreto", label := "298", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "299", status := .inForce, vigor := "2001-12-12", refs := [] }
+] }
+
+/-- DL 320/2001: Decreto-Lei n.º 320/2001 - Diário da República n.º 286/2001, Série I-A de 2001-12-12. -/
+def a219408 : Act := { key := "DL 320/2001", title := "Decreto-Lei n.º 320/2001 - Diário da República n.º 286/2001, Série I-A de 2001-12-12.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-12", refs := [{ act := "DL 320/2001", art := "5", sub := "", ctx := "decreto" }, { act := "DL 320/2001", art := "2", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-12", refs := [{ act := "DL 320/2001", art := "5", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-12", refs := [{ act := "DL 320/2001", art := "3", sub := "n1", ctx := "decreto" }, { act := "DL 320/2001", art := "7", sub := "", ctx := "decreto" }, { act := "DL 320/2001", art := "4", sub := "", ctx := "decreto" }, { act := "DL 320/2001", art := "2", sub := "n1", ctx := "decreto" }] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-12", refs := [{ act := "DL 320/2001", art := "5", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-12", refs := [{ act := "DL 320/2001", art := "8", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-12", refs := [{ act := "DL 320/2001", art := "3", sub := "", ctx := "decreto" }, { act := "DL 320/2001", art := "9", sub := "n1", ctx := "decreto" }] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-12", refs := [{ act := "DL 320/2001", art := "6", sub := "n2", ctx := "decreto" }, { act := "DL 320/2001", art := "5", sub := "", ctx := "decreto" }, { act := "DL 320/2001", art := "8", sub := "", ctx := "decreto" }, { act := "DL 320/2001", art := "4", sub := "n2", ctx := "decreto" }] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-12", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "2001-12-12", refs := [] }
+] }
+
+/-- DL 321/2001: Decreto-Lei n.º 321/2001 - Diário da República n.º 288/2001, Série I-A de 2001-12-14. -/
+def a219434 : Act := { key := "DL 321/2001", title := "Decreto-Lei n.º 321/2001 - Diário da República n.º 288/2001, Série I-A de 2001-12-14.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-14", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-14", refs := [] }
+] }
+
+/-- DL 322/2001: Decreto-Lei n.º 322/2001 - Diário da República n.º 288/2001, Série I-A de 2001-12-14. -/
+def a219436 : Act := { key := "DL 322/2001", title := "Decreto-Lei n.º 322/2001 - Diário da República n.º 288/2001, Série I-A de 2001-12-14.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-14", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-14", refs := [] }
+] }
+
+/-- DL 322-B/2001: Decreto-Lei n.º 322-B/2001 - Diário da República n.º 288/2001, 1º Suplemento, Série I-A de 2001-12-14. -/
+def a219441 : Act := { key := "DL 322-B/2001", title := "Decreto-Lei n.º 322-B/2001 - Diário da República n.º 288/2001, 1º Suplemento, Série I-A de 2001-12-14.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-14", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-14", refs := [{ act := "DL 322-B/2001", art := "31", sub := "", ctx := "decreto" }, { act := "DL 322-B/2001", art := "36", sub := "", ctx := "decreto" }, { act := "DL 322-B/2001", art := "32", sub := "", ctx := "decreto" }, { act := "DL 322-B/2001", art := "33", sub := "", ctx := "decreto" }, { act := "DL 322-B/2001", art := "34", sub := "", ctx := "decreto" }, { act := "DL 322-B/2001", art := "35", sub := "", ctx := "decreto" }, { act := "DL 322-B/2001", art := "37", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-14", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-14", refs := [{ act := "Lei 150/1999", art := "14", sub := "a", ctx := "" }] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-14", refs := [] }
+] }
+
+/-- Portaria 1427/2001: Portaria n.º 1427/2001 - Diário da República n.º 289/2001, Série I-B de 2001-12-15. -/
+def a219443 : Act := { key := "Portaria 1427/2001", title := "Portaria n.º 1427/2001 - Diário da República n.º 289/2001, Série I-B de 2001-12-15.", articles := [
+    { ctx := "anexo", label := "1", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "2", status := .inForce, vigor := "2001-12-15", refs := [{ act := "Portaria 1427/2001", art := "22", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "3", status := .inForce, vigor := "2001-12-15", refs := [{ act := "Portaria 1427/2001", art := "22", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "4", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "5", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "6", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "7", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "8", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "9", status := .inForce, vigor := "2001-12-15", refs := [{ act := "Portaria 1427/2001", art := "1", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "10", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "11", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "12", status := .inForce, vigor := "2001-12-15", refs := [{ act := "Decreto 13/1993", art := "9", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "13", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "14", status := .inForce, vigor := "2001-12-15", refs := [{ act := "Decreto 13/1993", art := "8", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "15", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "16", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "17", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "18", status := .inForce, vigor := "2001-12-15", refs := [{ act := "Decreto 13/1993", art := "4", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "19", status := .inForce, vigor := "2001-12-15", refs := [{ act := "Portaria 1427/2001", art := "2", sub := "", ctx := "anexo" }, { act := "Portaria 1427/2001", art := "16", sub := "", ctx := "anexo" }, { act := "Portaria 1427/2001", art := "17", sub := "", ctx := "anexo" }, { act := "Portaria 1427/2001", art := "18", sub := "", ctx := "anexo" }, { act := "Portaria 1427/2001", art := "20", sub := "", ctx := "anexo" }] },
+    { ctx := "anexo", label := "20", status := .inForce, vigor := "2001-12-15", refs := [{ act := "Decreto 13/1993", art := "11", sub := "", ctx := "" }] },
+    { ctx := "anexo", label := "21", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "22", status := .inForce, vigor := "2001-12-15", refs := [] },
+    { ctx := "anexo", label := "23", status := .inForce, vigor := "2001-12-15", refs := [] }
+] }
+
+/-- Portaria 1428-A/2001: Portaria n.º 1428-A/2001 - Diário da República n.º 290/2001, 1º Suplemento, Série I-B de 2001-12-17. -/
+def a219447 : Act := { key := "Portaria 1428-A/2001", title := "Portaria n.º 1428-A/2001 - Diário da República n.º 290/2001, 1º Suplemento, Série I-B de 2001-12-17.", articles := [
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "2001-12-17", refs := [] }
+] }
+
+/-- DL 323/2001: Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17. -/
+def a219448 : Act := { key := "DL 323/2001", title := "Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "1", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "2", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "3", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "4", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "5", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "6", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "7", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "8", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "9", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "10", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "11", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "12", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "13", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "14", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "15", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "16", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "17", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "18", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "19", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "20", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "21", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "22", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "23", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "24", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "25", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "26", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "27", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "28", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "29", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "30", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "31", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "32", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "33", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "34", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "35", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "anexo", label := "36", status := .revoked, vigor := "2001-12-17", refs := [] }
+] }
+
+/-- DL 324/2001: Decreto-Lei n.º 324/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17. -/
+def a219449 : Act := { key := "DL 324/2001", title := "Decreto-Lei n.º 324/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-17", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-17", refs := [] }
+] }
+
+/-- DL 325/2001: Decreto-Lei n.º 325/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17. -/
+def a219450 : Act := { key := "DL 325/2001", title := "Decreto-Lei n.º 325/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-17", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-17", refs := [] }
+] }
+
+/-- RAR 79/2001: Resolução da Assembleia da República n.º 79/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18. -/
+def a219455 : Act := { key := "RAR 79/2001", title := "Resolução da Assembleia da República n.º 79/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-18", refs := [{ act := "RAR 79/2001", art := "107", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "108", sub := "n5", ctx := "decreto" }, { act := "RAR 79/2001", art := "121", sub := "n2", ctx := "decreto" }, { act := "RAR 79/2001", art := "127", sub := "n2", ctx := "decreto" }, { act := "RAR 79/2001", art := "128", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "130", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "132", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "136", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "137", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "138", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "139", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "140", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "140-A", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "146", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "160", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "160-B", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "160-C", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "163", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "165", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "166", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "167", sub := "n1", ctx := "decreto" }, { act := "RAR 79/2001", art := "183", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "190", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "204", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-18", refs := [{ act := "RAR 79/2001", art := "10", sub := "n2", ctx := "decreto" }, { act := "RAR 79/2001", art := "11", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "12", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "13", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "20", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "21", sub := "n5", ctx := "decreto" }, { act := "RAR 79/2001", art := "30", sub := "n2", ctx := "decreto" }, { act := "RAR 79/2001", art := "31", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "32", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "32-A", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "32-B", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "32-C", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "32-D", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "33", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "45", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "45-B", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "45-C", sub := "", ctx := "decreto" }, { act := "RAR 79/2001", art := "96", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-18", refs := [{ act := "RAR 79/2001", art := "21", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-18", refs := [{ act := "RAR 79/2001", art := "3", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-18", refs := [] }
+] }
+
+/-- RAR 80/2001: Resolução da Assembleia da República n.º 80/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18. -/
+def a219456 : Act := { key := "RAR 80/2001", title := "Resolução da Assembleia da República n.º 80/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-18", refs := [{ act := "RAR 80/2001", art := "4", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-18", refs := [{ act := "RAR 80/2001", art := "2", sub := "d", ctx := "decreto" }, { act := "RAR 80/2001", art := "2", sub := "c", ctx := "decreto" }, { act := "RAR 80/2001", art := "2", sub := "a", ctx := "decreto" }, { act := "RAR 80/2001", art := "2", sub := "b", ctx := "decreto" }, { act := "RAR 80/2001", art := "2", sub := "", ctx := "decreto" }, { act := "RAR 80/2001", art := "4", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-18", refs := [{ act := "RAR 80/2001", art := "2", sub := "", ctx := "decreto" }, { act := "RAR 80/2001", art := "8", sub := "n2", ctx := "decreto" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-18", refs := [{ act := "RAR 80/2001", art := "2", sub := "a", ctx := "decreto" }, { act := "RAR 80/2001", art := "2", sub := "b", ctx := "decreto" }, { act := "RAR 80/2001", art := "2", sub := "d", ctx := "decreto" }, { act := "RAR 80/2001", art := "2", sub := "", ctx := "decreto" }, { act := "RAR 80/2001", art := "5", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-18", refs := [{ act := "RAR 80/2001", art := "5", sub := "n1", ctx := "decreto" }] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-18", refs := [] }
+] }
+
+/-- DL 326/2001: Decreto-Lei n.º 326/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18. -/
+def a219457 : Act := { key := "DL 326/2001", title := "Decreto-Lei n.º 326/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-18", refs := [{ act := "DL 326/2001", art := "1", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-18", refs := [] }
+] }
+
+/-- DL 327/2001: Decreto-Lei n.º 327/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18. -/
+def a219458 : Act := { key := "DL 327/2001", title := "Decreto-Lei n.º 327/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-18", refs := [{ act := "DL 327/2001", art := "8", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-18", refs := [{ act := "DL 327/2001", art := "9", sub := "n4", ctx := "decreto" }, { act := "DL 327/2001", art := "5", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-18", refs := [{ act := "DL 327/2001", art := "10", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-18", refs := [{ act := "DL 327/2001", art := "5", sub := "", ctx := "decreto" }, { act := "DL 327/2001", art := "8", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-18", refs := [{ act := "DL 327/2001", art := "4", sub := "n1", ctx := "decreto" }, { act := "DL 327/2001", art := "9", sub := "n4", ctx := "decreto" }, { act := "DL 327/2001", art := "9", sub := "n1", ctx := "decreto" }, { act := "DL 327/2001", art := "9", sub := "n2", ctx := "decreto" }, { act := "DL 327/2001", art := "6", sub := "n2", ctx := "decreto" }, { act := "DL 327/2001", art := "5", sub := "n1", ctx := "decreto" }, { act := "DL 327/2001", art := "5", sub := "n5", ctx := "decreto" }, { act := "DL 327/2001", art := "5", sub := "n7", ctx := "decreto" }] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "2001-12-18", refs := [{ act := "DL 327/2001", art := "9", sub := "n4", ctx := "decreto" }, { act := "DL 327/2001", art := "9", sub := "n5", ctx := "decreto" }] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "2001-12-18", refs := [] }
+] }
+
+/-- DL 328/2001: Decreto-Lei n.º 328/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18. -/
+def a219459 : Act := { key := "DL 328/2001", title := "Decreto-Lei n.º 328/2001 - Diário da República n.º 291/2001, Série I-A de 2001-12-18.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-18", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-18", refs := [] }
+] }
+
+/-- DRR 18/2001/A: Decreto Regulamentar Regional n.º 18/2001/A - Diário da República n.º 292/2001, Série I-B de 2001-12-19. -/
+def a219470 : Act := { key := "DRR 18/2001/A", title := "Decreto Regulamentar Regional n.º 18/2001/A - Diário da República n.º 292/2001, Série I-B de 2001-12-19.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-19", refs := [] }
+] }
+
+/-- DRR 19/2001/A: Decreto Regulamentar Regional n.º 19/2001/A - Diário da República n.º 292/2001, Série I-B de 2001-12-19. -/
+def a219471 : Act := { key := "DRR 19/2001/A", title := "Decreto Regulamentar Regional n.º 19/2001/A - Diário da República n.º 292/2001, Série I-B de 2001-12-19.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "5", status := .revoked, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "6", status := .revoked, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "7", status := .revoked, vigor := "2001-12-19", refs := [] }
+] }
+
+/-- DRR 20/2001/A: Decreto Regulamentar Regional n.º 20/2001/A - Diário da República n.º 292/2001, Série I-B de 2001-12-19. -/
+def a219472 : Act := { key := "DRR 20/2001/A", title := "Decreto Regulamentar Regional n.º 20/2001/A - Diário da República n.º 292/2001, Série I-B de 2001-12-19.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-19", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-19", refs := [] }
+] }
+
+/-- DL 330/2001: Decreto-Lei n.º 330/2001 - Diário da República n.º 293/2001, Série I-A de 2001-12-20. -/
+def a219476 : Act := { key := "DL 330/2001", title := "Decreto-Lei n.º 330/2001 - Diário da República n.º 293/2001, Série I-A de 2001-12-20.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DL 330/2001", art := "1", sub := "n2/b", ctx := "decreto" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DL 330/2001", art := "3", sub := "n2", ctx := "decreto" }] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DL 330/2001", art := "3", sub := "n3", ctx := "decreto" }] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-20", refs := [] }
+] }
+
+/-- DL 331/2001: Decreto-Lei n.º 331/2001 - Diário da República n.º 293/2001, Série I-A de 2001-12-20. -/
+def a219477 : Act := { key := "DL 331/2001", title := "Decreto-Lei n.º 331/2001 - Diário da República n.º 293/2001, Série I-A de 2001-12-20.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "5", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "6", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "7", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "8", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "9", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "10", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "11", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "12", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "13", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "14", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "15", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "16", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "17", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "18", status := .revoked, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "19", status := .revoked, vigor := "2001-12-20", refs := [] }
+] }
+
+/-- DLR 29/2001/M: Decreto Legislativo Regional n.º 29/2001/M - Diário da República n.º 293/2001, Série I-A de 2001-12-20. -/
+def a219478 : Act := { key := "DLR 29/2001/M", title := "Decreto Legislativo Regional n.º 29/2001/M - Diário da República n.º 293/2001, Série I-A de 2001-12-20.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DLR 29/2001/M", art := "3", sub := "n2", ctx := "decreto" }] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-20", refs := [] }
+] }
+
+/-- DLR 29-A/2001/M: Decreto Legislativo Regional n.º 29-A/2001/M - Diário da República n.º 293/2001, 1º Suplemento, Série I-A de 2001-12-20. -/
+def a219479 : Act := { key := "DLR 29-A/2001/M", title := "Decreto Legislativo Regional n.º 29-A/2001/M - Diário da República n.º 293/2001, 1º Suplemento, Série I-A de 2001-12-20.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-20", refs := [{ act := "Lei 42/1998", art := "7", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-20", refs := [{ act := "Lei 42/1998", art := "7", sub := "n7", ctx := "" }] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DLR 4-A/2001/M", art := "5", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-20", refs := [{ act := "Lei 42/1998", art := "8", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-20", refs := [{ act := "Lei 13/1998", art := "23", sub := "", ctx := "" }, { act := "Lei 13/1998", art := "24", sub := "", ctx := "" }, { act := "Lei 13/1998", art := "26", sub := "", ctx := "" }, { act := "DLR 29-A/2001/M", art := "7", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DLR 3/2001/M", art := "2", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DLR 2/2001/M", art := "2", sub := "", ctx := "" }, { act := "DLR 2/2001/M", art := "3", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DLR 29-A/2001/M", art := "12", sub := "", ctx := "decreto" }, { act := "DLR 29-A/2001/M", art := "7", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "21", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "22", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "23", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "24", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "25", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "26", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "27", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "28", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "29", status := .inForce, vigor := "2001-12-20", refs := [{ act := "Lei 8/1990", art := "6", sub := "", ctx := "" }, { act := "Lei 130/1999", art := "108", sub := "i", ctx := "" }, { act := "Lei 130/1999", art := "108", sub := "g", ctx := "" }] },
+    { ctx := "decreto", label := "30", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "31", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "32", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "33", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "34", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "35", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "36", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "37", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DL 357/1988", art := "2", sub := "n1/c", ctx := "" }] },
+    { ctx := "decreto", label := "38", status := .inForce, vigor := "2001-12-20", refs := [] },
+    { ctx := "decreto", label := "39", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DLR 11/1994/M", art := "24", sub := "", ctx := "" }, { act := "DLR 11/1994/M", art := "25", sub := "", ctx := "" }, { act := "DLR 4-A/1997/M", art := "25", sub := "n2", ctx := "" }] },
+    { ctx := "decreto", label := "40", status := .inForce, vigor := "2001-12-20", refs := [{ act := "DLR 29-A/2001/M", art := "1", sub := "a", ctx := "decreto" }, { act := "DLR 29-A/2001/M", art := "2", sub := "", ctx := "decreto" }] }
+] }
+
+/-- RCM 171/2001: Resolução do Conselho de Ministros n.º 171/2001 - Diário da República n.º 294/2001, Série I-B de 2001-12-21. -/
+def a219488 : Act := { key := "RCM 171/2001", title := "Resolução do Conselho de Ministros n.º 171/2001 - Diário da República n.º 294/2001, Série I-B de 2001-12-21.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-21", refs := [{ act := "RCM 171/2001", art := "3", sub := "", ctx := "decreto" }] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-21", refs := [{ act := "RCM 171/2001", art := "16", sub := "n6/b", ctx := "decreto" }, { act := "RCM 171/2001", art := "16", sub := "n6/c", ctx := "decreto" }] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "14", status := .inForce, vigor := "2001-12-21", refs := [{ act := "RCM 171/2001", art := "12", sub := "n3", ctx := "decreto" }] },
+    { ctx := "decreto", label := "15", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "16", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "17", status := .inForce, vigor := "2001-12-21", refs := [{ act := "RCM 171/2001", art := "12", sub := "n3", ctx := "decreto" }] },
+    { ctx := "decreto", label := "18", status := .inForce, vigor := "2001-12-21", refs := [{ act := "RCM 171/2001", art := "12", sub := "n3", ctx := "decreto" }] },
+    { ctx := "decreto", label := "19", status := .inForce, vigor := "2001-12-21", refs := [{ act := "RCM 171/2001", art := "18", sub := "n3", ctx := "decreto" }, { act := "RCM 171/2001", art := "12", sub := "n3", ctx := "decreto" }, { act := "DR 55/1981", art := "10", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "20", status := .inForce, vigor := "2001-12-21", refs := [{ act := "Lei 13/1985", art := "22", sub := "n3", ctx := "" }] },
+    { ctx := "decreto", label := "21", status := .inForce, vigor := "2001-12-21", refs := [{ act := "DL 226/1997", art := "10", sub := "", ctx := "" }, { act := "DL 140/1999", art := "9", sub := "", ctx := "" }, { act := "DL 226/1997", art := "9", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "22", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "23", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "24", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "25", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "26", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "27", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "28", status := .inForce, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "29", status := .inForce, vigor := "2001-12-21", refs := [{ act := "DL 168/1999", art := "94", sub := "", ctx := "" }] }
+] }
+
+/-- Portaria 1446-C/2001: Portaria n.º 1446-C/2001 - Diário da República n.º 294/2001, 4º Suplemento, Série I-B de 2001-12-21. -/
+def a219541 : Act := { key := "Portaria 1446-C/2001", title := "Portaria n.º 1446-C/2001 - Diário da República n.º 294/2001, 4º Suplemento, Série I-B de 2001-12-21.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "5", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "6", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "7", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "8", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "9", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "10", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "11", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "12", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "13", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "14", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "15", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "16", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "17", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "18", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "19", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "20", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "21", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "22", status := .revoked, vigor := "2001-12-21", refs := [] },
+    { ctx := "decreto", label := "23", status := .revoked, vigor := "2001-12-21", refs := [] }
+] }
+
+/-- DR 21/2001: Decreto Regulamentar n.º 21/2001 - Diário da República n.º 295/2001, Série I-B de 2001-12-22. -/
+def a219547 : Act := { key := "DR 21/2001", title := "Decreto Regulamentar n.º 21/2001 - Diário da República n.º 295/2001, Série I-B de 2001-12-22.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-22", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-22", refs := [] }
+] }
+
+/-- Lei 109/2001: Lei n.º 109/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24. -/
+def a219548 : Act := { key := "Lei 109/2001", title := "Lei n.º 109/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24.", articles := [
+    { ctx := "decreto", label := "único", status := .inForce, vigor := "2001-12-24", refs := [{ act := "DL 433/1982", art := "27", sub := "", ctx := "" }, { act := "DL 433/1982", art := "27-A", sub := "", ctx := "" }, { act := "DL 433/1982", art := "28", sub := "", ctx := "" }] }
+] }
+
+/-- DL 332/2001: Decreto-Lei n.º 332/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24. -/
+def a219549 : Act := { key := "DL 332/2001", title := "Decreto-Lei n.º 332/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-24", refs := [] }
+] }
+
+/-- DL 333/2001: Decreto-Lei n.º 333/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24. -/
+def a219550 : Act := { key := "DL 333/2001", title := "Decreto-Lei n.º 333/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-24", refs := [{ act := "DL 333/2001", art := "7", sub := "", ctx := "" }, { act := "DL 333/2001", art := "8", sub := "", ctx := "" }, { act := "DL 333/2001", art := "12", sub := "", ctx := "decreto" }, { act := "DL 333/2001", art := "9", sub := "", ctx := "" }, { act := "DL 333/2001", art := "10", sub := "", ctx := "" }, { act := "DL 333/2001", art := "11", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "4", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "5", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "6", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "7", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "8", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "9", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "10", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "11", status := .inForce, vigor := "2001-12-24", refs := [{ act := "DL 333/2001", art := "7", sub := "", ctx := "" }, { act := "DL 333/2001", art := "12", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "12", status := .inForce, vigor := "2001-12-24", refs := [{ act := "DL 333/2001", art := "8", sub := "", ctx := "" }] },
+    { ctx := "decreto", label := "13", status := .inForce, vigor := "2001-12-24", refs := [] }
+] }
+
+/-- DL 334/2001: Decreto-Lei n.º 334/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24. -/
+def a219551 : Act := { key := "DL 334/2001", title := "Decreto-Lei n.º 334/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "3", status := .inForce, vigor := "2001-12-24", refs := [] }
+] }
+
+/-- DL 335/2001: Decreto-Lei n.º 335/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24. -/
+def a219552 : Act := { key := "DL 335/2001", title := "Decreto-Lei n.º 335/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "5", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "6", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "7", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "8", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "1", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "2", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "3", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "4", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "5", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "6", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "7", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "8", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "9", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "10", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "11", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo", label := "12", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "1", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "2", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "3", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "4", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "5", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "6", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "7", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "8", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "9", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "10", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "11", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "12", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "13", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "14", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "15", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "16", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "17", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "18", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "19", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo2", label := "20", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "1", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "2", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "3", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "4", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "5", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "6", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "7", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "8", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "9", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "10", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "11", status := .revoked, vigor := "2001-12-24", refs := [] },
+    { ctx := "anexo3", label := "12", status := .revoked, vigor := "2001-12-24", refs := [] }
+] }
+
+/-- DL 336/2001: Decreto-Lei n.º 336/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24. -/
+def a219553 : Act := { key := "DL 336/2001", title := "Decreto-Lei n.º 336/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24.", articles := [
+    { ctx := "decreto", label := "1", status := .inForce, vigor := "2001-12-24", refs := [] },
+    { ctx := "decreto", label := "2", status := .inForce, vigor := "2001-12-24", refs := [] }
+] }
+
+/-- DL 338/2001: Decreto-Lei n.º 338/2001 - Diário da República n.º 297/2001, Série I-A de 2001-12-26. -/
+def a219554 : Act := { key := "DL 338/2001", title := "Decreto-Lei n.º 338/2001 - Diário da República n.º 297/2001, Série I-A de 2001-12-26.", articles := [
+    { ctx := "decreto", label := "1", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "2", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "3", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "4", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "5", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "6", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "7", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "8", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "9", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "10", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "11", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "12", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "13", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "14", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "15", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "16", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "17", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "18", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "19", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "20", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "21", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "22", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "23", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "24", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "25", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "26", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "27", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "28", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "29", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "30", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "31", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "32", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "33", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "34", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "35", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "36", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "37", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "38", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "39", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "40", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "41", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "42", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "43", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "44", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "45", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "46", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "47", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "48", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "49", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "50", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "51", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "52", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "53", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "54", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "55", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "56", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "57", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "58", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "59", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "60", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "61", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "62", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "63", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "64", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "65", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "66", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "67", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "68", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "69", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "70", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "71", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "72", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "73", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "74", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "75", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "76", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "77", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "78", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "79", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "80", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "81", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "82", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "83", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "84", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "85", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "86", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "87", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "88", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "89", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "90", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "91", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "92", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "93", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "94", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "95", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "96", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "97", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "98", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "99", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "100", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "101", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "102", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "103", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "104", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "105", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "106", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "107", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "108", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "109", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "110", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "111", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "112", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "113", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "114", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "115", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "116", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "117", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "118", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "119", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "120", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "121", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "122", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "123", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "124", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "125", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "126", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "127", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "128", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "129", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "130", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "131", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "132", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "133", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "134", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "135", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "136", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "137", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "138", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "139", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "140", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "141", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "142", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "143", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "144", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "145", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "146", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "147", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "148", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "149", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "150", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "151", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "152", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "153", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "154", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "155", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "156", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "157", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "158", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "159", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "160", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "161", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "162", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "163", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "164", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "165", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "166", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "167", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "168", status := .revoked, vigor := "2001-12-26", refs := [] },
+    { ctx := "decreto", label := "169", status := .revoked, vigor := "2001-12-26", refs := [] }
+] }
+
+end PtLaw.Acts
