@@ -1,0 +1,9 @@
+name = "PtLaw"
+defaultTargets = ["PtLaw"]
+
+[[lean_lib]]
+name = "PtLaw"
+
+[[lean_lib]]
+name = "Gen"
+globs = ["Gen.+"]

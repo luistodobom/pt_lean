@@ -1,0 +1,8 @@
+# downloaded and derived data (reproducible with tools/): DRE fetch, data dump, SQLite builds
+/data/
+# Lean build cache
+/.lake/
+__pycache__/
+*.pyc
+.DS_Store
+results/build.log
