@@ -1,5 +1,6 @@
-# downloaded and derived data (reproducible with tools/): DRE fetch, data dump, SQLite builds
-/data/
+# the DRE data dump and derived SQLite builds stay out; the official DRE scrape (data/dre_api/) is tracked
+/data/*
+!/data/dre_api/
 # Lean build cache
 /.lake/
 __pycache__/
