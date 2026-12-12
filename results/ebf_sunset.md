@@ -1,5 +1,9 @@
 # EBF art. 3.º sunset check (official DRE texts, snapshot 2026-12-09)
 
+> **Superseded by `Law/EBF/Sunset.lean`.** Correction: art. 58 *was* extended — Lei 20/2023 art. 10 with
+> art. 14 b) (effects from 2022-01-01) — to 31-12-2026, so it is in force. Arts. 20, 20-A, 43-A, 44-A, 44-B
+> and 51 are lapsed under every reading of when the five-year clock starts (`flagged13_split`).
+
 Rule: EBF art. 3.º n.º 1 says the benefits in Parts II and III of the EBF last five years
 unless the article says otherwise. N.º 3 lists the exceptions (arts. 16, 17, 18, 21, 22,
 22-A, 23, 24, 27, 32, 44, 60, 66-A and Part II Chapter V). Lei 82/2023 rewrote only n.º 3.

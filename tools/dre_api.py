@@ -112,6 +112,12 @@ class DREError(RuntimeError):
     pass
 
 
+class Unpublished(DREError):
+    """DRE lists the diploma in its sitemap but serves no consolidation for it (IsPublished = false,
+    diploma id 0, no fragments). Its own site shows "A página não se encontra disponível" for the URL.
+    Nothing can be fetched until DRE publishes it, so it is recorded and re-checked on later runs."""
+
+
 class RateLimiter:
     """Spaces request starts across every worker that shares it."""
 
@@ -318,6 +324,8 @@ def fetch_diploma(client: Client, url: str, when: str) -> dict:
     frag = (detail.get("DiplomaFrag") or {})
     legis_id = str(legis.get("Id") or "")
     if not legis_id or legis_id == "0":
+        if header.get("IsPublished") is False:
+            raise Unpublished(f"DRE has not published the consolidation at {url}")
         raise DREError(f"No diploma id for {url}: {list(header)[:12]}")
     snapshot = client.call(
         "DataActionGetData",
@@ -375,7 +383,7 @@ def cmd_fetch(args: argparse.Namespace) -> None:
     else:
         catalog = load_catalog()
         catalog.sort(key=lambda row: row["lastmod"], reverse=True)
-        targets = catalog[: args.limit]
+        targets = catalog if args.missing else catalog[: args.limit]
     if not targets:
         raise DREError("Nothing to fetch")
     pending = targets if args.force else [row for row in targets if not diploma_path(row["url"]).exists()]
@@ -395,11 +403,26 @@ def cmd_fetch(args: argparse.Namespace) -> None:
     def work(row: dict) -> dict:
         worker = slots.get()
         try:
-            return fetch_diploma(worker, row["url"], args.as_of)
+            for attempt in range(args.retries + 1):
+                try:
+                    return fetch_diploma(worker, row["url"], args.as_of)
+                except Unpublished:
+                    raise
+                except Exception:
+                    # transient errors (timeouts, HTTP 5xx, expired CSRF): back off, refresh the session, retry
+                    if attempt == args.retries:
+                        raise
+                    time.sleep(2.0 * 2 ** attempt)
+                    try:
+                        worker.handshake()
+                    except Exception:
+                        pass
         finally:
             slots.put(worker)
 
     failures = 0
+    unpublished: list[dict] = []
+    failed: list[dict] = []
     started = time.monotonic()
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futures = {pool.submit(work, row): row for row in pending}
@@ -407,8 +430,13 @@ def cmd_fetch(args: argparse.Namespace) -> None:
             row = futures[future]
             try:
                 record = future.result()
+            except Unpublished as exc:
+                unpublished.append({"url": row["url"], "lastmod": row.get("lastmod", ""), "checked": time.strftime("%Y-%m-%d")})
+                print(f"unpublished {row['url']}: {exc}", file=sys.stderr)
+                continue
             except Exception as exc:
                 failures += 1
+                failed.append({"url": row["url"], "lastmod": row.get("lastmod", ""), "error": str(exc)[:300]})
                 print(f"failed {row['url']}: {exc}", file=sys.stderr)
                 continue
             path = save_record(record)
@@ -421,7 +449,16 @@ def cmd_fetch(args: argparse.Namespace) -> None:
                 f"  {preview}"
             )
     elapsed = time.monotonic() - started
-    print(f"Fetched {len(pending) - failures} in {elapsed:.1f}s with {workers} workers")
+    if not args.url:
+        # what is still missing after this run, and why; rerun "fetch --missing" to re-check
+        for name, rows in (("unpublished.jsonl", unpublished), ("failed.jsonl", failed)):
+            path = DATA / name
+            if rows:
+                path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in sorted(rows, key=lambda r: r["url"])), encoding="utf-8")
+            elif path.exists():
+                path.unlink()
+    print(f"Fetched {len(pending) - failures - len(unpublished)} in {elapsed:.1f}s with {workers} workers; "
+          f"{len(unpublished)} not published by DRE; {failures} failed")
     if failures:
         raise DREError(f"{failures} diploma(s) failed")
 
@@ -437,6 +474,8 @@ def main() -> None:
     fetch.add_argument("--pace", type=float, default=0.25, help="Minimum seconds between requests")
     fetch.add_argument("--workers", type=int, default=4, help="Diplomas fetched at the same time")
     fetch.add_argument("--force", action="store_true", help="Download again even if the file exists")
+    fetch.add_argument("--missing", action="store_true", help="Every catalog entry not downloaded yet (ignores --limit)")
+    fetch.add_argument("--retries", type=int, default=3, help="Retries per diploma for transient errors")
     args = parser.parse_args()
     try:
         {"catalog": cmd_catalog, "fetch": cmd_fetch}[args.command](args)

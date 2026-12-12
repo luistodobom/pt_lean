@@ -1,5 +1,5 @@
 name = "PtLaw"
-defaultTargets = ["PtLaw"]
+defaultTargets = ["PtLaw", "Law"]
 
 [[lean_lib]]
 name = "PtLaw"
@@ -7,3 +7,6 @@ name = "PtLaw"
 [[lean_lib]]
 name = "Gen"
 globs = ["Gen.+"]
+
+[[lean_lib]]
+name = "Law"
